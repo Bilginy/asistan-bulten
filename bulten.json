@@ -1,0 +1,24 @@
+{
+  "tarih": "2026-11-28",
+  "olusturulma": "2026-11-28T19:45:00+03:00",
+  "dunya": [
+    {"baslik": "ÖRNEK: Bu bir deneme başlığıdır", "ozet": "İlk gerçek bülten yarın sabah Claude tarafından buraya yazılacak.", "neden_onemli": "Uygulamanın bülteni doğru okuduğunu test etmek için.", "kaynak": "Asistan", "url": null}
+  ],
+  "turkiye": [
+    {"baslik": "ÖRNEK: Bülten bağlantısı çalışıyor", "ozet": "Bu ekranı görüyorsan uygulama veri deposuna ulaşabiliyor.", "neden_onemli": null, "kaynak": "Asistan", "url": null}
+  ],
+  "tarihte_bugun": [
+    {"yil": 1520, "olay": "Macellan'ın filosu, sonradan kendi adıyla anılacak boğazı geçerek Pasifik Okyanusu'na ulaştı."},
+    {"yil": 1943, "olay": "Roosevelt, Churchill ve Stalin'in katıldığı Tahran Konferansı başladı."}
+  ],
+  "gunun_deyimi": {
+    "dil": "Japonca", "deyim": "七転び八起き", "okunus": "nana korobi ya oki",
+    "anlam": "Yedi kez düş, sekiz kez kalk.",
+    "kultur_notu": "Japonya'da azim ve yılmamayı anlatan en sevilen sözlerden biri; Daruma bebekleri bu fikri simgeler.",
+    "ornek": "Sınavı geçemedi ama nana korobi ya oki deyip yeniden çalışmaya başladı."
+  },
+  "bilim_kesif": {"baslik": "ÖRNEK: Bilim ve keşif bölümü", "ozet": "Her gün uzay, tıp, doğa veya teknolojiden çarpıcı bir gelişme burada yer alacak.", "kaynak": null, "url": null},
+  "haftanin_kitabi": {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali", "ozet": "Berlin'de başlayan, içine kapanık Raif Efendi'nin hayatını değiştiren bir aşkın hikâyesi.", "neden_okumali": "Kısa, derin ve her okumada başka bir yerinden yakalayan bir klasik."},
+  "gunun_notu": {"tema": "Küçük adımlar", "metin": "Bugün her şeyi bitirmek zorunda değilsin. Bir şeyi biraz ilerletmek, hiç başlamamaktan her zaman daha uzağa götürür."},
+  "aksam_sorusu": "Bugün seni en çok ne şaşırttı?"
+}
