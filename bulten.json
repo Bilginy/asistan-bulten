@@ -1,39 +1,118 @@
 {
-  "tarih": "2026-11-28",
-  "olusturulma": "2026-11-28T23:44:00+03:00",
+  "tarih": "2026-11-29",
+  "olusturulma": "2026-11-29T07:30:00+03:00",
   "dunya": [
-    {"baslik": "İran: ABD ablukasını kırmak için adım atacağız", "ozet": "İran, limanlarına yönelik ABD deniz ablukasına karşı harekete geçeceğini açıkladı; Hürmüz çevresinde gerilim sürüyor.", "neden_onemli": "Küresel petrol akışı ve enerji fiyatları için kritik bir risk.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/iran-abd-ablukasini-kirmak-icin-adim-atacagiz-3795495"},
-    {"baslik": "Almanya ile Ukrayna savunma işbirliğini genişletiyor", "ozet": "Berlin ve Kiev, savaş sürerken savunma alanındaki ortak çalışmalarını büyütme kararı aldı.", "neden_onemli": "Avrupa'nın Ukrayna'ya desteğinin yönünü gösteriyor.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/almanya-ve-ukrayna-savunma-isbirligini-genisletiyor-3795494"},
-    {"baslik": "Trump: Çin'in 250 Boeing daha almasını bekliyorum", "ozet": "ABD Başkanı Trump, Çin'in büyük çaplı yeni bir Boeing uçak alımı yapmasını beklediğini söyledi.", "neden_onemli": "ABD-Çin ticaret ilişkilerinde yumuşama sinyali olarak okunuyor.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/trump-cin-in-250-boeing-daha-almasini-bekliyorum-3795492"},
-    {"baslik": "CrowdStrike, Zscaler'i 43,9 milyar dolara alıyor", "ozet": "Siber güvenlik devi CrowdStrike, rakibi Zscaler'i satın almak için anlaşmaya vardı.", "neden_onemli": "Sektörün en büyük birleşmelerinden biri; pazar yapısını değiştirebilir.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/crowdstrike-zscaler-i-43-9-milyar-dolara-satin-aliyor-3795493"},
-    {"baslik": "Fitch, ABD bankacılık sektörünün 2027 görünümünü düşürdü", "ozet": "Kredi derecelendirme kuruluşu Fitch, ABD bankaları için gelecek yılın beklentisini olumsuz yönde revize etti.", "neden_onemli": "Küresel finansal piyasalarda risk algısını etkileyebilir.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/fitch-abd-bankacilik-sektorunun-2027-gorunumunu-dusurdu-3795487"}
+    {
+      "baslik": "COP31 iklim müzakereleri anlaşmasız bitti",
+      "ozet": "BM iklim zirvesi, birçok ülke ve AB'nin fosil yakıtlardan söz etmeyen son metni reddetmesiyle uzlaşma sağlanamadan sona erdi.",
+      "neden_onemli": "Küresel emisyon hedeflerinde ilerlemeyi geciktiriyor.",
+      "kaynak": "Monitor the Situation (NPR)",
+      "url": "https://monitor-the-situation.com/global/cop31-climate-talks-collapse-over-f9107ad0"
+    },
+    {
+      "baslik": "Tayvan yerel seçimlerinde iktidar DPP güçlendi",
+      "ozet": "Çin'in müdahale iddialarının gölgesindeki seçimlerde DPP yönettiği il sayısını artırırken KMT Taipei ve Yeni Taipei'yi korudu.",
+      "neden_onemli": "Çin-Tayvan gerilimi ve 2028 seçimleri için önemli bir gösterge.",
+      "kaynak": "Monitor the Situation",
+      "url": "https://monitor-the-situation.com/east-asia/taiwans-ruling-party-wins-best-636dae0c"
+    },
+    {
+      "baslik": "ABD'de iki yılın en büyük banka iflası",
+      "ozet": "ABD düzenleyicileri United Fidelity Bank'a el koydu; mevduatlar ve varlıklar First Citizens'a devrediliyor.",
+      "neden_onemli": "Bankacılık sektörüne dair kaygıları yeniden gündeme taşıyor.",
+      "kaynak": "Monitor the Situation",
+      "url": "https://monitor-the-situation.com/north-america/united-fidelity-bank-shut-in-50912377"
+    },
+    {
+      "baslik": "S&P, Fransa'nın görünümünü negatife çevirdi",
+      "ozet": "S&P, Fransa'nın kredi notunu A+ seviyesinde tutarken not görünümünü negatife düşürdü.",
+      "neden_onemli": "Avro bölgesinin ikinci büyük ekonomisinin borçlanma maliyetini etkileyebilir.",
+      "kaynak": "Monitor the Situation",
+      "url": "https://monitor-the-situation.com/western-europe/sp-lowers-frances-outlook-to-c76d6b55"
+    },
+    {
+      "baslik": "Norse Atlantic iflas başvurusu yaptı",
+      "ozet": "Norveçli düşük maliyetli havayolu, İran'daki savaşa bağlı jet yakıtı fiyat artışlarını gerekçe göstererek iflas başvurusunda bulundu.",
+      "neden_onemli": "Enerji krizinin havacılık sektörüne yansımasını gösteriyor.",
+      "kaynak": "DW",
+      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+    }
   ],
   "turkiye": [
-    {"baslik": "2027 bütçesi komisyondan geçti", "ozet": "2027 yılı merkezi yönetim bütçesi TBMM Plan ve Bütçe Komisyonu'nda kabul edilerek Genel Kurul aşamasına geldi.", "neden_onemli": "Gelecek yılın harcama ve vergi önceliklerini belirliyor.", "kaynak": "Memurlar.net", "url": "https://www.memurlar.net/haber/1185434/2027-butcesi-tbmm-plan-ve-butce-komisyonu-nda-kabul-edildi.html"},
-    {"baslik": "Yeniden değerleme oranı yüzde 27,83", "ozet": "2027'de pek çok vergi, harç ve cezanın artışında esas alınacak yeniden değerleme oranı yüzde 27,83 olarak belirlendi.", "neden_onemli": "Harçlardan vergi dilimlerine kadar herkesin cebini etkiliyor.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/yeniden-degerleme-orani-yuzde-27-83-olarak-belirlendi-3795497"},
-    {"baslik": "TCMB bir haftalık repo ihalelerini durdurdu", "ozet": "Merkez Bankası, bir haftalık repo ihalelerine ara vererek piyasaya fonlama yöntemini değiştirdi; bu adım örtülü sıkılaştırma olarak yorumlandı.", "neden_onemli": "Kredi maliyetleri ve kur üzerinde doğrudan etkili.", "kaynak": "Memurlar.net", "url": "https://www.memurlar.net/haber/1185333/tcmb-den-yeni-karar-1-haftalik-repo-ihaleleri-durduruldu.html"},
-    {"baslik": "Çin ile 15 milyar dolarlık mutabakat", "ozet": "Cumhurbaşkanı Erdoğan, Çin ile 15 milyar dolar büyüklüğünde bir mutabakat zaptı imzalandığını açıkladı.", "neden_onemli": "Yatırım ve ticaret ilişkilerinde önemli bir genişleme.", "kaynak": "Bloomberg HT", "url": "https://www.bloomberght.com/erdogan-cin-ile-15-milyar-dolarlik-mutabakat-zapti-imzalandi-3795475"},
-    {"baslik": "Ekonomik güven endeksi kasımda 98,4'e çıktı", "ozet": "TÜİK verilerine göre tüketici ve sektörlerin ekonomiye bakışını ölçen endeks kasımda yükseldi.", "neden_onemli": "Ekonomideki beklentilerin yönüne dair öncü bir gösterge.", "kaynak": "Memurlar.net", "url": "https://www.memurlar.net/haber/1185378/tuik-acikladi-ekonomik-guven-endeksi-kasimda-98-4-e-cikti.html"}
+    {
+      "baslik": "Erdoğan, Yunanistan Cumhurbaşkanı ile görüştü",
+      "ozet": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Konstantinos Tasulas'ı İstanbul Dolmabahçe'de kabul etti.",
+      "neden_onemli": "Türk-Yunan ilişkilerinde diyalog kanalının sürdüğünü gösteriyor.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1185534/erdogan-yunanistan-cumhurbaskani-ile-bir-araya-geldi.html"
+    },
+    {
+      "baslik": "Karadeniz'de ilk gaz aralıkta yakılacak",
+      "ozet": "Enerji Bakanı Bayraktar, Karadeniz'deki yeni üretimden ilk gazın aralık ayında yakılacağını açıkladı.",
+      "neden_onemli": "Enerji ithalatı faturasını azaltma hedefi açısından kritik.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1185540/bakan-bayraktar-karadeniz-de-ilk-gaz-aralikta-yakilacak.html"
+    },
+    {
+      "baslik": "Asgari ücret görüşmeleri aralıkta başlıyor",
+      "ozet": "2027 yılında geçerli olacak asgari ücreti belirleyecek tespit komisyonu toplantıları aralık ayında başlayacak.",
+      "neden_onemli": "Milyonlarca çalışanın geliri ve enflasyon beklentileri için belirleyici.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1185503/asgari-ucret-gorusmeleri-aralikta-basliyor.html"
+    },
+    {
+      "baslik": "Irak, Türkiye petrol boru hattını açmaya hazırlanıyor",
+      "ozet": "Irak, 12 yıldır kapalı olan Türkiye'ye uzanan petrol boru hattını yeniden faaliyete geçirmek için hazırlık yapıyor.",
+      "neden_onemli": "Bölgesel enerji ticareti ve Türkiye'nin transit rolü için önemli.",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/irak-12-yildir-kapali-turkiye-petrol-boru-hattini-acmaya-hazirlaniyor-3795960"
+    },
+    {
+      "baslik": "Bütçe maratonu 7 Aralık'ta Genel Kurul'da",
+      "ozet": "Komisyondan geçen 2027 bütçesinin TBMM Genel Kurulu'ndaki görüşmelerine 7 Aralık'ta devam edilecek.",
+      "neden_onemli": "Gelecek yılın kamu harcama ve vergi çerçevesini kesinleştirecek.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1185502/butce-maratonu-7-aralik-ta-genel-kurul-da-devam-edecek.html"
+    }
   ],
   "tarihte_bugun": [
-    {"yil": 1660, "olay": "Bilim tarihinin en eski kurumlarından Londra Kraliyet Cemiyeti (Royal Society) kuruldu."},
-    {"yil": 1893, "olay": "Yeni Zelanda'da kadınlar ilk kez bir genel seçimde oy kullandı; ülke kadınlara ulusal seçimlerde oy hakkı tanıyan ilk ülke oldu."},
-    {"yil": 1912, "olay": "Balkan Savaşları sırasında Arnavutluk, Avlonya'da Osmanlı Devleti'nden bağımsızlığını ilan etti."}
+    {
+      "yil": 1830,
+      "olay": "Varşova'da Rus yönetimine karşı Kasım Ayaklanması başladı."
+    },
+    {
+      "yil": 1877,
+      "olay": "Thomas Edison, icat ettiği fonografı ilk kez kamuoyuna tanıttı."
+    },
+    {
+      "yil": 1947,
+      "olay": "BM Genel Kurulu, Filistin'in bölünmesini öngören 181 sayılı kararı kabul etti."
+    }
   ],
   "gunun_deyimi": {
-    "dil": "Svahili",
-    "deyim": "Haba na haba hujaza kibaba",
-    "anlam": "Azar azar, ölçek dolar; küçük birikimler zamanla büyük sonuç verir.",
-    "kultur_notu": "Doğu Afrika'da 'kibaba' tahıl ölçmeye yarayan küçük bir kaptır; söz sabrı ve tutumluluğu anlatmak için sıkça kullanılır.",
-    "ornek": "Her gün sadece on sayfa okuyordu ama haba na haba hujaza kibaba, yıl sonunda raflar dolusu kitap bitirmişti."
+    "dil": "Japonca",
+    "deyim": "七転び八起き",
+    "okunus": "Nana korobi ya oki",
+    "anlam": "Yedi kez düş, sekiz kez kalk; yenilgiler ne kadar çok olursa olsun yeniden ayağa kalkmak.",
+    "kultur_notu": "Japonya'da bu söz, devrildikçe kendiliğinden doğrulan Daruma bebekleriyle birlikte azim ve dayanıklılığın simgesi olarak anılır.",
+    "ornek": "Üçüncü başvurusu da reddedildi ama nana korobi ya oki deyip dördüncüsüne hazırlanmaya başladı."
   },
   "bilim_kesif": {
-    "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu",
-    "ozet": "Gökbilimciler, James Webb Uzay Teleskobu ile evrenin ilk yıllarından kalma, son derece ilkel kimyasal yapıya sahip bir galaksi tespit etti. Bu galaksi, evrendeki ilk yıldızların izlerini taşıyor olabilir ve erken galaksilere dair uzun süredir çözülemeyen bir soruya ışık tutabilir.",
-    "kaynak": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+    "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı",
+    "ozet": "Uganda, Moderna ile birlikte Ebola'nın Bundibugyo türüne karşı geliştirilen mRNA aşısının Afrika'daki ilk klinik denemesini başlattı. Başarılı olursa, salgınlara karşı çok daha hızlı üretilebilen aşılara giden yolu açabilir.",
+    "kaynak": "Monitor the Situation",
+    "url": "https://monitor-the-situation.com/africa/uganda-starts-mrna-ebola-vaccine-01a4282b"
   },
-  "haftanin_kitabi": {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali", "ozet": "Berlin'de başlayan, içine kapanık Raif Efendi'nin hayatını değiştiren bir aşkın hikâyesi.", "neden_okumali": "Kısa, derin ve her okumada başka bir yerinden yakalayan bir klasik."},
-  "gunun_notu": {"tema": "Merak", "metin": "Bildiğini sandığın bir şeye bugün ilk kez görüyormuş gibi bak. Merak, dünyayı değiştirmeden önce bakışını değiştirir; ve çoğu zaman yeni bir kapı, hep yanından geçtiğin duvarın içindedir."},
-  "aksam_sorusu": "Bugün hangi küçük şey, fark etmeden yüzünü güldürdü?"
+  "haftanin_kitabi": {
+    "hafta": "2026-W48",
+    "baslik": "Kürk Mantolu Madonna",
+    "yazar": "Sabahattin Ali",
+    "ozet": "Berlin'de başlayan, içine kapanık Raif Efendi'nin hayatını değiştiren bir aşkın hikâyesi.",
+    "neden_okumali": "Kısa, derin ve her okumada başka bir yerinden yakalayan bir klasik."
+  },
+  "gunun_notu": {
+    "tema": "Dinlenme",
+    "metin": "Durmak, geri kalmak değildir; toprak da her mevsim ürün vermez. Bugün kendine hiçbir şey kanıtlamak zorunda olmadığın birkaç saat ayır; yarının gücü çoğu zaman bugünün sessizliğinde birikir."
+  },
+  "aksam_sorusu": "Bugün kendine iyi gelen hangi anı yaşattın?"
 }
