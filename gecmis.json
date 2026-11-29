@@ -1,11 +1,13 @@
 {
   "deyimler": [
-    {"tarih": "2026-11-28", "dil": "Svahili", "deyim": "Haba na haba hujaza kibaba"}
+    {"tarih": "2026-11-28", "dil": "Svahili", "deyim": "Haba na haba hujaza kibaba"},
+    {"tarih": "2026-11-29", "dil": "Japonca", "deyim": "七転び八起き"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"}
   ],
   "bilim": [
-    {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"}
+    {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
+    {"tarih": "2026-11-29", "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı"}
   ]
 }
