@@ -1,118 +1,117 @@
 {
-  "tarih": "2026-11-29",
-  "olusturulma": "2026-11-29T07:30:00+03:00",
+  "tarih": "2026-11-30",
+  "olusturulma": "2026-11-30T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "COP31 iklim müzakereleri anlaşmasız bitti",
-      "ozet": "BM iklim zirvesi, birçok ülke ve AB'nin fosil yakıtlardan söz etmeyen son metni reddetmesiyle uzlaşma sağlanamadan sona erdi.",
-      "neden_onemli": "Küresel emisyon hedeflerinde ilerlemeyi geciktiriyor.",
-      "kaynak": "Monitor the Situation (NPR)",
-      "url": "https://monitor-the-situation.com/global/cop31-climate-talks-collapse-over-f9107ad0"
+      "baslik": "Petrol beş ay sonra ilk aylık kayba gidiyor",
+      "ozet": "Hürmüz'deki tanker saldırılarına ve Suudi enerji tesislerine yönelik vuruşlara rağmen Orta Doğu ihracatının sürmesiyle Brent varil başına 95 doların altına geriledi.",
+      "neden_onemli": "Enerji maliyetleri ve küresel enflasyon beklentileri için belirleyici.",
+      "kaynak": "Reuters (Business Recorder)",
+      "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports"
     },
     {
-      "baslik": "Tayvan yerel seçimlerinde iktidar DPP güçlendi",
-      "ozet": "Çin'in müdahale iddialarının gölgesindeki seçimlerde DPP yönettiği il sayısını artırırken KMT Taipei ve Yeni Taipei'yi korudu.",
-      "neden_onemli": "Çin-Tayvan gerilimi ve 2028 seçimleri için önemli bir gösterge.",
-      "kaynak": "Monitor the Situation",
-      "url": "https://monitor-the-situation.com/east-asia/taiwans-ruling-party-wins-best-636dae0c"
+      "baslik": "İsrail, uluslararası istikrar gücünün Gazze'ye girişini onayladı",
+      "ozet": "İsrail güvenlik kabinesi, ABD baskısı sonrası Uluslararası İstikrar Gücü'nün (ISF) ilk pilot grubunun Trump planı kapsamında Gazze'ye girmesine izin verdi.",
+      "neden_onemli": "Gazze ateşkesinin bir sonraki aşamasının önünü açabilir.",
+      "kaynak": "Anadolu Ajansı (En Son Dakika)",
+      "url": "https://www.ensondakika.com.tr/israil-isf-nin-gazze-ye-girisine-abd-baskisiyla-izin-verdi/751291/"
     },
     {
-      "baslik": "ABD'de iki yılın en büyük banka iflası",
-      "ozet": "ABD düzenleyicileri United Fidelity Bank'a el koydu; mevduatlar ve varlıklar First Citizens'a devrediliyor.",
-      "neden_onemli": "Bankacılık sektörüne dair kaygıları yeniden gündeme taşıyor.",
-      "kaynak": "Monitor the Situation",
-      "url": "https://monitor-the-situation.com/north-america/united-fidelity-bank-shut-in-50912377"
+      "baslik": "Arap Koalisyonu Yemen'de Husilere operasyon başlattı",
+      "ozet": "Suudi öncülüğündeki koalisyon, Husi saldırılarına karşılık askeri operasyon başlattığını duyurdu; Husiler de Suudi limanlarını hedef almakla tehdit etti.",
+      "neden_onemli": "Kızıldeniz ticareti ve bölgesel enerji güvenliği açısından risk artıyor.",
+      "kaynak": "Anadolu Ajansı (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185612/arap-koalisyonu-ndan-yemen-de-husilere-yonelik-askeri-operasyon.html"
     },
     {
-      "baslik": "S&P, Fransa'nın görünümünü negatife çevirdi",
-      "ozet": "S&P, Fransa'nın kredi notunu A+ seviyesinde tutarken not görünümünü negatife düşürdü.",
-      "neden_onemli": "Avro bölgesinin ikinci büyük ekonomisinin borçlanma maliyetini etkileyebilir.",
-      "kaynak": "Monitor the Situation",
-      "url": "https://monitor-the-situation.com/western-europe/sp-lowers-frances-outlook-to-c76d6b55"
+      "baslik": "Pakistan, Suudi Arabistan'a asker konuşlandırdı",
+      "ozet": "Pakistan ordusu, ortak savunma anlaşması çerçevesinde Suudi Arabistan'ın güvenliğine destek için birlik gönderdiğini açıkladı.",
+      "neden_onemli": "Körfez'deki çatışmanın bölgesel ittifakları genişlettiğini gösteriyor.",
+      "kaynak": "Anadolu Ajansı (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185585/pakistan-suudi-arabistan-a-askeri-birlik-konuslandirdigini-duyurdu.html"
     },
     {
-      "baslik": "Norse Atlantic iflas başvurusu yaptı",
-      "ozet": "Norveçli düşük maliyetli havayolu, İran'daki savaşa bağlı jet yakıtı fiyat artışlarını gerekçe göstererek iflas başvurusunda bulundu.",
-      "neden_onemli": "Enerji krizinin havacılık sektörüne yansımasını gösteriyor.",
-      "kaynak": "DW",
-      "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728"
+      "baslik": "Kim Jong Un Çin'e resmi ziyaret yapacak",
+      "ozet": "KCNA ve Xinhua'nın duyurusuna göre Kuzey Kore lideri, Şi Cinping'in davetiyle Çin'e devlet ziyareti gerçekleştirecek.",
+      "neden_onemli": "Kore Yarımadası ve Doğu Asya dengeleri için önemli bir diplomatik adım.",
+      "kaynak": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Erdoğan, Yunanistan Cumhurbaşkanı ile görüştü",
-      "ozet": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Konstantinos Tasulas'ı İstanbul Dolmabahçe'de kabul etti.",
-      "neden_onemli": "Türk-Yunan ilişkilerinde diyalog kanalının sürdüğünü gösteriyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185534/erdogan-yunanistan-cumhurbaskani-ile-bir-araya-geldi.html"
+      "baslik": "Vergi borçlarına 72 aya kadar taksit, faiz yüzde 18'e indi",
+      "ozet": "Hazine ve Maliye Bakanlığı, 30 Kasım'a kadar vadesi gelen vergi borçlarında tecil faizini yüzde 29'dan yüzde 18'e düşürdü ve 72 aya varan taksit imkânı tanıdı.",
+      "neden_onemli": "Borçlu vatandaş ve şirketlerin nakit yükünü hafifletiyor.",
+      "kaynak": "Anadolu Ajansı (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185598/vergi-borclarina-72-aya-kadar-taksit-ve-faiz-indirimi.html"
     },
     {
-      "baslik": "Karadeniz'de ilk gaz aralıkta yakılacak",
-      "ozet": "Enerji Bakanı Bayraktar, Karadeniz'deki yeni üretimden ilk gazın aralık ayında yakılacağını açıkladı.",
-      "neden_onemli": "Enerji ithalatı faturasını azaltma hedefi açısından kritik.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185540/bakan-bayraktar-karadeniz-de-ilk-gaz-aralikta-yakilacak.html"
+      "baslik": "TBMM'de 2 milyondan fazla kişinin GSS borcu silinecek",
+      "ozet": "Meclis Genel Kurulu bu hafta, GSS borçlarını silen ve kadın, genç ve meslek belgeli çalışanlara prim desteğini 2028 sonuna uzatan kanun teklifini görüşecek.",
+      "neden_onemli": "Milyonlarca kişinin sağlık güvencesine erişimini doğrudan etkiliyor.",
+      "kaynak": "TRT (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185586/tbmm-de-bu-hafta-2-milyondan-fazla-kisinin-gss-borcu-silinecek.html"
     },
     {
-      "baslik": "Asgari ücret görüşmeleri aralıkta başlıyor",
-      "ozet": "2027 yılında geçerli olacak asgari ücreti belirleyecek tespit komisyonu toplantıları aralık ayında başlayacak.",
-      "neden_onemli": "Milyonlarca çalışanın geliri ve enflasyon beklentileri için belirleyici.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185503/asgari-ucret-gorusmeleri-aralikta-basliyor.html"
+      "baslik": "Karahan: Kira enflasyonu yüzde 40'a geriledi",
+      "ozet": "TCMB Başkanı Fatih Karahan, yıllık kira enflasyonunun bu yıl yüzde 66'dan yüzde 40'a indiğini ve sıkı para politikasının fiyat istikrarı sağlanana dek süreceğini söyledi.",
+      "neden_onemli": "Faiz patikası ve hane bütçeleri için yol gösterici.",
+      "kaynak": "Ekonomim (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185575/karahan-kira-enflasyonu-yuzde-66-dan-yuzde-40-a-geriledi.html"
     },
     {
-      "baslik": "Irak, Türkiye petrol boru hattını açmaya hazırlanıyor",
-      "ozet": "Irak, 12 yıldır kapalı olan Türkiye'ye uzanan petrol boru hattını yeniden faaliyete geçirmek için hazırlık yapıyor.",
-      "neden_onemli": "Bölgesel enerji ticareti ve Türkiye'nin transit rolü için önemli.",
-      "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/irak-12-yildir-kapali-turkiye-petrol-boru-hattini-acmaya-hazirlaniyor-3795960"
+      "baslik": "Karahan rezervlerdeki düşüşü açıkladı",
+      "ozet": "Karahan, TCMB rezervlerindeki son gerilemeyi altın fiyatlarındaki düşüşe, küresel portföy çıkışlarına ve bazı şirketlerin döviz talebine bağladı.",
+      "neden_onemli": "Kur istikrarına dair piyasa algısını etkiliyor.",
+      "kaynak": "Anadolu Ajansı (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185604/karahan-acikladi-tcmb-rezervleri-neden-dustu.html"
     },
     {
-      "baslik": "Bütçe maratonu 7 Aralık'ta Genel Kurul'da",
-      "ozet": "Komisyondan geçen 2027 bütçesinin TBMM Genel Kurulu'ndaki görüşmelerine 7 Aralık'ta devam edilecek.",
-      "neden_onemli": "Gelecek yılın kamu harcama ve vergi çerçevesini kesinleştirecek.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185502/butce-maratonu-7-aralik-ta-genel-kurul-da-devam-edecek.html"
+      "baslik": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta başlıyor",
+      "ozet": "Ticaret Bakanlığı'nın sisteminde satış bedeli bloke ediliyor ve ancak tapu devri tamamlanınca satıcıya aktarılıyor.",
+      "neden_onemli": "Gayrimenkul alım satımında dolandırıcılık riskini azaltması bekleniyor.",
+      "kaynak": "Anadolu Ajansı (Memurlar.net)",
+      "url": "https://www.memurlar.net/haber/1185591/tapuda-guvenli-odeme-sistemi-1-aralik-ta-basliyor-iste-tum-detaylar.html"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1830,
-      "olay": "Varşova'da Rus yönetimine karşı Kasım Ayaklanması başladı."
+      "yil": 1853,
+      "olay": "Kırım Savaşı sırasında Rus donanması Sinop'ta Osmanlı filosunu baskınla yok etti (Sinop Baskını)."
     },
     {
-      "yil": 1877,
-      "olay": "Thomas Edison, icat ettiği fonografı ilk kez kamuoyuna tanıttı."
+      "yil": 1954,
+      "olay": "ABD'nin Alabama eyaletinde bir göktaşı evin çatısını delerek Ann Hodges'a çarptı; göktaşının yaraladığı ilk belgelenmiş insan oldu."
     },
     {
-      "yil": 1947,
-      "olay": "BM Genel Kurulu, Filistin'in bölünmesini öngören 181 sayılı kararı kabul etti."
+      "yil": 1966,
+      "olay": "Barbados, Birleşik Krallık'tan bağımsızlığını kazandı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Japonca",
-    "deyim": "七転び八起き",
-    "okunus": "Nana korobi ya oki",
-    "anlam": "Yedi kez düş, sekiz kez kalk; yenilgiler ne kadar çok olursa olsun yeniden ayağa kalkmak.",
-    "kultur_notu": "Japonya'da bu söz, devrildikçe kendiliğinden doğrulan Daruma bebekleriyle birlikte azim ve dayanıklılığın simgesi olarak anılır.",
-    "ornek": "Üçüncü başvurusu da reddedildi ama nana korobi ya oki deyip dördüncüsüne hazırlanmaya başladı."
+    "dil": "Fince",
+    "deyim": "Ei oppi ojaan kaada",
+    "anlam": "Öğrenmek insanı hendeğe devirmez; bilgi hiçbir zaman zarar vermez.",
+    "kultur_notu": "Eğitime büyük değer veren Finlandiya'da bu söz, okul çağından yaşlılığa kadar öğrenmeyi sürdürmeyi teşvik etmek için sıkça kullanılır.",
+    "ornek": "Altmış yaşında piyano dersine başlarken gülümsedi: ei oppi ojaan kaada, dedi."
   },
   "bilim_kesif": {
-    "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı",
-    "ozet": "Uganda, Moderna ile birlikte Ebola'nın Bundibugyo türüne karşı geliştirilen mRNA aşısının Afrika'daki ilk klinik denemesini başlattı. Başarılı olursa, salgınlara karşı çok daha hızlı üretilebilen aşılara giden yolu açabilir.",
-    "kaynak": "Monitor the Situation",
-    "url": "https://monitor-the-situation.com/africa/uganda-starts-mrna-ebola-vaccine-01a4282b"
+    "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu",
+    "ozet": "Miami Üniversitesi araştırmacıları, yapay zekâ araçlarıyla çevresel genetik veritabanlarını tarayarak virüsler ile hücre içi protein bölmeleri (enkapsülinler) arasında köprü kuran, küçük genomlu yeni bir virüs grubu buldu. Bulgular, bu iki yapının birbirinden defalarca evrimleşmiş olabileceğini ve ilk hücresel yapıların nasıl ortaya çıktığına dair yeni ipuçları sunduğunu gösteriyor.",
+    "kaynak": "ScienceDaily (Nature Communications)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm"
   },
   "haftanin_kitabi": {
-    "hafta": "2026-W48",
-    "baslik": "Kürk Mantolu Madonna",
-    "yazar": "Sabahattin Ali",
-    "ozet": "Berlin'de başlayan, içine kapanık Raif Efendi'nin hayatını değiştiren bir aşkın hikâyesi.",
-    "neden_okumali": "Kısa, derin ve her okumada başka bir yerinden yakalayan bir klasik."
+    "hafta": "2026-W49",
+    "baslik": "Denemeler",
+    "yazar": "Michel de Montaigne",
+    "ozet": "16. yüzyıl Fransız düşünürü, dostluktan ölüme, alışkanlıklardan korkuya kadar pek çok konuyu kendi deneyimleri üzerinden samimi bir dille sorguluyor. Deneme türünün doğduğu bu eser, insanın kendini tanıma çabasının içten bir kaydı.",
+    "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Durmak, geri kalmak değildir; toprak da her mevsim ürün vermez. Bugün kendine hiçbir şey kanıtlamak zorunda olmadığın birkaç saat ayır; yarının gücü çoğu zaman bugünün sessizliğinde birikir."
+    "tema": "Merak",
+    "metin": "Bildiğini sandığın bir şeye bugün ilk kez görüyormuş gibi bak: her gün geçtiğin sokağa, her gün içtiğin çaya, her gün duyduğun sese. Merak, dünyayı değiştirmeden önce bakışını değiştirir; ve bakış değişince sıradan gün de yenilenir."
   },
-  "aksam_sorusu": "Bugün kendine iyi gelen hangi anı yaşattın?"
+  "aksam_sorusu": "Bugün seni şaşırtan, üzerine biraz daha düşünmek istediğin şey neydi?"
 }
