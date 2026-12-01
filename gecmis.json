@@ -2,7 +2,8 @@
   "deyimler": [
     {"tarih": "2026-11-28", "dil": "Svahili", "deyim": "Haba na haba hujaza kibaba"},
     {"tarih": "2026-11-29", "dil": "Japonca", "deyim": "七転び八起き"},
-    {"tarih": "2026-11-30", "dil": "Fince", "deyim": "Ei oppi ojaan kaada"}
+    {"tarih": "2026-11-30", "dil": "Fince", "deyim": "Ei oppi ojaan kaada"},
+    {"tarih": "2026-12-01", "dil": "Maorice", "deyim": "He aha te mea nui o te ao? He tangata, he tangata, he tangata."}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -11,6 +12,7 @@
   "bilim": [
     {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
     {"tarih": "2026-11-29", "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı"},
-    {"tarih": "2026-11-30", "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu"}
+    {"tarih": "2026-11-30", "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu"},
+    {"tarih": "2026-12-01", "baslik": "Yapay zekâ, otonom laboratuvarla yeni bir kimyasal tepkime keşfetti"}
   ]
 }
