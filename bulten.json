@@ -1,97 +1,106 @@
 {
-  "tarih": "2026-12-01",
-  "olusturulma": "2026-12-01T07:26:00+03:00",
+  "tarih": "2026-12-02",
+  "olusturulma": "2026-12-02T07:28:00+03:00",
   "dunya": [
     {
-      "baslik": "İspanya erken seçiminde sağ blok kazandı",
-      "ozet": "Feijóo liderliğindeki Halk Partisi (PP) erken seçimi çoğunluk sağlayamadan birinci bitirirken PP ve Vox'un birlikte meclis çoğunluğuna ulaşması bekleniyor; Pedro Sánchez Sosyalist Parti liderliğinden istifa etti.",
-      "neden_onemli": "Vox'un hükümete girme ihtimali AB'nin dördüncü büyük ekonomisinde politika yönünü değiştirebilir.",
-      "kaynak": "Globe TV",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "baslik": "Hürmüz çıkışında üç tanker mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Donanması, Hürmüz Boğazı'ndan ayrılan üç petrol tankerinin deniz mayınlarına çarptığını ve birinin Umman'ın Musandam yarımadası yakınlarında alev aldığını açıkladı; Tahran ayrıca ABD savaşı yeniden başlatırsa büyük bir ekonomik kriz yaratmakla tehdit etti.",
+      "neden_onemli": "Dünya petrol ticaretinin kilit geçidinde riskler enerji fiyatlarını doğrudan etkiliyor.",
+      "kaynak": "Just Security",
+      "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
     },
     {
-      "baslik": "ABD'den şirketlerine Çin uyarısı",
-      "ozet": "ABD Dışişleri Bakanlığı, Ticaret Temsilciliği (USTR) ve İç Güvenlik Bakanlığı, Çin Devlet Konseyi'nin yeni kurallarını gerekçe göstererek Çin'deki iş ortamının ciddi biçimde kötüleştiği uyarısını içeren ortak bir bildiri yayımladı.",
-      "neden_onemli": "İki büyük ekonomi arasındaki ticaret ve yatırım gerginliğini artırıyor.",
-      "kaynak": "Globe TV",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
-    },
-    {
-      "baslik": "Kim Jong Un, Şi Cinping ile görüşmek üzere Çin'de",
-      "ozet": "Kuzey Kore lideri trenle Çin'e geçti ve bugün Pekin'de Şi Cinping ile bir araya gelmesi bekleniyor.",
-      "neden_onemli": "Kore Yarımadası'ndaki güç dengeleri ve Çin-ABD ilişkileri açısından kritik bir zirve.",
+      "baslik": "Kim Jong Un ile Şi Cinping Pekin'de görüştü",
+      "ozet": "İlk devlet ziyareti için Çin'de bulunan Kuzey Kore lideri Kim, Çin ile ilişkilere öncelik vereceğini söylerken Şi rejime güçlü destek verdi; görüşmede Kore Yarımadası'nın nükleer silahsızlandırılmasından söz edilmedi.",
+      "neden_onemli": "Kuzey Kore'nin nükleer programına yönelik uluslararası baskının zayıfladığına işaret ediyor.",
       "kaynak": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978"
     },
     {
-      "baslik": "Estonya, Rusya sınır kapılarını kapattı",
-      "ozet": "Estonya, sabotaj gerekçesiyle Rusya'ya açılan kara ve yaya geçişlerini en az altı ay süreyle kapatırken Moskova misilleme tehdidinde bulundu.",
-      "neden_onemli": "NATO'nun doğu kanadında Rusya ile gerilimin tırmandığını gösteriyor.",
-      "kaynak": "Globe TV",
-      "url": "https://globetv.app/news/world-news-24-hours-december-1-2026"
+      "baslik": "NATO dışişleri bakanları Brüksel'de toplanıyor",
+      "ozet": "Genel Sekreter Rutte, Rusya'nın ittifaka yönelik kampanyasının başarısız olacağını söylerken müttefikler, Polonya'nın Ukrayna üzerindeki Rus füze ve İHA'larını düşürme talebinde henüz uzlaşamadı.",
+      "neden_onemli": "NATO'nun Rusya'ya karşı ne kadar ileri gideceğine dair kritik bir tartışma.",
+      "kaynak": "Latin Times",
+      "url": "https://www.latintimes.com/rutte-russia-nato-unity-missiles-ukraine-602053"
     },
     {
-      "baslik": "Güney Kore ihracatı yapay zekâ çipleriyle beklentiyi aştı",
-      "ozet": "Güney Kore'nin kasım dış ticaret dengesi, yapay zekâ ile ilgili ihracattaki büyümenin desteğiyle tahminlerin üzerinde geldi.",
-      "neden_onemli": "Küresel teknoloji talebinin ve yarı iletken döngüsünün öncü göstergelerinden biri.",
-      "kaynak": "Investing.com",
-      "url": "https://dailydigest.com/story/south-korea-exports-extend-robust-growth-despite-ai-market-rout-837759/"
+      "baslik": "İsveç'te Kristersson yeniden başbakan seçildi",
+      "ozet": "İsveç parlamentosu Ulf Kristersson'u yeniden başbakanlığa getirdi; Kristersson, İsveç Demokratları'nın yer almadığı bir azınlık hükümetine liderlik edecek.",
+      "neden_onemli": "Kuzey Avrupa'nın büyük ekonomilerinden birinde siyasi istikrar ve yön belirliyor.",
+      "kaynak": "Just Security",
+      "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+    },
+    {
+      "baslik": "Avustralya'da büyüme beklentinin altında kaldı",
+      "ozet": "Avustralya ekonomisinin yıllık büyümesi üçüncü çeyrekte yüzde 1,9'a gerileyerek tahminlerin altında kaldı; yavaşlama merkez bankasının faiz artışları ve yüksek petrol fiyatlarına bağlanıyor.",
+      "neden_onemli": "Yüksek faiz ve enerji maliyetlerinin gelişmiş ekonomilerde talebi frenlediğini gösteriyor.",
+      "kaynak": "Daily Digest (The Guardian, Bloomberg derlemesi)",
+      "url": "https://dailydigest.com/story/australias-economic-growth-misses-estimates-after-rba-hikes-859165/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Türkiye dahil 9 ülkeden 100 milyar euroluk savunma bankası",
-      "ozet": "Türkiye'nin de aralarında bulunduğu dokuz ülke, 100 milyar euro büyüklüğünde ortak bir savunma bankası kurulması için imza attı.",
-      "neden_onemli": "Savunma sanayisinin finansmanına ve bölgesel güvenlik iş birliğine yeni bir kanal açıyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185720/turkiye-dahil-9-ulke-imzaladi-100-milyar-euro-luk-savunma-bankasi-kuruluyor.html"
+      "baslik": "Ekonomi üçüncü çeyrekte yüzde 3 büyüdü",
+      "ozet": "TÜİK verilerine göre GSYH temmuz-eylül döneminde yıllık yüzde 3, bir önceki çeyreğe göre yüzde 0,6 arttı; tarım yüzde 19 ile öne çıkarken inşaat ve yatırımlar geriledi.",
+      "neden_onemli": "Sıkı para politikası altında ekonominin ılımlı da olsa büyümeyi sürdürdüğünü gösteriyor.",
+      "kaynak": "Forbes Türkiye",
+      "url": "https://www.forbes.com.tr/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu"
     },
     {
-      "baslik": "Bolat, AB ile otomotiv ve sanayi gündemiyle görüştü",
-      "ozet": "Ticaret Bakanı Ömer Bolat, Avrupa Birliği yetkilileriyle otomotiv ve sanayi ticaretinin ele alındığı kritik bir görüşme gerçekleştirdi.",
-      "neden_onemli": "Türkiye'nin en büyük ihracat pazarıyla ticaret koşullarını doğrudan ilgilendiriyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185734/bakan-bolat-tan-ab-ile-kritik-gorusme-gundemde-otomotiv-ve-sanayi-var.html"
+      "baslik": "İmalat PMI 46,8 ile yedi ayın dibinde",
+      "ozet": "İSO Türkiye İmalat PMI kasımda 47,3'ten 46,8'e geriledi; sektördeki zayıflama 32. ayına girerken izlenen on sektörün tamamında üretim düştü.",
+      "neden_onemli": "Sanayide sipariş ve istihdam kaybının sürdüğüne işaret ediyor.",
+      "kaynak": "CNBC-e",
+      "url": "https://www.cnbce.com/veriler/iso-imalat-pmi-kasimda-geriledi-zayiflama-serisi-32-aya-ulasti-h42995"
     },
     {
-      "baslik": "Gabar'da toplam petrol üretimi 75 milyon varili aştı",
-      "ozet": "Gabar Dağı sahasından bugüne kadar çıkarılan petrol 75 milyon varili geçti; hedef ise günlük 100 bin varillik üretim.",
-      "neden_onemli": "Enerji ithalat faturasını ve cari açığı hafifletme potansiyeli taşıyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185667/gabar-da-petrol-uretimi-75-milyon-varili-asti-hedef-100-bin-varil.html"
+      "baslik": "Trump: Türkiye'ye F-35 vereceğiz",
+      "ozet": "ABD Başkanı Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini belirterek F-35'lerin verileceğini söyledi; Savunma Bakanı Hegseth ise kararın S-400'lerin başka ülkeye nakline bağlı olduğunu ifade etti.",
+      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren bir krizin çözümüne işaret edebilir.",
+      "kaynak": "Memurlar.net (AA)",
+      "url": "https://www.memurlar.net/haber/1185842/trump-tan-yeni-f-35-aciklamasi-turkiye-ye-ucaklari-verecegiz.html"
     },
     {
-      "baslik": "AYM'den konkordato kararı",
-      "ozet": "Anayasa Mahkemesi, konkordato süreçlerine ilişkin kararların yargı denetimine açık olması gerektiğine hükmetti.",
-      "neden_onemli": "Borç yapılandırması yapan şirketler ve alacaklıların hukuki güvencesini etkiliyor.",
+      "baslik": "GSS borçlarını silen enerji paketi Genel Kurul'da",
+      "ozet": "2017 öncesine ait ödenmemiş genel sağlık sigortası primlerinin tahsilinden vazgeçilmesini ve lisanssız yenilenebilir enerji tesislerine yeni düzenlemeler getiren kanun teklifinin TBMM'de görüşmeleri sürüyor.",
+      "neden_onemli": "Milyonlarca kişinin prim borcunu ve enerji yatırımlarını etkiliyor.",
       "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185653/aym-den-konkordato-karari-yargi-denetimine-acilmali.html"
+      "url": "https://www.memurlar.net/haber/1185853/enerji-ve-gss-borclarini-iceren-kanun-teklifi-genel-kurul-da.html"
     },
     {
-      "baslik": "Dolar 50,81 lira, küresel dolar endeksi zirveye yakın",
-      "ozet": "Dolar endeksi Mart 2025'ten bu yana en yüksek seviyesine yaklaşırken dolar/TL 50,81 seviyesinde işlem gördü; BIST 100 günü yüzde 0,29 düşüşle kapattı.",
-      "neden_onemli": "Kur, ithalat maliyetleri ve enflasyon beklentileri üzerinde belirleyici.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185652/dolar-endeksi-mart-2025-ten-bu-yana-zirveye-yaklasti-dolar-50-81-lira.html"
+      "baslik": "Fidan NATO toplantısında Karadeniz ve Ukrayna'yı gündeme getiriyor",
+      "ozet": "Dışişleri Bakanı Hakan Fidan, Brüksel'deki NATO Dışişleri Bakanları Toplantısı'nda Ankara Zirvesi kararları, Karadeniz güvenliği ve Ukrayna'ya destek başlıklarında Türkiye'nin görüşlerini aktarıyor.",
+      "neden_onemli": "Türkiye'nin ittifak içindeki rolünü ve savunma sanayii ticaretindeki kısıtlamaları doğrudan ilgilendiriyor.",
+      "kaynak": "İşçi Haber",
+      "url": "https://www.iscihaber.net/gundem/bakan-fidan-nato-toplantisi-icin-bruksele-gidiyor-gundem-karadeniz-ve-ukrayna/286778"
     }
   ],
   "tarihte_bugun": [
-    {"yil": 1918, "olay": "İzlanda, Danimarka kralına bağlı kalmak kaydıyla egemen bir krallık olarak tanındı."},
-    {"yil": 1955, "olay": "Rosa Parks, Montgomery'de otobüste koltuğunu beyaz bir yolcuya vermeyi reddetti; bu olay ABD sivil haklar hareketinin dönüm noktalarından biri oldu."},
-    {"yil": 1990, "olay": "Manş Tüneli'ni kazan İngiliz ve Fransız işçiler denizin altında buluşarak iki ülkeyi ilk kez kara yoluyla birleştirdi."}
+    {
+      "yil": 1804,
+      "olay": "Napolyon Bonapart, Paris'teki Notre-Dame Katedrali'nde düzenlenen törenle Fransızların İmparatoru olarak taç giydi."
+    },
+    {
+      "yil": 1942,
+      "olay": "Enrico Fermi liderliğindeki ekip, Chicago Üniversitesi'nde kurulan Chicago Pile-1 reaktöründe ilk kontrollü ve kendi kendini sürdüren nükleer zincirleme tepkimeyi gerçekleştirdi."
+    },
+    {
+      "yil": 1971,
+      "olay": "Altı emirliğin birleşmesiyle Birleşik Arap Emirlikleri kuruldu; bu tarih ülkenin ulusal günü olarak kutlanıyor."
+    }
   ],
   "gunun_deyimi": {
-    "dil": "Maorice",
-    "deyim": "He aha te mea nui o te ao? He tangata, he tangata, he tangata.",
-    "anlam": "Dünyadaki en önemli şey nedir? İnsandır, insandır, insandır.",
-    "kultur_notu": "Yeni Zelanda'nın yerli halkı Maorilerin en bilinen whakataukī'lerinden (atasözü) biri olan bu söz, topluluk ve insan ilişkilerinin her şeyin üstünde tutulduğu bir dünya görüşünü yansıtır.",
-    "ornek": "Yoğun bir haftanın ardından işleri bırakıp eski arkadaşını aradı; ne de olsa dünyadaki en önemli şey insandı."
+    "dil": "İspanyolca (Latin Amerika)",
+    "deyim": "Camarón que se duerme se lo lleva la corriente.",
+    "anlam": "Uyuyan karidesi akıntı alır götürür; yani dikkatini kaybeden ya da harekete geçmeyen kişi fırsatları kaçırır.",
+    "kultur_notu": "Meksika'dan Arjantin'e kadar Latin Amerika'nın hemen her yerinde, özellikle ağır davrananlara tatlı bir uyarı olarak sıkça kullanılan bir atasözüdür.",
+    "ornek": "Kayıtların bugün bittiğini son anda fark edip hemen başvurdu; ne de olsa uyuyan karidesi akıntı alır götürür."
   },
   "bilim_kesif": {
-    "baslik": "Yapay zekâ, otonom laboratuvarla yeni bir kimyasal tepkime keşfetti",
-    "ozet": "Google ve Molecule.one, bir yapay zekâ sisteminin otonom bir laboratuvarla birlikte, bir molekülden azot atomu çıkararak iki yapı taşını karbon-karbon bağıyla birleştiren tek kaplık yeni bir tepkime önerip planladığını duyurdu. Kimyagerlerin bir başlangıç maddesini düzeltmesinin ardından tepkime geniş bir bileşik yelpazesinde çalıştı; ekip, bunu insanın aklına gelmeyecek keşiflere doğru bir adım olarak görüyor.",
-    "kaynak": "TechCrunch (ChemRxiv ön baskısı)",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler",
+    "ozet": "Japon, Çin ve Arap kaynaklarında 1181'de kaydedilen süpernovanın kalıntısı Pa 30, Gemini North teleskobuyla şimdiye kadarki en ayrıntılı biçimde görüntülendi; ışınsı uzantıların, her biri Neptün'ün yörüngesinden on kat geniş gaz düğümlerinden oluşan zincirler olduğu ortaya çıktı. Patlamadan sağ çıkan 'zombi yıldız' ise neredeyse hiç geri tepme almamış görünüyor ve bu durum nadir Iax türü süpernovaların nasıl işlediğine dair yeni ipuçları sunuyor.",
+    "kaynak": "ScienceDaily (The Astrophysical Journal)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W49",
@@ -101,8 +110,8 @@
     "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Toprak da kışın nadasa bırakılır; durmak, büyümenin görünmeyen yarısıdır. Bugün kendine küçük bir boşluk tanı: hiçbir şey üretmediğin birkaç dakika, yarın üreteceklerinin sessiz hazırlığı olabilir."
+    "tema": "Merak",
+    "metin": "Bildiğin bir yolu bugün başka bir gözle yürü: bir tabelayı, bir pencereyi, birinin gülüşünü ilk kez görüyormuş gibi bak. Merak, dünyayı değiştirmeden önce bakışını değiştirir; ve yenilenmiş bir bakış, sıradan bir günü bile keşfe dönüştürür."
   },
-  "aksam_sorusu": "Bugün seni en çok kim ya da ne dinlendirdi, ve buna yarın nasıl biraz daha yer açabilirsin?"
+  "aksam_sorusu": "Bugün ilk kez fark ettiğin küçük bir şey neydi, ve sana ne düşündürdü?"
 }
