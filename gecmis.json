@@ -4,7 +4,8 @@
     {"tarih": "2026-11-29", "dil": "Japonca", "deyim": "七転び八起き"},
     {"tarih": "2026-11-30", "dil": "Fince", "deyim": "Ei oppi ojaan kaada"},
     {"tarih": "2026-12-01", "dil": "Maorice", "deyim": "He aha te mea nui o te ao? He tangata, he tangata, he tangata."},
-    {"tarih": "2026-12-02", "dil": "İspanyolca (Latin Amerika)", "deyim": "Camarón que se duerme se lo lleva la corriente."}
+    {"tarih": "2026-12-02", "dil": "İspanyolca (Latin Amerika)", "deyim": "Camarón que se duerme se lo lleva la corriente."},
+    {"tarih": "2026-12-03", "dil": "Korece", "deyim": "가는 말이 고와야 오는 말이 곱다"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -15,6 +16,7 @@
     {"tarih": "2026-11-29", "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı"},
     {"tarih": "2026-11-30", "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu"},
     {"tarih": "2026-12-01", "baslik": "Yapay zekâ, otonom laboratuvarla yeni bir kimyasal tepkime keşfetti"},
-    {"tarih": "2026-12-02", "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler"}
+    {"tarih": "2026-12-02", "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler"},
+    {"tarih": "2026-12-03", "baslik": "Ay toprağı benzerinde patates yetiştirildi"}
   ]
 }
