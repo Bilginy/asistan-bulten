@@ -1,106 +1,100 @@
 {
-  "tarih": "2026-12-02",
-  "olusturulma": "2026-12-02T07:28:00+03:00",
+  "tarih": "2026-12-03",
+  "olusturulma": "2026-12-03T07:26:34+03:00",
   "dunya": [
     {
-      "baslik": "Hürmüz çıkışında üç tanker mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Donanması, Hürmüz Boğazı'ndan ayrılan üç petrol tankerinin deniz mayınlarına çarptığını ve birinin Umman'ın Musandam yarımadası yakınlarında alev aldığını açıkladı; Tahran ayrıca ABD savaşı yeniden başlatırsa büyük bir ekonomik kriz yaratmakla tehdit etti.",
-      "neden_onemli": "Dünya petrol ticaretinin kilit geçidinde riskler enerji fiyatlarını doğrudan etkiliyor.",
-      "kaynak": "Just Security",
-      "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+      "baslik": "İran, Körfez petrol ihracatını hedef almakla tehdit etti",
+      "ozet": "İran Meclis Başkanı Kalibaf, ABD'nin İran limanlarına uyguladığı deniz ablukası sürerse Körfez ülkelerinin petrol ihracatının engelleneceğini söylerken Trump, İran'la bir anlaşma aramadıklarını açıkladı; Katar ise taraflar arasındaki temasların sürdüğünü bildirdi.",
+      "neden_onemli": "Hürmüz'deki gerilim küresel enerji arzını ve fiyatlarını doğrudan tehdit ediyor.",
+      "kaynak": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
     },
     {
-      "baslik": "Kim Jong Un ile Şi Cinping Pekin'de görüştü",
-      "ozet": "İlk devlet ziyareti için Çin'de bulunan Kuzey Kore lideri Kim, Çin ile ilişkilere öncelik vereceğini söylerken Şi rejime güçlü destek verdi; görüşmede Kore Yarımadası'nın nükleer silahsızlandırılmasından söz edilmedi.",
-      "neden_onemli": "Kuzey Kore'nin nükleer programına yönelik uluslararası baskının zayıfladığına işaret ediyor.",
-      "kaynak": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978"
+      "baslik": "Kiev saldırısında Alman Büyükelçiliği hasar gördü",
+      "ozet": "Rusya'nın Kiev'e düzenlediği İHA saldırısında en az sekiz kişi hayatını kaybetti, kent merkezindeki Alman Büyükelçiliği ile yakındaki opera binası zarar gördü; bir gün önceki saldırılarda da İngiltere büyükelçisinin konutu hasar almıştı.",
+      "neden_onemli": "Diplomatik binaların etkilenmesi Avrupa ile Rusya arasındaki gerilimi tırmandırıyor.",
+      "kaynak": "Euronews",
+      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
     },
     {
-      "baslik": "NATO dışişleri bakanları Brüksel'de toplanıyor",
-      "ozet": "Genel Sekreter Rutte, Rusya'nın ittifaka yönelik kampanyasının başarısız olacağını söylerken müttefikler, Polonya'nın Ukrayna üzerindeki Rus füze ve İHA'larını düşürme talebinde henüz uzlaşamadı.",
-      "neden_onemli": "NATO'nun Rusya'ya karşı ne kadar ileri gideceğine dair kritik bir tartışma.",
-      "kaynak": "Latin Times",
-      "url": "https://www.latintimes.com/rutte-russia-nato-unity-missiles-ukraine-602053"
+      "baslik": "ABD Adalet Bakanlığı Nvidia'ya celp gönderdi",
+      "ozet": "Gelişmiş yapay zekâ çiplerinin Çin'e kaçırıldığı iddialarına yönelik ceza soruşturmasında Nvidia'dan tanık sıfatıyla kayıt istendi; CEO Jensen Huang Kongre'de kapalı oturumda ifade verdi ve bugün Senato'da açık oturuma çıkacak.",
+      "neden_onemli": "ABD-Çin teknoloji rekabetinde ihracat denetimlerinin sıkılaşabileceğine işaret ediyor.",
+      "kaynak": "ABC News",
+      "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
     },
     {
-      "baslik": "İsveç'te Kristersson yeniden başbakan seçildi",
-      "ozet": "İsveç parlamentosu Ulf Kristersson'u yeniden başbakanlığa getirdi; Kristersson, İsveç Demokratları'nın yer almadığı bir azınlık hükümetine liderlik edecek.",
-      "neden_onemli": "Kuzey Avrupa'nın büyük ekonomilerinden birinde siyasi istikrar ve yön belirliyor.",
-      "kaynak": "Just Security",
-      "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+      "baslik": "Efsanevi yatırımcı Warren Buffett 96 yaşında öldü",
+      "ozet": "Berkshire Hathaway'i dünyanın en büyük şirketlerinden birine dönüştüren Buffett'ın ölümünün ardından şirketin yönetimi CEO Greg Abel ve Yönetim Kurulu Başkanı Howard Buffett'ta bulunuyor; servetinin büyük kısmı bir hayır vakfına aktarılacak.",
+      "neden_onemli": "Küresel yatırım dünyasında bir dönemin kapanışı ve dev bir servetin hayır amaçlı devri.",
+      "kaynak": "Fortune",
+      "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
     },
     {
-      "baslik": "Avustralya'da büyüme beklentinin altında kaldı",
-      "ozet": "Avustralya ekonomisinin yıllık büyümesi üçüncü çeyrekte yüzde 1,9'a gerileyerek tahminlerin altında kaldı; yavaşlama merkez bankasının faiz artışları ve yüksek petrol fiyatlarına bağlanıyor.",
-      "neden_onemli": "Yüksek faiz ve enerji maliyetlerinin gelişmiş ekonomilerde talebi frenlediğini gösteriyor.",
-      "kaynak": "Daily Digest (The Guardian, Bloomberg derlemesi)",
-      "url": "https://dailydigest.com/story/australias-economic-growth-misses-estimates-after-rba-hikes-859165/"
+      "baslik": "BM: Afrika Boynuzu'nda kıtlık alarmı",
+      "ozet": "BM Genel Sekreteri, Somali, Güney Sudan ve Sudan'da kıtlık uyarılarının kırmızı alarm verdiğini belirterek bölgedeki gıda krizine dikkat çekti.",
+      "neden_onemli": "Milyonlarca insanın gıda güvenliği ve uluslararası insani yardım kapasitesi söz konusu.",
+      "kaynak": "Al Jazeera (Daily Digest derlemesi)",
+      "url": "https://dailydigest.com/story/un-chief-raises-concerns-over-famine-threat-in-the-horn-of-africa-880455/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Ekonomi üçüncü çeyrekte yüzde 3 büyüdü",
-      "ozet": "TÜİK verilerine göre GSYH temmuz-eylül döneminde yıllık yüzde 3, bir önceki çeyreğe göre yüzde 0,6 arttı; tarım yüzde 19 ile öne çıkarken inşaat ve yatırımlar geriledi.",
-      "neden_onemli": "Sıkı para politikası altında ekonominin ılımlı da olsa büyümeyi sürdürdüğünü gösteriyor.",
-      "kaynak": "Forbes Türkiye",
-      "url": "https://www.forbes.com.tr/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu"
+      "baslik": "Fon tasfiyesinde ödemeler güncel değerle yapılacak",
+      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, SPK'nın eylülde tasfiye kararı aldığı 131 fona ilişkin olağanüstü tasfiye programının sona erdiğini, bazı fonlarda şişirilmiş fiyatlama görüldüğünü ve kalan ödemelerin portföylerin güncel değeri üzerinden yapılacağını açıkladı.",
+      "neden_onemli": "Çok sayıda bireysel yatırımcının birikimini ve sermaye piyasasına güveni etkiliyor.",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/cumhurbaskani-yardimcisi-yilmaz-dan-fon-tasfiyesi-aciklamasi-p386143"
     },
     {
-      "baslik": "İmalat PMI 46,8 ile yedi ayın dibinde",
-      "ozet": "İSO Türkiye İmalat PMI kasımda 47,3'ten 46,8'e geriledi; sektördeki zayıflama 32. ayına girerken izlenen on sektörün tamamında üretim düştü.",
-      "neden_onemli": "Sanayide sipariş ve istihdam kaybının sürdüğüne işaret ediyor.",
-      "kaynak": "CNBC-e",
-      "url": "https://www.cnbce.com/veriler/iso-imalat-pmi-kasimda-geriledi-zayiflama-serisi-32-aya-ulasti-h42995"
+      "baslik": "Emekli düzenlemesi için yılbaşı hedefi",
+      "ozet": "Yılmaz, 17 milyonu aşkın emekliyi kapsayan ve prim günü ile emeklilik yaşını birlikte değerlendiren iyileştirme çalışmasının yılbaşından önce tamamlanmasının hedeflendiğini, asgari ücret sürecinin ise henüz başlamadığını söyledi.",
+      "neden_onemli": "Ocak zammı öncesinde milyonlarca emeklinin gelirini doğrudan ilgilendiriyor.",
+      "kaynak": "Gazete Kritik",
+      "url": "https://www.gazetekritik.com/ekonomi/emekli-maaslarinda-prim-ve-yas-duzenlemesi-cevdet-yilmaz-yil-sonu-hedefini-acikladi/417333"
     },
     {
-      "baslik": "Trump: Türkiye'ye F-35 vereceğiz",
-      "ozet": "ABD Başkanı Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini belirterek F-35'lerin verileceğini söyledi; Savunma Bakanı Hegseth ise kararın S-400'lerin başka ülkeye nakline bağlı olduğunu ifade etti.",
-      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren bir krizin çözümüne işaret edebilir.",
-      "kaynak": "Memurlar.net (AA)",
-      "url": "https://www.memurlar.net/haber/1185842/trump-tan-yeni-f-35-aciklamasi-turkiye-ye-ucaklari-verecegiz.html"
+      "baslik": "Türkiye, Suriye ve Ürdün demiryolu için mutabakata vardı",
+      "ozet": "Şam'daki üçlü ulaştırma bakanları toplantısında Hicaz Demiryolu'nun Suriye hattının yenilenmesi, karayolu bağlantıları ve sınır geçişlerinin hızlandırılmasını öngören tutanak imzalandı; Bakan Uraloğlu trenin gelecek yıl Şam'a ulaşabileceğini söyledi.",
+      "neden_onemli": "Türkiye'yi Körfez ve Kızıldeniz'e bağlayacak yeni bir ticaret koridorunun önünü açıyor.",
+      "kaynak": "Timeturk",
+      "url": "https://www.timeturk.com/turkiye-suriye-ve-urdun-arasinda-yeni-demiryolu-mutabakati"
     },
     {
-      "baslik": "GSS borçlarını silen enerji paketi Genel Kurul'da",
-      "ozet": "2017 öncesine ait ödenmemiş genel sağlık sigortası primlerinin tahsilinden vazgeçilmesini ve lisanssız yenilenebilir enerji tesislerine yeni düzenlemeler getiren kanun teklifinin TBMM'de görüşmeleri sürüyor.",
-      "neden_onemli": "Milyonlarca kişinin prim borcunu ve enerji yatırımlarını etkiliyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1185853/enerji-ve-gss-borclarini-iceren-kanun-teklifi-genel-kurul-da.html"
-    },
-    {
-      "baslik": "Fidan NATO toplantısında Karadeniz ve Ukrayna'yı gündeme getiriyor",
-      "ozet": "Dışişleri Bakanı Hakan Fidan, Brüksel'deki NATO Dışişleri Bakanları Toplantısı'nda Ankara Zirvesi kararları, Karadeniz güvenliği ve Ukrayna'ya destek başlıklarında Türkiye'nin görüşlerini aktarıyor.",
-      "neden_onemli": "Türkiye'nin ittifak içindeki rolünü ve savunma sanayii ticaretindeki kısıtlamaları doğrudan ilgilendiriyor.",
-      "kaynak": "İşçi Haber",
-      "url": "https://www.iscihaber.net/gundem/bakan-fidan-nato-toplantisi-icin-bruksele-gidiyor-gundem-karadeniz-ve-ukrayna/286778"
+      "baslik": "Bayraktar: Türkiye LNG'nin Avrupa'ya kapısı olabilir",
+      "ozet": "İstanbul'daki Dünya LNG Zirvesi'nde konuşan Enerji Bakanı, bu yılki gaz ithalatının yaklaşık dörtte birinin LNG olduğunu, günlük gazlaştırma kapasitesinin 200 milyon metreküpün üzerine, yeraltı depolamanın ise on yılda 17,6 milyar metreküpe çıkarılmasının hedeflendiğini açıkladı.",
+      "neden_onemli": "Enerji arz güvenliği ve Türkiye'nin bölgesel gaz merkezi olma hedefi açısından kritik.",
+      "kaynak": "İstanbul Ticaret Gazetesi (AA)",
+      "url": "https://istanbulticaretgazetesi.com/bakan-bayraktar-lng-hedefini-acikladi-turkiye-avrupaya-acilan-kapi-olabilir"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1804,
-      "olay": "Napolyon Bonapart, Paris'teki Notre-Dame Katedrali'nde düzenlenen törenle Fransızların İmparatoru olarak taç giydi."
+      "yil": 1920,
+      "olay": "TBMM Hükümeti ile Ermenistan arasında Gümrü Antlaşması imzalandı; bu, Ankara hükümetinin bir devletle imzaladığı ilk uluslararası antlaşma oldu."
     },
     {
-      "yil": 1942,
-      "olay": "Enrico Fermi liderliğindeki ekip, Chicago Üniversitesi'nde kurulan Chicago Pile-1 reaktöründe ilk kontrollü ve kendi kendini sürdüren nükleer zincirleme tepkimeyi gerçekleştirdi."
+      "yil": 1967,
+      "olay": "Cerrah Christiaan Barnard, Güney Afrika'nın Cape Town kentinde dünyanın ilk insandan insana kalp naklini gerçekleştirdi."
     },
     {
-      "yil": 1971,
-      "olay": "Altı emirliğin birleşmesiyle Birleşik Arap Emirlikleri kuruldu; bu tarih ülkenin ulusal günü olarak kutlanıyor."
+      "yil": 1992,
+      "olay": "Bir bilgisayardan cep telefonuna gönderilen \"Merry Christmas\" mesajıyla dünyanın ilk SMS'i iletildi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "İspanyolca (Latin Amerika)",
-    "deyim": "Camarón que se duerme se lo lleva la corriente.",
-    "anlam": "Uyuyan karidesi akıntı alır götürür; yani dikkatini kaybeden ya da harekete geçmeyen kişi fırsatları kaçırır.",
-    "kultur_notu": "Meksika'dan Arjantin'e kadar Latin Amerika'nın hemen her yerinde, özellikle ağır davrananlara tatlı bir uyarı olarak sıkça kullanılan bir atasözüdür.",
-    "ornek": "Kayıtların bugün bittiğini son anda fark edip hemen başvurdu; ne de olsa uyuyan karidesi akıntı alır götürür."
+    "dil": "Korece",
+    "deyim": "가는 말이 고와야 오는 말이 곱다",
+    "okunus": "Ganeun mari gowaya oneun mari gopda",
+    "anlam": "Giden söz güzel olmalı ki gelen söz de güzel olsun; yani başkalarına nazik davranırsan sana da nazik davranılır.",
+    "kultur_notu": "Kore'de karşılıklı saygıya ve hitap inceliğine verilen önemi yansıtan bu atasözü, çocuklara nezaket öğretilirken sıkça hatırlatılır.",
+    "ornek": "Komşusuyla tartışmak yerine gülümseyerek konuştu ve meseleyi kolayca çözdüler; giden söz güzel olunca gelen söz de güzel oluyor."
   },
   "bilim_kesif": {
-    "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler",
-    "ozet": "Japon, Çin ve Arap kaynaklarında 1181'de kaydedilen süpernovanın kalıntısı Pa 30, Gemini North teleskobuyla şimdiye kadarki en ayrıntılı biçimde görüntülendi; ışınsı uzantıların, her biri Neptün'ün yörüngesinden on kat geniş gaz düğümlerinden oluşan zincirler olduğu ortaya çıktı. Patlamadan sağ çıkan 'zombi yıldız' ise neredeyse hiç geri tepme almamış görünüyor ve bu durum nadir Iax türü süpernovaların nasıl işlediğine dair yeni ipuçları sunuyor.",
-    "kaynak": "ScienceDaily (The Astrophysical Journal)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    "baslik": "Ay toprağı benzerinde patates yetiştirildi",
+    "ozet": "Oregon Eyalet Üniversitesi araştırmacıları, Ay regolitini taklit eden topraklara yüzde 30 oranında solucan gübresi ekleyerek patatesleri Dünya toprağındaki kadar iyi büyütmeyi başardı; hasat edilen yumrular besin değerini korudu ve doğal toksin seviyesinde anlamlı bir artış görülmedi. NASA destekli çalışma, gelecekte Ay'da kalıcı üslerde besin üretiminin mümkün olabileceğine dair umut veriyor.",
+    "kaynak": "ScienceDaily (npj Microgravity)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W49",
@@ -110,8 +104,8 @@
     "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "Merak",
-    "metin": "Bildiğin bir yolu bugün başka bir gözle yürü: bir tabelayı, bir pencereyi, birinin gülüşünü ilk kez görüyormuş gibi bak. Merak, dünyayı değiştirmeden önce bakışını değiştirir; ve yenilenmiş bir bakış, sıradan bir günü bile keşfe dönüştürür."
+    "tema": "İlişkiler",
+    "metin": "Bir ilişkiyi büyüten çoğu zaman büyük jestler değil, sessizce tekrarlanan küçük ilgilerdir: hatırlanan bir ayrıntı, zamanında sorulan bir hal hatır. Bugün sevdiğin birine, hiçbir nedeni olmayan kısa bir iyilik bırak; bazen bir cümle, bir köprü kurmaya yeter."
   },
-  "aksam_sorusu": "Bugün ilk kez fark ettiğin küçük bir şey neydi, ve sana ne düşündürdü?"
+  "aksam_sorusu": "Bugün birinin sana gösterdiği küçük bir incelik var mıydı, ya da sen kime böyle bir an yaşattın?"
 }
