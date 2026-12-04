@@ -1,100 +1,107 @@
 {
-  "tarih": "2026-12-03",
-  "olusturulma": "2026-12-03T07:26:34+03:00",
+  "tarih": "2026-12-04",
+  "olusturulma": "2026-12-04T07:26:02+03:00",
   "dunya": [
     {
-      "baslik": "İran, Körfez petrol ihracatını hedef almakla tehdit etti",
-      "ozet": "İran Meclis Başkanı Kalibaf, ABD'nin İran limanlarına uyguladığı deniz ablukası sürerse Körfez ülkelerinin petrol ihracatının engelleneceğini söylerken Trump, İran'la bir anlaşma aramadıklarını açıkladı; Katar ise taraflar arasındaki temasların sürdüğünü bildirdi.",
-      "neden_onemli": "Hürmüz'deki gerilim küresel enerji arzını ve fiyatlarını doğrudan tehdit ediyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+      "baslik": "Hürmüz'de mayın krizi derinleşiyor",
+      "ozet": "İran Devrim Muhafızları, ABD uçaklarının koruması altında boğazdan çıkmaya çalışan bir petrol tankerinin mayına çarparak alev aldığını öne sürerken, İngiliz deniz izleme birimi kasımdan bu yana 17 tankerin vurulduğunu bildirdi; Trump ise ablukanın süreceğini ve bir anlaşmaya ihtiyaç duymadıklarını söyledi.",
+      "neden_onemli": "Brent petrolün 96 doların üzerine çıkmasıyla küresel enerji fiyatları baskı altında.",
+      "kaynak": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
     },
     {
-      "baslik": "Kiev saldırısında Alman Büyükelçiliği hasar gördü",
-      "ozet": "Rusya'nın Kiev'e düzenlediği İHA saldırısında en az sekiz kişi hayatını kaybetti, kent merkezindeki Alman Büyükelçiliği ile yakındaki opera binası zarar gördü; bir gün önceki saldırılarda da İngiltere büyükelçisinin konutu hasar almıştı.",
-      "neden_onemli": "Diplomatik binaların etkilenmesi Avrupa ile Rusya arasındaki gerilimi tırmandırıyor.",
+      "baslik": "AB, Rus turistlere vizeyi asgariye indirme kararı aldı",
+      "ozet": "Brüksel'de toplanan AB içişleri bakanları, Rus turist, sporcu ve spor takımlarına verilen vizelerin en aza indirilmesi, başvuruların daha sıkı incelenmesi ve biyometrik olmayan Rus pasaportlarına kısıtlama getirilmesi konusunda bağlayıcı olmayan bir taahhütte uzlaştı.",
+      "neden_onemli": "Avrupa'nın Rusya'ya yönelik hibrit saldırı kaygılarıyla baskıyı artırdığını gösteriyor.",
       "kaynak": "Euronews",
-      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+      "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
     },
     {
-      "baslik": "ABD Adalet Bakanlığı Nvidia'ya celp gönderdi",
-      "ozet": "Gelişmiş yapay zekâ çiplerinin Çin'e kaçırıldığı iddialarına yönelik ceza soruşturmasında Nvidia'dan tanık sıfatıyla kayıt istendi; CEO Jensen Huang Kongre'de kapalı oturumda ifade verdi ve bugün Senato'da açık oturuma çıkacak.",
-      "neden_onemli": "ABD-Çin teknoloji rekabetinde ihracat denetimlerinin sıkılaşabileceğine işaret ediyor.",
-      "kaynak": "ABC News",
-      "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+      "baslik": "Avrupalı güvenlik danışmanları Ukrayna barışı için Washington'da",
+      "ozet": "İngiltere, Fransa ve Almanya'nın ulusal güvenlik danışmanları, Ukrayna'daki savaşın sona erdirilmesi ve savaş sonrası Avrupa güvenliğini görüşmek üzere Washington'da senatörlerle bir araya geldi; heyetin ABD'li arabulucular Witkoff ve Kushner ile bugün de Dışişleri Bakanı Rubio ile görüşmesi bekleniyor.",
+      "neden_onemli": "Avrupa'nın barış müzakerelerinde masada yer alma çabasını yansıtıyor.",
+      "kaynak": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/92013"
     },
     {
-      "baslik": "Efsanevi yatırımcı Warren Buffett 96 yaşında öldü",
-      "ozet": "Berkshire Hathaway'i dünyanın en büyük şirketlerinden birine dönüştüren Buffett'ın ölümünün ardından şirketin yönetimi CEO Greg Abel ve Yönetim Kurulu Başkanı Howard Buffett'ta bulunuyor; servetinin büyük kısmı bir hayır vakfına aktarılacak.",
-      "neden_onemli": "Küresel yatırım dünyasında bir dönemin kapanışı ve dev bir servetin hayır amaçlı devri.",
-      "kaynak": "Fortune",
-      "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+      "baslik": "Nvidia CEO'su Senato'da çiplerin kaçırıldığını kabul etti",
+      "ozet": "Jensen Huang, ABD Senatosu Bankacılık Komitesi'ndeki sert sorgulamada şirketin güçlü yapay zekâ çiplerinin yurt dışına kaçırıldığını kabul etti; ifade, Çin'e çip aktarımı iddialarını içeren skandalı daha da büyüttü.",
+      "neden_onemli": "ABD'nin çip ihracat denetimlerini sıkılaştırma ihtimalini ve ABD-Çin teknoloji rekabetini doğrudan etkiliyor.",
+      "kaynak": "The Standard",
+      "url": "https://www.thestandard.com.hk/news/article/350431/Morning-Recap-December-4-2026"
     },
     {
-      "baslik": "BM: Afrika Boynuzu'nda kıtlık alarmı",
-      "ozet": "BM Genel Sekreteri, Somali, Güney Sudan ve Sudan'da kıtlık uyarılarının kırmızı alarm verdiğini belirterek bölgedeki gıda krizine dikkat çekti.",
-      "neden_onemli": "Milyonlarca insanın gıda güvenliği ve uluslararası insani yardım kapasitesi söz konusu.",
-      "kaynak": "Al Jazeera (Daily Digest derlemesi)",
-      "url": "https://dailydigest.com/story/un-chief-raises-concerns-over-famine-threat-in-the-horn-of-africa-880455/"
+      "baslik": "İngiltere'nin elektrik şebekesi yöneticisi istifa etti",
+      "ozet": "Ulusal şebeke operatörü NESO'nun başkanı Fintan Slye, acil arz uyarıları ve olası elektrik kesintisi kaygıları üzerine artan baskının ardından görevinden ayrıldı; hükümet de yönetim değişikliğini destekledi.",
+      "neden_onemli": "Avrupa'nın büyük ekonomilerinden birinde enerji arz güvenliğine dair kaygıları öne çıkarıyor.",
+      "kaynak": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Fon tasfiyesinde ödemeler güncel değerle yapılacak",
-      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, SPK'nın eylülde tasfiye kararı aldığı 131 fona ilişkin olağanüstü tasfiye programının sona erdiğini, bazı fonlarda şişirilmiş fiyatlama görüldüğünü ve kalan ödemelerin portföylerin güncel değeri üzerinden yapılacağını açıkladı.",
-      "neden_onemli": "Çok sayıda bireysel yatırımcının birikimini ve sermaye piyasasına güveni etkiliyor.",
+      "baslik": "Kasım enflasyonu yıllık yüzde 30,08 oldu",
+      "ozet": "TÜİK verilerine göre tüketici fiyatları kasımda aylık yüzde 1,11 artarken yıllık enflasyon yüzde 30,08'e, yılbaşından bu yana kümülatif artış ise yüzde 28,94'e ulaştı.",
+      "neden_onemli": "Memur ve emekli zamları ile asgari ücret pazarlığına temel oluşturuyor.",
       "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/cumhurbaskani-yardimcisi-yilmaz-dan-fon-tasfiyesi-aciklamasi-p386143"
+      "url": "https://www.sozcu.com.tr/son-dakika-tuik-kasim-ayi-enflasyonu-acikladi-p386335"
     },
     {
-      "baslik": "Emekli düzenlemesi için yılbaşı hedefi",
-      "ozet": "Yılmaz, 17 milyonu aşkın emekliyi kapsayan ve prim günü ile emeklilik yaşını birlikte değerlendiren iyileştirme çalışmasının yılbaşından önce tamamlanmasının hedeflendiğini, asgari ücret sürecinin ise henüz başlamadığını söyledi.",
-      "neden_onemli": "Ocak zammı öncesinde milyonlarca emeklinin gelirini doğrudan ilgilendiriyor.",
-      "kaynak": "Gazete Kritik",
-      "url": "https://www.gazetekritik.com/ekonomi/emekli-maaslarinda-prim-ve-yas-duzenlemesi-cevdet-yilmaz-yil-sonu-hedefini-acikladi/417333"
+      "baslik": "Kasımda ihracat rekoru: 24,6 milyar dolar",
+      "ozet": "Ticaret Bakanı Bolat, kasım ihracatının yıllık yüzde 9,1 artışla 24,56 milyar dolara, son 12 aylık ihracatın ise 287,7 milyar dolarla Cumhuriyet tarihinin rekoruna ulaştığını açıkladı; aynı ay ithalat yüzde 14,7 artışla yaklaşık 35 milyar dolar oldu.",
+      "neden_onemli": "Dış ticaret dengesi ve büyüme görünümü açısından önemli bir gösterge.",
+      "kaynak": "Takvim",
+      "url": "https://www.takvim.com.tr/ekonomi/2026/12/03/ihracatta-kasim-ayinda-cumhuriyet-rekoru-kirildi"
     },
     {
-      "baslik": "Türkiye, Suriye ve Ürdün demiryolu için mutabakata vardı",
-      "ozet": "Şam'daki üçlü ulaştırma bakanları toplantısında Hicaz Demiryolu'nun Suriye hattının yenilenmesi, karayolu bağlantıları ve sınır geçişlerinin hızlandırılmasını öngören tutanak imzalandı; Bakan Uraloğlu trenin gelecek yıl Şam'a ulaşabileceğini söyledi.",
-      "neden_onemli": "Türkiye'yi Körfez ve Kızıldeniz'e bağlayacak yeni bir ticaret koridorunun önünü açıyor.",
+      "baslik": "Cevdet Yılmaz Tahran'da EİT Zirvesi'nde",
+      "ozet": "Cumhurbaşkanı Yardımcısı Yılmaz, ABD ablukası sürerken Tahran'da düzenlenen 18. Ekonomik İşbirliği Teşkilatı Zirvesi'ne katılıyor ve İran Cumhurbaşkanı Pezeşkiyan ile görüşüyor; zirvede 2035'e uzanan bölgesel ekonomik yol haritasının onaylanması bekleniyor.",
+      "neden_onemli": "Türkiye'nin İran savaşı ortamında bölgesel diplomasi ve ticaret rolünü gösteriyor.",
+      "kaynak": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege"
+    },
+    {
+      "baslik": "Asgari ücret komisyonu 9 Aralık'ta toplanıyor",
+      "ozet": "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapacak; dört toplantı öngörülen sürecin sonunda yeni asgari ücretin 31 Aralık'a kadar açıklanması hedefleniyor.",
+      "neden_onemli": "Doğrudan yaklaşık 8 milyon çalışanın gelirini belirleyecek.",
+      "kaynak": "CNN Türk",
+      "url": "https://www.cnnturk.com/ekonomi/son-dakika-asgari-ucret-komisyonunun-toplanma-tarihleri-belli-oldu-3500447"
+    },
+    {
+      "baslik": "2027 bütçesi pazartesi Genel Kurul'a geliyor",
+      "ozet": "Plan ve Bütçe Komisyonu'ndan geçen 2027 Merkezi Yönetim Bütçe Kanunu Teklifi için Genel Kurul görüşmeleri 7 Aralık'ta başlayacak; 14 günlük maratonun ardından teklifin 20 Aralık'ta kabul edilmesi hedefleniyor.",
+      "neden_onemli": "Gelecek yılın kamu harcama ve vergi önceliklerini belirliyor.",
       "kaynak": "Timeturk",
-      "url": "https://www.timeturk.com/turkiye-suriye-ve-urdun-arasinda-yeni-demiryolu-mutabakati"
-    },
-    {
-      "baslik": "Bayraktar: Türkiye LNG'nin Avrupa'ya kapısı olabilir",
-      "ozet": "İstanbul'daki Dünya LNG Zirvesi'nde konuşan Enerji Bakanı, bu yılki gaz ithalatının yaklaşık dörtte birinin LNG olduğunu, günlük gazlaştırma kapasitesinin 200 milyon metreküpün üzerine, yeraltı depolamanın ise on yılda 17,6 milyar metreküpe çıkarılmasının hedeflendiğini açıkladı.",
-      "neden_onemli": "Enerji arz güvenliği ve Türkiye'nin bölgesel gaz merkezi olma hedefi açısından kritik.",
-      "kaynak": "İstanbul Ticaret Gazetesi (AA)",
-      "url": "https://istanbulticaretgazetesi.com/bakan-bayraktar-lng-hedefini-acikladi-turkiye-avrupaya-acilan-kapi-olabilir"
+      "url": "https://www.timeturk.com/2027-butcesi-komisyondan-cikti-genel-kurul-7-aralikta"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1920,
-      "olay": "TBMM Hükümeti ile Ermenistan arasında Gümrü Antlaşması imzalandı; bu, Ankara hükümetinin bir devletle imzaladığı ilk uluslararası antlaşma oldu."
+      "yil": 1791,
+      "olay": "Dünyanın hâlâ yayımlanan en eski pazar gazetesi olan İngiliz The Observer'ın ilk sayısı çıktı."
     },
     {
-      "yil": 1967,
-      "olay": "Cerrah Christiaan Barnard, Güney Afrika'nın Cape Town kentinde dünyanın ilk insandan insana kalp naklini gerçekleştirdi."
+      "yil": 1829,
+      "olay": "Britanya Hindistanı'nda Genel Vali Lord William Bentinck, dul kadınların kocalarının ölü yakma ateşinde yakılması geleneği olan satiyi yasakladı."
     },
     {
-      "yil": 1992,
-      "olay": "Bir bilgisayardan cep telefonuna gönderilen \"Merry Christmas\" mesajıyla dünyanın ilk SMS'i iletildi."
+      "yil": 1945,
+      "olay": "ABD Senatosu, 65'e karşı 7 oyla ülkenin Birleşmiş Milletler'e katılımını onayladı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Korece",
-    "deyim": "가는 말이 고와야 오는 말이 곱다",
-    "okunus": "Ganeun mari gowaya oneun mari gopda",
-    "anlam": "Giden söz güzel olmalı ki gelen söz de güzel olsun; yani başkalarına nazik davranırsan sana da nazik davranılır.",
-    "kultur_notu": "Kore'de karşılıklı saygıya ve hitap inceliğine verilen önemi yansıtan bu atasözü, çocuklara nezaket öğretilirken sıkça hatırlatılır.",
-    "ornek": "Komşusuyla tartışmak yerine gülümseyerek konuştu ve meseleyi kolayca çözdüler; giden söz güzel olunca gelen söz de güzel oluyor."
+    "dil": "Arapça",
+    "deyim": "الصبر مفتاح الفرج",
+    "okunus": "As-sabru miftâhu'l-farac",
+    "anlam": "Sabır, ferahlığın (sıkıntıdan kurtuluşun) anahtarıdır.",
+    "kultur_notu": "Arap dünyasında zor günlerde birbirine teselli vermek için sıkça söylenen bu söz, Türkçedeki \"sabrın sonu selamettir\" anlayışının yakın bir akrabasıdır.",
+    "ornek": "Aylardır süren tadilat nihayet bitince annem gülümseyip \"Gördün mü, sabır ferahlığın anahtarıymış\" dedi."
   },
   "bilim_kesif": {
-    "baslik": "Ay toprağı benzerinde patates yetiştirildi",
-    "ozet": "Oregon Eyalet Üniversitesi araştırmacıları, Ay regolitini taklit eden topraklara yüzde 30 oranında solucan gübresi ekleyerek patatesleri Dünya toprağındaki kadar iyi büyütmeyi başardı; hasat edilen yumrular besin değerini korudu ve doğal toksin seviyesinde anlamlı bir artış görülmedi. NASA destekli çalışma, gelecekte Ay'da kalıcı üslerde besin üretiminin mümkün olabileceğine dair umut veriyor.",
-    "kaynak": "ScienceDaily (npj Microgravity)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    "baslik": "Ameliyatsız beyin-bilgisayar arayüzüyle düşünceyle oyun oynandı",
+    "ozet": "Yale Üniversitesi araştırmacıları, gerçek zamanlı fMR taramalarını kullanarak gönüllülerin sanal bir karakteri yalnızca düşünceleriyle yönetmesini sağlayan, implant gerektirmeyen bir arayüz geliştirdi; arayüz beynin doğal etkinlik örüntülerine uyarlandığında katılımcılar bir saatten kısa sürede kontrolü öğrendi. Nature Neuroscience'ta yayımlanan çalışma, felçli hastalar için daha hızlı öğrenilen iletişim ve hareket sistemlerinin önünü açabilir.",
+    "kaynak": "ScienceDaily (Nature Neuroscience)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W49",
@@ -104,8 +111,8 @@
     "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "İlişkiler",
-    "metin": "Bir ilişkiyi büyüten çoğu zaman büyük jestler değil, sessizce tekrarlanan küçük ilgilerdir: hatırlanan bir ayrıntı, zamanında sorulan bir hal hatır. Bugün sevdiğin birine, hiçbir nedeni olmayan kısa bir iyilik bırak; bazen bir cümle, bir köprü kurmaya yeter."
+    "tema": "Dinlenme",
+    "metin": "Dinlenmek, yarım bırakılmış bir iş değil; toprağın nadasa bırakılması gibi, bir sonraki filizin hazırlığıdır. Bugün kendine suçluluk duymadan birkaç sessiz dakika tanı; durduğunda kaybetmezsin, yeniden nefes alırsın."
   },
-  "aksam_sorusu": "Bugün birinin sana gösterdiği küçük bir incelik var mıydı, ya da sen kime böyle bir an yaşattın?"
+  "aksam_sorusu": "Bugün seni gerçekten dinlendiren, kısa da olsa bir an hangisiydi?"
 }
