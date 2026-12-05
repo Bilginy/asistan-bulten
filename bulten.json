@@ -1,107 +1,106 @@
 {
-  "tarih": "2026-12-04",
-  "olusturulma": "2026-12-04T07:26:02+03:00",
+  "tarih": "2026-12-05",
+  "olusturulma": "2026-12-05T07:27:11+03:00",
   "dunya": [
     {
-      "baslik": "Hürmüz'de mayın krizi derinleşiyor",
-      "ozet": "İran Devrim Muhafızları, ABD uçaklarının koruması altında boğazdan çıkmaya çalışan bir petrol tankerinin mayına çarparak alev aldığını öne sürerken, İngiliz deniz izleme birimi kasımdan bu yana 17 tankerin vurulduğunu bildirdi; Trump ise ablukanın süreceğini ve bir anlaşmaya ihtiyaç duymadıklarını söyledi.",
-      "neden_onemli": "Brent petrolün 96 doların üzerine çıkmasıyla küresel enerji fiyatları baskı altında.",
+      "baslik": "ABD'ye ait F-16 Hürmüz yakınında düştü",
+      "ozet": "Hürmüz Boğazı yakınında görev uçuşundaki bir ABD F-16 savaş uçağı düştü, pilot insansız bir deniz aracıyla kurtarıldı; ABD düşüşün nedenini araştırırken düşman ateşi ihtimali de dışlanmıyor.",
+      "neden_onemli": "Şubattan beri süren ABD-İran savaşında yeni bir tırmanma riskine işaret ediyor.",
+      "kaynak": "Al-Monitor (Reuters)",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-great-shape"
+    },
+    {
+      "baslik": "ABD ekonomisi kasımda beklenmedik şekilde istihdam kaybetti",
+      "ozet": "Tarım dışı istihdam kasımda 90 bin artış beklentisine karşın 6 bin azaldı, önceki aylar aşağı revize edildi; işsizlik oranı ise iş gücüne katılımın düşmesiyle yüzde 4,0'a geriledi.",
+      "neden_onemli": "Fed'in faiz patikasını ve küresel piyasaların yönünü doğrudan etkiliyor.",
+      "kaynak": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261205/us-suffers-surprise-job-losses-in-november-but-labor-market-not-unraveling"
+    },
+    {
+      "baslik": "Petrol, zayıf ABD verisiyle haftayı düşüşle kapattı",
+      "ozet": "Brent petrol cuma günü yüzde 1,4 düşüşle 91,63 dolara, WTI 83,15 dolara geriledi; zayıf istihdam verisi, piyasalardaki riskten kaçış ve 2027'de arz fazlası beklentisi fiyatları baskıladı.",
+      "neden_onemli": "Hürmüz'deki saldırılara rağmen enerji fiyatlarında yön arayışını gösteriyor.",
+      "kaynak": "Rigzone (Bloomberg)",
+      "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+    },
+    {
+      "baslik": "Rusya'dan İngiltere ve Fransa'ya 'sahte görüşme' gerilimi",
+      "ozet": "Rusya, Macron ile Burnham arasında geçtiğini öne sürdüğü ve Kaliningrad ile Kırım'a değinen bir görüşme dökümü nedeniyle iki ülkenin büyükelçilerini çağırdı; Londra ve Paris görüşmenin hiç yapılmadığını, bunun kaba bir dezenformasyon girişimi olduğunu açıkladı.",
+      "neden_onemli": "Ukrayna barış görüşmeleri öncesinde Rusya-Avrupa gerilimini artırıyor.",
       "kaynak": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/"
     },
     {
-      "baslik": "AB, Rus turistlere vizeyi asgariye indirme kararı aldı",
-      "ozet": "Brüksel'de toplanan AB içişleri bakanları, Rus turist, sporcu ve spor takımlarına verilen vizelerin en aza indirilmesi, başvuruların daha sıkı incelenmesi ve biyometrik olmayan Rus pasaportlarına kısıtlama getirilmesi konusunda bağlayıcı olmayan bir taahhütte uzlaştı.",
-      "neden_onemli": "Avrupa'nın Rusya'ya yönelik hibrit saldırı kaygılarıyla baskıyı artırdığını gösteriyor.",
-      "kaynak": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum"
-    },
-    {
-      "baslik": "Avrupalı güvenlik danışmanları Ukrayna barışı için Washington'da",
-      "ozet": "İngiltere, Fransa ve Almanya'nın ulusal güvenlik danışmanları, Ukrayna'daki savaşın sona erdirilmesi ve savaş sonrası Avrupa güvenliğini görüşmek üzere Washington'da senatörlerle bir araya geldi; heyetin ABD'li arabulucular Witkoff ve Kushner ile bugün de Dışişleri Bakanı Rubio ile görüşmesi bekleniyor.",
-      "neden_onemli": "Avrupa'nın barış müzakerelerinde masada yer alma çabasını yansıtıyor.",
-      "kaynak": "Kyiv Post",
-      "url": "https://www.kyivpost.com/post/92013"
-    },
-    {
-      "baslik": "Nvidia CEO'su Senato'da çiplerin kaçırıldığını kabul etti",
-      "ozet": "Jensen Huang, ABD Senatosu Bankacılık Komitesi'ndeki sert sorgulamada şirketin güçlü yapay zekâ çiplerinin yurt dışına kaçırıldığını kabul etti; ifade, Çin'e çip aktarımı iddialarını içeren skandalı daha da büyüttü.",
-      "neden_onemli": "ABD'nin çip ihracat denetimlerini sıkılaştırma ihtimalini ve ABD-Çin teknoloji rekabetini doğrudan etkiliyor.",
-      "kaynak": "The Standard",
-      "url": "https://www.thestandard.com.hk/news/article/350431/Morning-Recap-December-4-2026"
-    },
-    {
-      "baslik": "İngiltere'nin elektrik şebekesi yöneticisi istifa etti",
-      "ozet": "Ulusal şebeke operatörü NESO'nun başkanı Fintan Slye, acil arz uyarıları ve olası elektrik kesintisi kaygıları üzerine artan baskının ardından görevinden ayrıldı; hükümet de yönetim değişikliğini destekledi.",
-      "neden_onemli": "Avrupa'nın büyük ekonomilerinden birinde enerji arz güvenliğine dair kaygıları öne çıkarıyor.",
-      "kaynak": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts"
+      "baslik": "Edmundo González sürgünden Venezuela'ya döndü",
+      "ozet": "2024 seçimlerinin galibi olarak pek çok ülkece tanınan muhalefet lideri Edmundo González, İspanya'da geçen yaklaşık 26 aylık sürgünün ardından Caracas'a döndü ve havalimanında María Corina Machado tarafından karşılandı.",
+      "neden_onemli": "Maduro sonrası Venezuela'da siyasi geçiş sürecinin kritik bir eşiği.",
+      "kaynak": "Proceso",
+      "url": "https://www.proceso.com.mx/internacional/2026/12/4/excandidato-presidencial-opositor-edmundo-gonzalez-regresa-del-exilio-384845.html"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Kasım enflasyonu yıllık yüzde 30,08 oldu",
-      "ozet": "TÜİK verilerine göre tüketici fiyatları kasımda aylık yüzde 1,11 artarken yıllık enflasyon yüzde 30,08'e, yılbaşından bu yana kümülatif artış ise yüzde 28,94'e ulaştı.",
-      "neden_onemli": "Memur ve emekli zamları ile asgari ücret pazarlığına temel oluşturuyor.",
-      "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/son-dakika-tuik-kasim-ayi-enflasyonu-acikladi-p386335"
+      "baslik": "Terörsüz Türkiye İzleme Komisyonu ilk kez toplandı",
+      "ozet": "TBMM Başkanı Numan Kurtulmuş başkanlığında toplanan İzleme Komisyonu, süreci denetleyecek çalışma usul ve esaslarını oy birliğiyle kabul etti; Kurtulmuş komisyonun yürütme ile yasama arasında köprü olacağını söyledi.",
+      "neden_onemli": "Silah bırakma sürecinin meclis denetimini kurumsallaştırıyor.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1186096/izleme-komisyonu-toplandi.html"
     },
     {
-      "baslik": "Kasımda ihracat rekoru: 24,6 milyar dolar",
-      "ozet": "Ticaret Bakanı Bolat, kasım ihracatının yıllık yüzde 9,1 artışla 24,56 milyar dolara, son 12 aylık ihracatın ise 287,7 milyar dolarla Cumhuriyet tarihinin rekoruna ulaştığını açıkladı; aynı ay ithalat yüzde 14,7 artışla yaklaşık 35 milyar dolar oldu.",
-      "neden_onemli": "Dış ticaret dengesi ve büyüme görünümü açısından önemli bir gösterge.",
-      "kaynak": "Takvim",
-      "url": "https://www.takvim.com.tr/ekonomi/2026/12/03/ihracatta-kasim-ayinda-cumhuriyet-rekoru-kirildi"
+      "baslik": "Tek kullanımlık plastiklere kademeli yasak getirildi",
+      "ozet": "Resmî Gazete'de yayımlanan yönetmelikle 2028'den itibaren plastik içerik etiketi zorunlu olacak, karıştırıcı ve kulak çubuğu gibi ürünler Temmuz 2028'de, plastik çatal-bıçak, pipet, tabak ve köpük kaplar ise Temmuz 2029'da yasaklanacak.",
+      "neden_onemli": "Gıda, perakende ve ambalaj sektörlerini ve günlük tüketimi doğrudan etkileyecek.",
+      "kaynak": "Milli Gazete",
+      "url": "https://www.milligazete.com.tr/resmi-gazetede-yayimlandi-tek-kullanimlik-plastiklere-yasak"
     },
     {
-      "baslik": "Cevdet Yılmaz Tahran'da EİT Zirvesi'nde",
-      "ozet": "Cumhurbaşkanı Yardımcısı Yılmaz, ABD ablukası sürerken Tahran'da düzenlenen 18. Ekonomik İşbirliği Teşkilatı Zirvesi'ne katılıyor ve İran Cumhurbaşkanı Pezeşkiyan ile görüşüyor; zirvede 2035'e uzanan bölgesel ekonomik yol haritasının onaylanması bekleniyor.",
-      "neden_onemli": "Türkiye'nin İran savaşı ortamında bölgesel diplomasi ve ticaret rolünü gösteriyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege"
+      "baslik": "Swap hariç net rezerv 2,5 yıl sonra eksiye düştü",
+      "ozet": "TCMB'nin toplam rezervleri 27 Kasım haftasında 136,7 milyar dolara gerileyerek Mayıs 2024'ten bu yana en düşük seviyeye inerken swap hariç net rezervler eksi 112 milyon dolara düştü; Merkez Bankası'nın eylül ortasından bu yana yaklaşık 43 milyar dolar döviz sattığı hesaplanıyor.",
+      "neden_onemli": "10 Aralık'taki PPK toplantısında faiz indirimi ihtimalini zorlaştırıyor.",
+      "kaynak": "Memurlar.net (Ekonomim)",
+      "url": "https://www.memurlar.net/haber/1186086/fon-krizi-sonrasi-43-milyar-dolarlik-doviz-satisi.html"
     },
     {
-      "baslik": "Asgari ücret komisyonu 9 Aralık'ta toplanıyor",
-      "ozet": "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapacak; dört toplantı öngörülen sürecin sonunda yeni asgari ücretin 31 Aralık'a kadar açıklanması hedefleniyor.",
-      "neden_onemli": "Doğrudan yaklaşık 8 milyon çalışanın gelirini belirleyecek.",
-      "kaynak": "CNN Türk",
-      "url": "https://www.cnnturk.com/ekonomi/son-dakika-asgari-ucret-komisyonunun-toplanma-tarihleri-belli-oldu-3500447"
+      "baslik": "OECD, Türkiye için 2027 büyüme beklentisini yüzde 3,5 olarak açıkladı",
+      "ozet": "OECD, Türkiye ekonomisinin 2026'da yüzde 2,7, 2027'de yüzde 3,5, 2028'de yüzde 3,9 büyümesini beklediğini, enflasyon beklentileri hedefin üzerinde kaldığı için para politikasının sıkı tutulması gerektiğini bildirdi.",
+      "neden_onemli": "Uluslararası kurumların Türkiye ekonomisine bakışını ve politika önerilerini yansıtıyor.",
+      "kaynak": "Ekotürk",
+      "url": "https://www.ekoturk.com/ekonomi-verileri/oecd-turkiyenin-2027de-yuzde-3-5-buyumesini-bekliyor"
     },
     {
-      "baslik": "2027 bütçesi pazartesi Genel Kurul'a geliyor",
-      "ozet": "Plan ve Bütçe Komisyonu'ndan geçen 2027 Merkezi Yönetim Bütçe Kanunu Teklifi için Genel Kurul görüşmeleri 7 Aralık'ta başlayacak; 14 günlük maratonun ardından teklifin 20 Aralık'ta kabul edilmesi hedefleniyor.",
-      "neden_onemli": "Gelecek yılın kamu harcama ve vergi önceliklerini belirliyor.",
-      "kaynak": "Timeturk",
-      "url": "https://www.timeturk.com/2027-butcesi-komisyondan-cikti-genel-kurul-7-aralikta"
+      "baslik": "Dışişleri Bakanı Fidan Doha Forumu'nda",
+      "ozet": "Hakan Fidan, \"Küresel Güveni Yeniden Tanımlamak\" temasıyla 5-6 Aralık'ta düzenlenen 24. Doha Forumu'nun açılış paneline katılacak ve forum marjında ikili ve çok taraflı görüşmeler yapacak.",
+      "neden_onemli": "ABD-İran savaşı ve Gazze ateşkesi gündemindeki bölgesel diplomasi açısından önemli bir platform.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bugun-katarda-24-doha-forumuna-katilacak/4148086"
     }
   ],
   "tarihte_bugun": [
     {
       "yil": 1791,
-      "olay": "Dünyanın hâlâ yayımlanan en eski pazar gazetesi olan İngiliz The Observer'ın ilk sayısı çıktı."
+      "olay": "Besteci Wolfgang Amadeus Mozart, henüz 35 yaşındayken Viyana'da hayatını kaybetti; Requiem'i yarım kaldı."
     },
     {
-      "yil": 1829,
-      "olay": "Britanya Hindistanı'nda Genel Vali Lord William Bentinck, dul kadınların kocalarının ölü yakma ateşinde yakılması geleneği olan satiyi yasakladı."
+      "yil": 1933,
+      "olay": "ABD Anayasası'na eklenen 21. Değişiklik'in onaylanmasıyla 13 yıllık içki yasağı sona erdi."
     },
     {
-      "yil": 1945,
-      "olay": "ABD Senatosu, 65'e karşı 7 oyla ülkenin Birleşmiş Milletler'e katılımını onayladı."
+      "yil": 1934,
+      "olay": "TBMM'de yapılan anayasa değişikliğiyle Türk kadınlarına milletvekili seçme ve seçilme hakkı tanındı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Arapça",
-    "deyim": "الصبر مفتاح الفرج",
-    "okunus": "As-sabru miftâhu'l-farac",
-    "anlam": "Sabır, ferahlığın (sıkıntıdan kurtuluşun) anahtarıdır.",
-    "kultur_notu": "Arap dünyasında zor günlerde birbirine teselli vermek için sıkça söylenen bu söz, Türkçedeki \"sabrın sonu selamettir\" anlayışının yakın bir akrabasıdır.",
-    "ornek": "Aylardır süren tadilat nihayet bitince annem gülümseyip \"Gördün mü, sabır ferahlığın anahtarıymış\" dedi."
+    "dil": "Zuluca",
+    "deyim": "Umuntu ngumuntu ngabantu",
+    "anlam": "İnsan, ancak diğer insanlar sayesinde insandır.",
+    "kultur_notu": "Güney Afrika'daki \"ubuntu\" felsefesinin özünü taşıyan bu söz, kişinin kimliğini ve değerini topluluğuyla kurduğu bağlarda gören bir dünya görüşünü anlatır.",
+    "ornek": "Taşınırken bütün mahalle yardıma koşunca babaannem gülümseyip \"İnsan, başkaları sayesinde insan oluyor\" dedi."
   },
   "bilim_kesif": {
-    "baslik": "Ameliyatsız beyin-bilgisayar arayüzüyle düşünceyle oyun oynandı",
-    "ozet": "Yale Üniversitesi araştırmacıları, gerçek zamanlı fMR taramalarını kullanarak gönüllülerin sanal bir karakteri yalnızca düşünceleriyle yönetmesini sağlayan, implant gerektirmeyen bir arayüz geliştirdi; arayüz beynin doğal etkinlik örüntülerine uyarlandığında katılımcılar bir saatten kısa sürede kontrolü öğrendi. Nature Neuroscience'ta yayımlanan çalışma, felçli hastalar için daha hızlı öğrenilen iletişim ve hareket sistemlerinin önünü açabilir.",
-    "kaynak": "ScienceDaily (Nature Neuroscience)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
+    "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü",
+    "ozet": "Yeni Zelanda'da bir zamanlar yalnızca tek bir adada kalan dev böcek wētāpunga, 15 yıllık üretme ve doğaya salma programıyla 11 binden fazla bireyin sekiz adaya ve iki koruma alanına bırakılmasının ardından yeniden çoğalmaya başladı. Bazı adalarda en az dört kuşağın doğada doğmuş olması, kalıcı popülasyonların oluştuğunu gösteriyor.",
+    "kaynak": "ScienceDaily (New Zealand Journal of Zoology)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W49",
@@ -111,8 +110,8 @@
     "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Dinlenmek, yarım bırakılmış bir iş değil; toprağın nadasa bırakılması gibi, bir sonraki filizin hazırlığıdır. Bugün kendine suçluluk duymadan birkaç sessiz dakika tanı; durduğunda kaybetmezsin, yeniden nefes alırsın."
+    "tema": "Bağlar",
+    "metin": "Hiçbirimiz kendi kendimizin eseri değiliz; bir büyüğümüzün sabrı, bir dostun zamanında gelen sesi, bir yabancının küçük nezaketi bizi bugünkü hâlimize taşıdı. Bugün o görünmez ağın bir ilmeği ol: birine yazdığın tek bir cümle, sandığından uzağa ulaşabilir."
   },
-  "aksam_sorusu": "Bugün seni gerçekten dinlendiren, kısa da olsa bir an hangisiydi?"
+  "aksam_sorusu": "Bugün kimin varlığı gününe sessizce iyi geldi ve bunu ona söyleyebildin mi?"
 }
