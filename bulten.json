@@ -1,106 +1,99 @@
 {
-  "tarih": "2026-12-05",
-  "olusturulma": "2026-12-05T07:27:11+03:00",
+  "tarih": "2026-12-06",
+  "olusturulma": "2026-12-06T07:25:33+03:00",
   "dunya": [
     {
-      "baslik": "ABD'ye ait F-16 Hürmüz yakınında düştü",
-      "ozet": "Hürmüz Boğazı yakınında görev uçuşundaki bir ABD F-16 savaş uçağı düştü, pilot insansız bir deniz aracıyla kurtarıldı; ABD düşüşün nedenini araştırırken düşman ateşi ihtimali de dışlanmıyor.",
-      "neden_onemli": "Şubattan beri süren ABD-İran savaşında yeni bir tırmanma riskine işaret ediyor.",
-      "kaynak": "Al-Monitor (Reuters)",
-      "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-fighter-jet-goes-down-near-iran-trump-says-pilot-great-shape"
+      "baslik": "Hürmüz'de düşen F-16 için 'dost ateşi' soruşturması",
+      "ozet": "ABD Merkez Kuvvetler Komutanlığı, cuma günü Hürmüz Boğazı'nda düşen F-16'nın İran seyir füzesine ateş eden başka bir ABD uçağı tarafından yanlışlıkla vurulmuş olabileceğini araştırıyor; İran füzesi ihtimali de masada.",
+      "neden_onemli": "Bölgede gemilere yönelik saldırıların yoğunlaştığı bir dönemde ABD-İran savaşındaki kırılganlığı gösteriyor.",
+      "kaynak": "The Philadelphia Inquirer",
+      "url": "https://www.inquirer.com/news/nation-world/air-force-f16-down-strait-hormuz-investigation-friendly-fire-iran-drone-20261205.html"
     },
     {
-      "baslik": "ABD ekonomisi kasımda beklenmedik şekilde istihdam kaybetti",
-      "ozet": "Tarım dışı istihdam kasımda 90 bin artış beklentisine karşın 6 bin azaldı, önceki aylar aşağı revize edildi; işsizlik oranı ise iş gücüne katılımın düşmesiyle yüzde 4,0'a geriledi.",
-      "neden_onemli": "Fed'in faiz patikasını ve küresel piyasaların yönünü doğrudan etkiliyor.",
-      "kaynak": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20261205/us-suffers-surprise-job-losses-in-november-but-labor-market-not-unraveling"
+      "baslik": "Doha Forumu'nda İran'dan 'her an kontrolden çıkabilir' uyarısı",
+      "ozet": "İran Dışişleri Bakanı Arakçi, ABD ile savaşın güven inşa edilene kadar tehlikeli kalacağını ve barış önerilerinin haziran mutabakatına dayandığını söylerken Katar Başbakanı arabuluculuğun zaman zaman çıkmaza girdiğini kabul etti.",
+      "neden_onemli": "Enerji yollarını kapatan savaşı sona erdirecek diplomasinin tıkandığına işaret ediyor.",
+      "kaynak": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
     },
     {
-      "baslik": "Petrol, zayıf ABD verisiyle haftayı düşüşle kapattı",
-      "ozet": "Brent petrol cuma günü yüzde 1,4 düşüşle 91,63 dolara, WTI 83,15 dolara geriledi; zayıf istihdam verisi, piyasalardaki riskten kaçış ve 2027'de arz fazlası beklentisi fiyatları baskıladı.",
-      "neden_onemli": "Hürmüz'deki saldırılara rağmen enerji fiyatlarında yön arayışını gösteriyor.",
-      "kaynak": "Rigzone (Bloomberg)",
-      "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+      "baslik": "AB, İngiltere ve NATO'dan Rusya'ya müzakere tarihi çağrısı",
+      "ozet": "ABD temsilcilerinin de katıldığı görüşmelerin ardından AB, İngiltere ve NATO ortak açıklamayla Rusya'yı Ukrayna'da barış müzakereleri için bir tarih belirlemeye ve gecikmeden masaya oturmaya çağırdı.",
+      "neden_onemli": "Kasımdaki BAE görüşmelerinden sonuç çıkmamasının ardından Batı'nın ortak tutumunu netleştiriyor.",
+      "kaynak": "SANA",
+      "url": "https://sana.sy/en/politics/2364657/"
     },
     {
-      "baslik": "Rusya'dan İngiltere ve Fransa'ya 'sahte görüşme' gerilimi",
-      "ozet": "Rusya, Macron ile Burnham arasında geçtiğini öne sürdüğü ve Kaliningrad ile Kırım'a değinen bir görüşme dökümü nedeniyle iki ülkenin büyükelçilerini çağırdı; Londra ve Paris görüşmenin hiç yapılmadığını, bunun kaba bir dezenformasyon girişimi olduğunu açıkladı.",
-      "neden_onemli": "Ukrayna barış görüşmeleri öncesinde Rusya-Avrupa gerilimini artırıyor.",
-      "kaynak": "CBS News",
-      "url": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/"
+      "baslik": "Piyasalar Fed'den bu hafta faiz artışı bekliyor",
+      "ozet": "Vadeli işlemler, Fed'in 9 Aralık'taki toplantısında politika faizini çeyrek puan artırarak yüzde 4,00-4,25 aralığına çıkarmasını yüksek olasılıkla fiyatlıyor; ertesi gün kasım enflasyon verisi açıklanacak.",
+      "neden_onemli": "Küresel borçlanma maliyetlerini, doları ve gelişmekte olan ülkelere sermaye akışını doğrudan etkiliyor.",
+      "kaynak": "Regards of Wall Street",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
     },
     {
-      "baslik": "Edmundo González sürgünden Venezuela'ya döndü",
-      "ozet": "2024 seçimlerinin galibi olarak pek çok ülkece tanınan muhalefet lideri Edmundo González, İspanya'da geçen yaklaşık 26 aylık sürgünün ardından Caracas'a döndü ve havalimanında María Corina Machado tarafından karşılandı.",
-      "neden_onemli": "Maduro sonrası Venezuela'da siyasi geçiş sürecinin kritik bir eşiği.",
-      "kaynak": "Proceso",
-      "url": "https://www.proceso.com.mx/internacional/2026/12/4/excandidato-presidencial-opositor-edmundo-gonzalez-regresa-del-exilio-384845.html"
+      "baslik": "Hindistan Merkez Bankası faizi beklenenden fazla artırdı",
+      "ozet": "Hindistan Merkez Bankası, yüzde 6'yı aşan enflasyona karşı politika faizini yarım puan artırarak yüzde 5,5'ten yüzde 6'ya yükseltti; piyasa beklentisi çeyrek puanlık artıştı.",
+      "neden_onemli": "Enerji şokunun dünyanın en kalabalık ülkesinde de parasal sıkılaştırmaya yol açtığını gösteriyor.",
+      "kaynak": "The Rio Times",
+      "url": "https://www.riotimesonline.com/asia-intelligence-brief-saturday-december-5-2026/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Terörsüz Türkiye İzleme Komisyonu ilk kez toplandı",
-      "ozet": "TBMM Başkanı Numan Kurtulmuş başkanlığında toplanan İzleme Komisyonu, süreci denetleyecek çalışma usul ve esaslarını oy birliğiyle kabul etti; Kurtulmuş komisyonun yürütme ile yasama arasında köprü olacağını söyledi.",
-      "neden_onemli": "Silah bırakma sürecinin meclis denetimini kurumsallaştırıyor.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1186096/izleme-komisyonu-toplandi.html"
+      "baslik": "KKTC'de erken genel ve yerel seçim günü",
+      "ozet": "Kuzey Kıbrıs'ta yaklaşık 227 bin seçmen bugün 50 sandalyeli Cumhuriyet Meclisi ile belediye başkanları, meclis üyeleri ve muhtarları belirlemek için sandık başına gidiyor; 8 parti yarışıyor ve oy verme 08.00-18.00 arasında sürecek.",
+      "neden_onemli": "Ada'da yeni hükümetin rengini ve Kıbrıs politikasının seyrini belirleyecek.",
+      "kaynak": "Yeni Şafak",
+      "url": "https://www.yenisafak.com/dunya/kktcde-6-aralik-secimi-227-bin-secmen-oy-kullanacak-4879456"
     },
     {
-      "baslik": "Tek kullanımlık plastiklere kademeli yasak getirildi",
-      "ozet": "Resmî Gazete'de yayımlanan yönetmelikle 2028'den itibaren plastik içerik etiketi zorunlu olacak, karıştırıcı ve kulak çubuğu gibi ürünler Temmuz 2028'de, plastik çatal-bıçak, pipet, tabak ve köpük kaplar ise Temmuz 2029'da yasaklanacak.",
-      "neden_onemli": "Gıda, perakende ve ambalaj sektörlerini ve günlük tüketimi doğrudan etkileyecek.",
-      "kaynak": "Milli Gazete",
-      "url": "https://www.milligazete.com.tr/resmi-gazetede-yayimlandi-tek-kullanimlik-plastiklere-yasak"
+      "baslik": "Fidan: Bölge güvenliği dış güçlere bağlı olmamalı",
+      "ozet": "Dışişleri Bakanı Hakan Fidan, Doha Forumu'nda bölgenin güvenliği için dışarıdaki bir güce bel bağlamaması gerektiğini söyledi ve savaşla birlikte bölgesel güvenlik işbirliği fikrinin aciliyet kazandığını vurguladı.",
+      "neden_onemli": "Türkiye'nin İran savaşı ve Gazze sürecindeki bölgesel diplomasi çizgisini yansıtıyor.",
+      "kaynak": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
     },
     {
-      "baslik": "Swap hariç net rezerv 2,5 yıl sonra eksiye düştü",
-      "ozet": "TCMB'nin toplam rezervleri 27 Kasım haftasında 136,7 milyar dolara gerileyerek Mayıs 2024'ten bu yana en düşük seviyeye inerken swap hariç net rezervler eksi 112 milyon dolara düştü; Merkez Bankası'nın eylül ortasından bu yana yaklaşık 43 milyar dolar döviz sattığı hesaplanıyor.",
-      "neden_onemli": "10 Aralık'taki PPK toplantısında faiz indirimi ihtimalini zorlaştırıyor.",
-      "kaynak": "Memurlar.net (Ekonomim)",
-      "url": "https://www.memurlar.net/haber/1186086/fon-krizi-sonrasi-43-milyar-dolarlik-doviz-satisi.html"
+      "baslik": "Şimşek: Programın üçüncü evresinin başındayız",
+      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, Palandöken Ekonomi Forumu'nda İran savaşının enerji arzına etkisinin Rusya-Ukrayna savaşından yedi kat büyük olduğunu, rezervlerin yeterli kaldığını ve sermaye piyasalarına dönük reformların 2027 başında Meclis'e geleceğini söyledi.",
+      "neden_onemli": "PPK toplantısı öncesinde ekonomi yönetiminin yol haritasına dair ipuçları veriyor.",
+      "kaynak": "Milliyet (AA)",
+      "url": "https://www.milliyet.com.tr/ekonomi/bakan-simsek-ekonomi-programinda-su-anda-3-evrenin-basindayiz-7714933"
     },
     {
-      "baslik": "OECD, Türkiye için 2027 büyüme beklentisini yüzde 3,5 olarak açıkladı",
-      "ozet": "OECD, Türkiye ekonomisinin 2026'da yüzde 2,7, 2027'de yüzde 3,5, 2028'de yüzde 3,9 büyümesini beklediğini, enflasyon beklentileri hedefin üzerinde kaldığı için para politikasının sıkı tutulması gerektiğini bildirdi.",
-      "neden_onemli": "Uluslararası kurumların Türkiye ekonomisine bakışını ve politika önerilerini yansıtıyor.",
-      "kaynak": "Ekotürk",
-      "url": "https://www.ekoturk.com/ekonomi-verileri/oecd-turkiyenin-2027de-yuzde-3-5-buyumesini-bekliyor"
-    },
-    {
-      "baslik": "Dışişleri Bakanı Fidan Doha Forumu'nda",
-      "ozet": "Hakan Fidan, \"Küresel Güveni Yeniden Tanımlamak\" temasıyla 5-6 Aralık'ta düzenlenen 24. Doha Forumu'nun açılış paneline katılacak ve forum marjında ikili ve çok taraflı görüşmeler yapacak.",
-      "neden_onemli": "ABD-İran savaşı ve Gazze ateşkesi gündemindeki bölgesel diplomasi açısından önemli bir platform.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bugun-katarda-24-doha-forumuna-katilacak/4148086"
+      "baslik": "Birecik-Halep elektrik hattı törenle devreye alınıyor",
+      "ozet": "Enerji Bakanı Alparslan Bayraktar, Türkiye'nin Suriye'ye elektrik ihracatını artıran 500 megavatlık Birecik-Halep iletim hattının bugün Halep'te yapılacak devreye alma törenine katılacak.",
+      "neden_onemli": "Suriye'nin yeniden inşasında Türkiye'nin enerji köprüsü rolünü güçlendiriyor.",
+      "kaynak": "En Son Dakika (AA gündem özeti)",
+      "url": "https://www.ensondakika.com.tr/gundem-ozeti-6-aralik-2026/755965/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1791,
-      "olay": "Besteci Wolfgang Amadeus Mozart, henüz 35 yaşındayken Viyana'da hayatını kaybetti; Requiem'i yarım kaldı."
+      "yil": 1240,
+      "olay": "Moğol orduları uzun bir kuşatmanın ardından Kiev'i ele geçirip yağmaladı; Kiev Rus devletinin çöküşü hızlandı."
     },
     {
-      "yil": 1933,
-      "olay": "ABD Anayasası'na eklenen 21. Değişiklik'in onaylanmasıyla 13 yıllık içki yasağı sona erdi."
+      "yil": 1865,
+      "olay": "ABD Anayasası'nın köleliği yasaklayan 13. Değişikliği gerekli sayıda eyaletçe onaylanarak yürürlüğe girdi."
     },
     {
-      "yil": 1934,
-      "olay": "TBMM'de yapılan anayasa değişikliğiyle Türk kadınlarına milletvekili seçme ve seçilme hakkı tanındı."
+      "yil": 1917,
+      "olay": "Finlandiya, Rusya'dan bağımsızlığını ilan etti; 6 Aralık bugün ülkenin milli bayramı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Zuluca",
-    "deyim": "Umuntu ngumuntu ngabantu",
-    "anlam": "İnsan, ancak diğer insanlar sayesinde insandır.",
-    "kultur_notu": "Güney Afrika'daki \"ubuntu\" felsefesinin özünü taşıyan bu söz, kişinin kimliğini ve değerini topluluğuyla kurduğu bağlarda gören bir dünya görüşünü anlatır.",
-    "ornek": "Taşınırken bütün mahalle yardıma koşunca babaannem gülümseyip \"İnsan, başkaları sayesinde insan oluyor\" dedi."
+    "dil": "Vietnamca",
+    "deyim": "Uống nước nhớ nguồn",
+    "anlam": "Su içerken kaynağını hatırla; elindeki iyiliğin nereden geldiğini unutma.",
+    "kultur_notu": "Vietnam kültüründe atalara, öğretmenlere ve emeği geçenlere duyulan vefayı anlatan bu söz, aile ve toplum hayatında en sık hatırlatılan değerlerden biridir.",
+    "ornek": "İlk maaşını alınca ilk iş, ona okumayı öğreten ilkokul öğretmenini arayıp teşekkür etti; su içerken kaynağını unutmamıştı."
   },
   "bilim_kesif": {
-    "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü",
-    "ozet": "Yeni Zelanda'da bir zamanlar yalnızca tek bir adada kalan dev böcek wētāpunga, 15 yıllık üretme ve doğaya salma programıyla 11 binden fazla bireyin sekiz adaya ve iki koruma alanına bırakılmasının ardından yeniden çoğalmaya başladı. Bazı adalarda en az dört kuşağın doğada doğmuş olması, kalıcı popülasyonların oluştuğunu gösteriyor.",
-    "kaynak": "ScienceDaily (New Zealand Journal of Zoology)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+    "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu",
+    "ozet": "Tübingen Üniversitesi arkeologları, Güneybatı Almanya'daki Hohle Fels Mağarası'nda mamut dişinden oyulmuş, yaklaşık 40 bin yıllık ve yalnızca iki santimetre boyunda iki kuş figürü buldu. Biri kuluçkaya yatmış, diğeri kanat açmış bir kuşu tasvir ediyor olabilecek bu eserler, insanlığın en eski sanat örnekleri arasında yer alıyor.",
+    "kaynak": "ScienceDaily (Tübingen Üniversitesi)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W49",
@@ -110,8 +103,8 @@
     "neden_okumali": "Her sayfası, yüzyıllar sonra bile bugünün sorularına yanıt veren bir sohbet gibi."
   },
   "gunun_notu": {
-    "tema": "Bağlar",
-    "metin": "Hiçbirimiz kendi kendimizin eseri değiliz; bir büyüğümüzün sabrı, bir dostun zamanında gelen sesi, bir yabancının küçük nezaketi bizi bugünkü hâlimize taşıdı. Bugün o görünmez ağın bir ilmeği ol: birine yazdığın tek bir cümle, sandığından uzağa ulaşabilir."
+    "tema": "Dinlenme",
+    "metin": "Toprak da kışın nadasa kalır ve kimse ona tembel demez; baharın bereketi o sessiz bekleyişte hazırlanır. Bugün kendine hiçbir şey üretmek zorunda olmadığın birkaç saat tanı. Dinlenmek, yoldan çekilmek değil, yola yeniden çıkabilmenin hazırlığıdır."
   },
-  "aksam_sorusu": "Bugün kimin varlığı gününe sessizce iyi geldi ve bunu ona söyleyebildin mi?"
+  "aksam_sorusu": "Bugün seni gerçekten dinlendiren an hangisiydi ve ona yarın da küçük bir yer açabilir misin?"
 }
