@@ -8,11 +8,13 @@
     {"tarih": "2026-12-03", "dil": "Korece", "deyim": "가는 말이 고와야 오는 말이 곱다"},
     {"tarih": "2026-12-04", "dil": "Arapça", "deyim": "الصبر مفتاح الفرج"},
     {"tarih": "2026-12-05", "dil": "Zuluca", "deyim": "Umuntu ngumuntu ngabantu"},
-    {"tarih": "2026-12-06", "dil": "Vietnamca", "deyim": "Uống nước nhớ nguồn"}
+    {"tarih": "2026-12-06", "dil": "Vietnamca", "deyim": "Uống nước nhớ nguồn"},
+    {"tarih": "2026-12-07", "dil": "Hintçe", "deyim": "जैसा देश वैसा भेष"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
-    {"hafta": "2026-W49", "baslik": "Denemeler", "yazar": "Michel de Montaigne"}
+    {"hafta": "2026-W49", "baslik": "Denemeler", "yazar": "Michel de Montaigne"},
+    {"hafta": "2026-W50", "baslik": "Dünün Dünyası", "yazar": "Stefan Zweig"}
   ],
   "bilim": [
     {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
@@ -23,6 +25,7 @@
     {"tarih": "2026-12-03", "baslik": "Ay toprağı benzerinde patates yetiştirildi"},
     {"tarih": "2026-12-04", "baslik": "Ameliyatsız beyin-bilgisayar arayüzüyle düşünceyle oyun oynandı"},
     {"tarih": "2026-12-05", "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü"},
-    {"tarih": "2026-12-06", "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu"}
+    {"tarih": "2026-12-06", "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu"},
+    {"tarih": "2026-12-07", "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu"}
   ]
 }
