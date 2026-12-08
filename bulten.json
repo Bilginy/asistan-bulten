@@ -1,107 +1,107 @@
 {
-  "tarih": "2026-12-07",
-  "olusturulma": "2026-12-07T07:25:34+03:00",
+  "tarih": "2026-12-08",
+  "olusturulma": "2026-12-08T07:25:11+03:00",
   "dunya": [
     {
-      "baslik": "İsrail'de Eisenkot 'acil durum hükümeti' kurduğunu açıkladı",
-      "ozet": "Yashar partisi lideri Gadi Eisenkot, süre dolmadan Cumhurbaşkanı Herzog'a hükümeti kurduğunu bildirdi; Netanyahu'yu iktidardan uzaklaştıracak kabine bir hafta içinde Knesset'te güven oyuna sunulacak.",
-      "neden_onemli": "Onaylanırsa İsrail'de uzun Netanyahu döneminin sonu ve Gazze ile İran politikasında olası bir yön değişimi anlamına geliyor.",
+      "baslik": "Eisenkot hükümeti için güven oylaması haftası",
+      "ozet": "Gadi Eisenkot'un 46 milletvekilinin desteğiyle kurduğunu açıkladığı acil durum hükümetinin en geç pazar gününe kadar Knesset'te güvenoyu alması gerekiyor; 61 sandalyelik çoğunluk için kilit oy, belirsizliğini koruyan Birleşik Tevrat Yahudiliği partisinin yedi sandalyesi.",
+      "neden_onemli": "Sonuç, Netanyahu döneminin bitip bitmeyeceğini ve İsrail'in bölge politikasının yönünü belirleyecek.",
       "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
     },
     {
-      "baslik": "Hürmüz'de tanker saldırıları sürüyor, F-16'yı ABD uçağı vurmuş",
-      "ozet": "BAE kıyılarında iki günde üç tanker saldırıya uğrarken boğaz ticari trafiğe fiilen kapalı kaldı; CENTCOM ise 4 Aralık'ta düşen F-16'nın İran saldırısı sırasında başka bir ABD uçağının hatalı hedeflemesiyle vurulduğunu doğruladı.",
-      "neden_onemli": "Dünya petrol ticaretinin kilit geçidindeki tıkanıklık enerji fiyatlarını ve küresel enflasyonu doğrudan etkiliyor.",
-      "kaynak": "Straits Daily Brief / HNGN",
-      "url": "https://straits.live/briefs/2026-12-06"
+      "baslik": "İran: Hürmüz'de birden çok tanker mayına çarpıp alev aldı",
+      "ozet": "İran donanması Hürmüz Boğazı'nda petrol tankerlerinin mayına çarparak yandığını açıkladı, raporlarda sayı gün içinde dörde kadar çıktı; ABD ise abluka kapsamında Umman Körfezi'nde bir tankeri etkisiz hale getirdiğini duyurdu ve petrol fiyatları varil başına bir doları aşan artış gösterdi.",
+      "neden_onemli": "Fiilen kapalı olan boğazdaki yeni tırmanış küresel enerji arzını ve fiyatlarını doğrudan tehdit ediyor.",
+      "kaynak": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026"
     },
     {
-      "baslik": "Petrol haftaya yükselişle başladı",
-      "ozet": "Brent varil fiyatı pazartesi sabahı yüzde 1,4 artışla 92,9 dolara çıktı; Körfez yüklemelerinin savaş öncesinin yüzde 80'ine toparlanması ve ABD talebine dair kaygılar yükselişi sınırlıyor.",
-      "neden_onemli": "Akaryakıt fiyatları ve Türkiye gibi enerji ithalatçısı ülkelerin cari dengesi için belirleyici.",
-      "kaynak": "HDFC Sky",
-      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus"
+      "baslik": "Fed'den yarın faiz artırımı bekleniyor",
+      "ozet": "Fed'in 9 Aralık'taki toplantıda politika faizini 25 baz puan artırarak yüzde 4-4,25 aralığına çekmesi neredeyse kesin görülürken, piyasalar Başkan Kevin Warsh'ın açıklamalarına ve perşembe açıklanacak kasım enflasyonuna odaklandı.",
+      "neden_onemli": "ABD faizlerindeki yön, dolar, gelişen ülke kurları ve küresel borçlanma maliyetleri için belirleyici.",
+      "kaynak": "Gotrade",
+      "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
     },
     {
-      "baslik": "ABD ekonomisi kasımda 6 bin kişilik istihdam kaybetti",
-      "ozet": "Tarım dışı istihdam beklentilerin aksine kasımda 6 bin kişi azaldı, işsizlik oranı ise yüzde 4'e geriledi; piyasalar yine de Fed'in çarşamba günü faiz artırmasını yüksek olasılıkla bekliyor.",
-      "neden_onemli": "Yavaşlayan iş piyasası ile yüksek enflasyon arasında sıkışan Fed'in kararı küresel piyasaların yönünü belirleyecek.",
-      "kaynak": "Fox Business",
-      "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+      "baslik": "Çin'in ihracatı kasımda yüzde 30 arttı",
+      "ozet": "Çin'in kasım ihracatı yıllık yüzde 30,2, ithalatı yüzde 41,8 yükseldi; aylık dış ticaret fazlası 117,5 milyar dolar olurken ocak-kasım dönemindeki fazla 1,16 trilyon dolarla geçen yılın rekoruna yaklaştı.",
+      "neden_onemli": "Dev ticaret fazlası, Çin ile ticaret ortakları arasındaki gerilimleri ve küresel talep dengesini etkiliyor.",
+      "kaynak": "ABC News (AP)",
+      "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614"
     },
     {
-      "baslik": "Rusya'dan Ukrayna'ya 127 dronla gece saldırısı",
-      "ozet": "Rusya bir gecede 127 saldırı dronu fırlattı, Zaporijya'da beş kişi hayatını kaybetti; Kiev'de enerji altyapısı hasar gördü ve ülkenin çoğu bölgesinde planlı elektrik kesintileri günün her saatine yayıldı.",
-      "neden_onemli": "Kış ortasında enerji şebekesine yönelik saldırılar, tıkanan barış diplomasisinin bedelini sivillere ödetiyor.",
-      "kaynak": "Ukraine Desk Note (Óskar Hallgrímsson)",
-      "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-6-december-2026"
+      "baslik": "Kremlin: Yılbaşından önce yeni barış turu yok",
+      "ozet": "Kremlin Sözcüsü Peskov, Rusya, ABD ve Ukrayna arasında yeni bir müzakere turu için yılbaşı öncesinde somut bir mutabakat bulunmadığını, ancak görüşmelerin çıkmaza girdiğini söylemek için erken olduğunu belirtti.",
+      "neden_onemli": "Kış saldırıları sürerken diplomatik takvimin boşalması savaşın uzayacağı işaretini veriyor.",
+      "kaynak": "AzerNews",
+      "url": "https://www.azernews.az/region/268832.html"
     }
   ],
   "turkiye": [
     {
-      "baslik": "KKTC seçimlerinden CTP birinci parti çıktı",
-      "ozet": "Resmi olmayan sonuçlara göre CTP yüzde 40,2 oyla 25 sandalye kazanarak tek başına iktidarın bir sandalye gerisinde kaldı, UBP yüzde 31,6 ile 18 sandalyede kaldı; katılım yüzde 71 oldu.",
-      "neden_onemli": "Ada'da koalisyon pazarlıklarını başlatıyor ve Kıbrıs politikasında yeni bir dönemin kapısını aralıyor.",
-      "kaynak": "Medya Günlüğü",
-      "url": "https://medyagunlugu.com/kktcde-muhalefet-kazandi/"
+      "baslik": "2027 bütçesi Genel Kurul'da: 3,87 trilyon lira açık",
+      "ozet": "Meclis'te görüşmeleri başlayan 2027 bütçesinde harcamalar 27,3 trilyon, gelirler 23,4 trilyon lira öngörülüyor; savunma ve güvenliğe 3,45 trilyon lira ayrılırken Cevdet Yılmaz sıkı politikaların süreceğini söyledi.",
+      "neden_onemli": "Vergi, kamu harcamaları ve faiz yükü üzerinden herkesin gelecek yılını etkileyecek; nihai oylama 20 Aralık'ta.",
+      "kaynak": "bianet",
+      "url": "https://bianet.org/haber/tbmm-de-2027-butce-gorusmeleri-basladi-emek-orgutleri-12-aralik-ta-ankara-mitinginde-326134"
     },
     {
-      "baslik": "Meclis'te 2027 bütçe maratonu başlıyor",
-      "ozet": "2027 Merkezi Yönetim Bütçe Kanunu Teklifi bugün Cevdet Yılmaz'ın sunuşuyla TBMM Genel Kurulu'nda görüşülmeye başlıyor; görüşmeler 14 gün kesintisiz sürecek.",
-      "neden_onemli": "Gelecek yılın vergi, harcama ve yatırım önceliklerini belirleyen en temel yasa.",
-      "kaynak": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/mecliste-2027-yili-butce-mesaisi-basliyor-14-gun-kesintisiz-surecek-43403648"
+      "baslik": "Borsa sert düştü, Koç'tan Almanya'da dev satın alma",
+      "ozet": "BIST 100 endeksi pazartesiyi yüzde 2,11 düşüşle 10.692 puandan kapattı ve 25 Kasım'dan bu yana en düşük seviyeyi gördü; aynı gün Koç Holding, Alman soğutma teknolojisi şirketi Güntner'in yüzde 75'ini dolaylı yoldan almak için hisse alım sözleşmesi imzaladı.",
+      "neden_onemli": "Piyasadaki risk iştahını ve Türk şirketlerinin yurt dışı yatırım iştahını aynı anda gösteriyor.",
+      "kaynak": "BS Finans",
+      "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-7-aralik-2026/"
     },
     {
-      "baslik": "Birecik-Halep elektrik hattı devreye alındı",
-      "ozet": "Halep'teki törenle açılan 500 megavatlık hatla Türkiye'nin Suriye'ye elektrik iletim kapasitesi yaklaşık üç katına çıkarak 819 megavata ulaştı; Bakan Bayraktar bir milyondan fazla haneye katkı sağlanacağını söyledi.",
-      "neden_onemli": "Türkiye'nin Suriye'nin yeniden inşasında enerji köprüsü rolünü pekiştiriyor.",
-      "kaynak": "Ankara Masası",
-      "url": "https://www.ankaramasasi.com.tr/haber/2233323/birecik-halep-elektrik-iletim-hatti-devreye-alindi-kapasite-819-megavata-cikti"
+      "baslik": "Beş Türk savunma şirketi 14,5 milyar dolar ciro yaptı",
+      "ozet": "SIPRI'nin dünyanın en büyük 100 silah üreticisi listesine giren Aselsan, Arca, TUSAŞ, Baykar ve Roketsan 2025'te toplam 14,5 milyar dolarlık savunma geliri elde etti; en hızlı büyüyen şirket yüzde 39 ile Roketsan oldu.",
+      "neden_onemli": "Savunma sanayiinin ihracat ve dış politikadaki ağırlığının arttığını gösteriyor.",
+      "kaynak": "Turkish Minute",
+      "url": "https://www.turkishminute.com/2026/12/07/5-turkish-firms-record-14-5-billion-in-2025-arms-sales-sipri/"
     },
     {
-      "baslik": "Gözler perşembe günkü TCMB faiz kararında",
-      "ozet": "Kasımda yıllık enflasyonun yüzde 30,08'e yükselmesinin ardından Merkez Bankası 10 Aralık'ta faiz kararını açıklayacak; ankete katılan 20 ekonomistten 19'u politika faizinin yüzde 36'da sabit kalmasını bekliyor.",
-      "neden_onemli": "Kredi maliyetlerini, mevduat faizlerini ve kuru doğrudan etkileyecek.",
-      "kaynak": "Endeks24",
-      "url": "https://www.endeks24.com/tcmb-nin-politika-faizi-enflasyonun-5-92-puan-uzerinde-karar-persembe"
+      "baslik": "Fidan Bağdat'ta temaslarda bulundu",
+      "ozet": "Dışişleri Bakanı Hakan Fidan, Irak Cumhurbaşkanı Nizar Amedi ve Başbakan Ali Zeydi ile görüşerek ticaret, yatırım, enerji ve ulaştırma alanlarında iş birliğini ele aldı.",
+      "neden_onemli": "Irak, Türkiye'nin enerji ve ticaret koridorları açısından kilit komşularından biri.",
+      "kaynak": "Saray Medya",
+      "url": "https://www.saraymedya.com/haber/bakan-fidan-irak-cumhurbaskani-amedi-ile-gorustu_332089/"
     },
     {
-      "baslik": "Asgari ücret pazarlığı çarşamba başlıyor",
-      "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılı asgari ücretini belirlemek için ilk toplantısını 9 Aralık'ta Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapacak.",
-      "neden_onemli": "Milyonlarca çalışanın gelirini ve enflasyon beklentilerini şekillendirecek.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ilk-toplantisini-9-aralikta-yapacak/4144854"
+      "baslik": "Trablus'taki Türkiye-Afrika zirvesi ertelendi",
+      "ozet": "Afrika Birliği yetkilisine göre bu hafta Libya'nın başkentinde yapılması planlanan beş yılda bir düzenlenen Türkiye-Afrika zirvesi gerekçe gösterilmeden ileri bir tarihe ertelendi.",
+      "neden_onemli": "Türkiye'nin Afrika açılımı ve Libya'daki dengeler açısından dikkatle izlenen bir gelişme.",
+      "kaynak": "Turkish Minute",
+      "url": "https://www.turkishminute.com/2026/12/07/turkey-africa-summit-in-libya-postponed-african-union-official/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": -43,
-      "olay": "Romalı hatip ve devlet adamı Cicero, İkinci Triumvirlik'in ölüm listesine alındıktan sonra Antonius'un askerlerince öldürüldü."
+      "yil": 1854,
+      "olay": "Papa IX. Pius, Meryem'in lekesiz gebeliği (Immaculata Conceptio) inancını Katolik Kilisesi'nin resmi dogması ilan etti."
     },
     {
-      "yil": 1941,
-      "olay": "Japonya, Hawaii'deki Pearl Harbor deniz üssüne baskın düzenledi; ertesi gün ABD İkinci Dünya Savaşı'na girdi."
+      "yil": 1980,
+      "olay": "Beatles'ın kurucularından John Lennon, New York'taki Dakota binasının önünde silahlı saldırı sonucu hayatını kaybetti."
     },
     {
-      "yil": 1972,
-      "olay": "Ay'a giden son insanlı görev Apollo 17 fırlatıldı; mürettebat yolda Dünya'nın ünlü 'Mavi Bilye' fotoğrafını çekti."
+      "yil": 1991,
+      "olay": "Rusya, Ukrayna ve Belarus liderleri Belovej Anlaşması'nı imzalayarak Sovyetler Birliği'nin sona erdiğini ve Bağımsız Devletler Topluluğu'nu kurduklarını ilan etti."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Hintçe",
-    "deyim": "जैसा देश वैसा भेष",
-    "okunus": "Caysa deş, vaysa bheş",
-    "anlam": "Ülke nasılsa kıyafet de öyle olur; gittiğin yerin âdetlerine uy.",
-    "kultur_notu": "Yüzlerce dil ve geleneğin bir arada yaşadığı Hindistan'da bu söz, farklı bölgelerin yaşam tarzına saygı göstermenin ve uyum sağlamanın bir erdem olduğunu hatırlatır.",
-    "ornek": "Japonya'ya taşınınca evlere ayakkabıyla girmemeyi hemen öğrendi; ne de olsa ülke nasılsa kıyafet de öyle olmalıydı."
+    "dil": "Farsça",
+    "deyim": "هر که بامش بیش، برفش بیشتر",
+    "okunus": "Her ke bâmeş bîş, berfeş bîşter",
+    "anlam": "Damı büyük olanın karı da çok olur; sahip olduğun şey büyüdükçe sorumlulukların ve dertlerin de büyür.",
+    "kultur_notu": "Kışları sert geçen İran yaylalarında damdaki karı küremek her evin işiydi; bu söz zenginlik ve makamın beraberinde yük de getirdiğini hatırlatmak için kullanılır.",
+    "ornek": "Şirketini büyüttükçe uykusuz geceleri de arttı; damı büyük olanın karı da çok olur derler."
   },
   "bilim_kesif": {
-    "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu",
-    "ozet": "Oxford ve Wuhan üniversitelerinden araştırmacılar, ışığı güçlü soğurduğu halde elektrik yüklerini çok daha yavaş kaybeden bizmut sülfür yarı iletkenini keşfetti; malzemedeki ikinci bir enerji yolu yükleri geçici bir 'depo' gibi tutarak kaybı yaklaşık yüzde 75 azaltıyor. Nature'da yayımlanan bulgu, ileride daha verimli güneş hücreleri ve güneş yakıtlarının önünü açabilir.",
-    "kaynak": "ScienceDaily (Oxford Üniversitesi)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+    "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı",
+    "ozet": "Bristol Üniversitesi öncülüğündeki ekip, 60 hastada hormonları evde 24 saat boyunca 20 dakikada bir ölçen giyilebilir bir cihazla, özellikle uykuda ortaya çıkan aldosteron patlamalarının tek bir kan testinde gözden kaçabildiğini gösterdi. Yüksek tansiyonlu her beş kişiden birini etkileyebilen ve cerrahiyle tedavi edilebilen primer aldosteronizmin teşhisinde, tek ölçüm yerine hormon ritimlerini izleme dönemi başlayabilir.",
+    "kaynak": "ScienceDaily (Bristol Üniversitesi)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W50",
@@ -111,8 +111,8 @@
     "neden_okumali": "Güvende sanılan bir düzenin ne kadar hızlı değişebileceğini ve insanlığın kültürle nasıl ayakta kaldığını derinden hissettiriyor."
   },
   "gunun_notu": {
-    "tema": "Merak",
-    "metin": "Her gün yürüdüğün sokakta bile henüz fark etmediğin bir ayrıntı seni bekliyor. Bugün bildiğini sandığın bir şeye ilk kez görüyormuş gibi bak. Merak, dünyayı yeniden keşfetmek için uzağa gitmeyi gerektirmez; yalnızca biraz yavaşlamayı ister."
+    "tema": "Dinlenme",
+    "metin": "Toprak da her mevsim ürün vermez; kış, köklerin sessizce güçlendiği zamandır. Bugün kendine hiçbir şey üretmeden geçen birkaç dakika tanı ve bunu bir kayıp değil, bir hazırlık say. Dinlenmek yoldan çıkmak değil, yola devam edebilmenin ta kendisidir."
   },
-  "aksam_sorusu": "Bugün seni şaşırtan ya da ilk kez fark ettiğin küçük şey neydi?"
+  "aksam_sorusu": "Bugün seni gerçekten dinlendiren an hangisiydi ve yarın ona nasıl biraz daha yer açabilirsin?"
 }
