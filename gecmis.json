@@ -10,7 +10,8 @@
     {"tarih": "2026-12-05", "dil": "Zuluca", "deyim": "Umuntu ngumuntu ngabantu"},
     {"tarih": "2026-12-06", "dil": "Vietnamca", "deyim": "Uống nước nhớ nguồn"},
     {"tarih": "2026-12-07", "dil": "Hintçe", "deyim": "जैसा देश वैसा भेष"},
-    {"tarih": "2026-12-08", "dil": "Farsça", "deyim": "هر که بامش بیش، برفش بیشتر"}
+    {"tarih": "2026-12-08", "dil": "Farsça", "deyim": "هر که بامش بیش، برفش بیشتر"},
+    {"tarih": "2026-12-09", "dil": "İzlandaca", "deyim": "Sjaldan er ein báran stök"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -28,6 +29,7 @@
     {"tarih": "2026-12-05", "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü"},
     {"tarih": "2026-12-06", "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu"},
     {"tarih": "2026-12-07", "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu"},
-    {"tarih": "2026-12-08", "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı"}
+    {"tarih": "2026-12-08", "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı"},
+    {"tarih": "2026-12-09", "baslik": "'Sonsuz kimyasallar' PFAS'ı parçalayan yeni arıtma teknolojisi"}
   ]
 }
