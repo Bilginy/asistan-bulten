@@ -12,7 +12,8 @@
     {"tarih": "2026-12-07", "dil": "Hintçe", "deyim": "जैसा देश वैसा भेष"},
     {"tarih": "2026-12-08", "dil": "Farsça", "deyim": "هر که بامش بیش، برفش بیشتر"},
     {"tarih": "2026-12-09", "dil": "İzlandaca", "deyim": "Sjaldan er ein báran stök"},
-    {"tarih": "2026-12-10", "dil": "Amharca", "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"}
+    {"tarih": "2026-12-10", "dil": "Amharca", "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"},
+    {"tarih": "2026-12-11", "dil": "Havaiice", "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -32,6 +33,7 @@
     {"tarih": "2026-12-07", "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu"},
     {"tarih": "2026-12-08", "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı"},
     {"tarih": "2026-12-09", "baslik": "'Sonsuz kimyasallar' PFAS'ı parçalayan yeni arıtma teknolojisi"},
-    {"tarih": "2026-12-10", "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"}
+    {"tarih": "2026-12-10", "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"},
+    {"tarih": "2026-12-11", "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"}
   ]
 }
