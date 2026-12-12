@@ -1,106 +1,100 @@
 {
-  "tarih": "2026-12-11",
-  "olusturulma": "2026-12-11T07:30:00+03:00",
+  "tarih": "2026-12-12",
+  "olusturulma": "2026-12-12T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "İsrail'de Netanyahu dönemi sona erdi: Başbakan artık Eisenkot",
-      "ozet": "Eski genelkurmay başkanı Gadi Eisenkot'un kurduğu azınlık koalisyonu Knesset'te 58'e karşı 50 oyla güvenoyu aldı ve Eisenkot ülkenin 15. başbakanı olarak yemin etti.",
-      "neden_onemli": "Gazze, İran ve bölgesel diplomaside İsrail'in çizgisini yeniden şekillendirebilir.",
+      "baslik": "Zaporijya'da otobüslere saldırı: 25 ölü; Trump bayram ateşkesi açıkladı",
+      "ozet": "Rusya'nın Zaporijya'da iki otobüsü vurduğu saldırılarda en az 25 kişi hayatını kaybetti; saatler sonra Trump, Putin'in Yılbaşı ve Ortodoks Noeli dönemlerinde iki kısa ateşkese ve 3.404 esirin takasına onay verdiğini duyurdu, Zelenski de öneriyi desteklediğini söyledi.",
+      "neden_onemli": "Savaşın seyri ve barış diplomasisi Avrupa güvenliğini ve enerji piyasalarını doğrudan etkiliyor.",
+      "kaynak": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    },
+    {
+      "baslik": "ABD'de hükümetin kapanması son saatlerde önlendi",
+      "ozet": "Senato, federal hükümeti 19 Mart 2027'ye kadar mevcut seviyelerde finanse eden geçici bütçeyi 82'ye karşı 14 oyla kabul ederek tasarıyı Trump'ın imzasına gönderdi; Demokratlar İran savaşı için ek fon talebinin pakete girmesini engelledi.",
+      "neden_onemli": "Tatil döneminde kamu hizmetlerinin ve veri akışının aksama riskini ortadan kaldırıyor.",
+      "kaynak": "NPR",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+      "baslik": "Petrol fiyatları ağustostan bu yana en düşük seviyeye indi",
+      "ozet": "ABD Temsilciler Meclisi'nin İran savaşını sınırlayan kararı ve Netanyahu'nun görevden ayrılması jeopolitik risk primini azalttı; Brent petrol cuma günü yaklaşık yüzde 5 düşerken IEA 2027 arz tahminini aşağı çekti.",
+      "neden_onemli": "Enerji ithalatçısı ülkelerde enflasyon ve cari denge beklentilerini doğrudan etkiliyor.",
+      "kaynak": "MarineLink (Reuters)",
+      "url": "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981"
+    },
+    {
+      "baslik": "Eisenkot hükümetinin ilk gününde Gazze ve Batı Şeria'da saldırılar",
+      "ozet": "İsrail'de yeni başbakan Gadi Eisenkot'un göreve başladığı gün düzenlenen saldırılarda Gazze'de dokuz, Batı Şeria'da bir Filistinli hayatını kaybetti; yönetim değişikliğinin sahadaki durumu iyileştirmeyeceği endişesi dile getiriliyor.",
+      "neden_onemli": "Kırılgan Gazze ateşkesinin ve bölgesel diplomasinin geleceği yeni hükümetin tutumuna bağlı.",
       "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
     },
     {
-      "baslik": "ABD Senatosu kapanmayı önlemek için Meclis'in geçici bütçesine yöneldi",
-      "ozet": "Kendi kapsamlı paketini geçiremeyen Senato, hükümeti mart ortasına kadar finanse edecek Temsilciler Meclisi tasarısını ele alma kararı aldı; nihai oylamanın finansmanın bittiği cuma günü yapılması bekleniyor.",
-      "neden_onemli": "Tatil döneminde federal hizmetlerin ve piyasaların kapanma riskinden kurtulması buna bağlı.",
-      "kaynak": "The Washington Post",
-      "url": "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/"
-    },
-    {
-      "baslik": "ABD'de büyük bankalar için sermaye kuralları gevşetildi",
-      "ozet": "Fed, FDIC ve OCC, Basel III'ün ABD uygulamasını tamamlayan ve en büyük bankaların sermaye gereksinimini yaklaşık yüzde 4,1 azaltan nihai kuralları kabul etti; Fed kurulundaki oylama 4'e 3 bitti.",
-      "neden_onemli": "Kredi kapasitesini artırabilir ancak finansal istikrar tartışmasını alevlendiriyor.",
-      "kaynak": "ABA Banking Journal",
-      "url": "http://bankingjournal.aba.com/2026/12/banking-regulators-approve-revised-capital-requirements/"
-    },
-    {
-      "baslik": "Güney Kore'de Yüksek Mahkeme başkanı ilk kez azledildi",
-      "ozet": "Meclis, eski Devlet Başkanı Yoon'un 2024'teki sıkıyönetim ilanıyla bağlantılı davalar nedeniyle Yüksek Mahkeme Başkanı Jo Hee-de hakkında azil önergesini kabul etti; dosya Anayasa Mahkemesi'ne gidiyor.",
-      "neden_onemli": "Yargı ile iktidar arasındaki gerilimi ve ülkedeki siyasi kutuplaşmayı derinleştiriyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
-    },
-    {
-      "baslik": "Ukrayna, ABD ve Avrupa, Rusya ile yeni tur görüşmeler için ortak tutum belirledi",
-      "ozet": "Ukrayna'nın baş müzakerecisi Umerov, güvenlik garantileri ve savaş sonrası yeniden yapılanmanın da ele alındığı toplantıda taraflarla gelecek görüşmelere dair pozisyonların uzlaştırıldığını açıkladı; ABD temsilcisi Kushner ise ciddi engellerin sürdüğünü vurguladı.",
-      "neden_onemli": "Avrupa güvenliği, enerji ve tahıl piyasaları savaşın seyrine bağlı.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+      "baslik": "Kanada Merkez Bankası faizi üst üste ikinci kez artırdı",
+      "ozet": "Kanada Merkez Bankası, beklenenden güçlü büyüme ve maliyet artışlarının fiyatlara yansıyacağı endişesiyle politika faizini 25 baz puan yükselterek yüzde 2,75'e çıkardı.",
+      "neden_onemli": "Gelişmiş ülke merkez bankalarında enerji kaynaklı enflasyona karşı sıkılaşma eğiliminin sinyali.",
+      "kaynak": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Merkez Bankası faizi yüzde 36'da sabit tuttu",
-      "ozet": "TCMB Para Politikası Kurulu yılın son toplantısında politika faizini beklentilere uygun olarak değiştirmedi; gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5'te kaldı.",
-      "neden_onemli": "Kredi ve mevduat faizlerinin yanı sıra kur ve enflasyon beklentilerinin yönünü belirliyor.",
-      "kaynak": "BirGün",
-      "url": "https://www.birgun.net/haber/merkez-bankasi-faiz-karari-tcmb-aralik-2026-faiz-orani-ne-oldu-piyasalari-nasil-etkileyecek-751273"
+      "baslik": "Cari işlemler ekimde 1 milyar dolar fazla verdi",
+      "ozet": "TCMB verilerine göre cari denge ekimde 1 milyar 43 milyon dolar fazla verirken yıllıklandırılmış cari açık 38,4 milyar dolara geriledi; altın ve enerji hariç fazla 8,15 milyar dolar oldu, resmi rezervler ise 2,6 milyar dolar azaldı.",
+      "neden_onemli": "Dış finansman ihtiyacını ve TL üzerindeki baskıyı belirleyen temel göstergelerden biri.",
+      "kaynak": "Forbes Türkiye",
+      "url": "https://www.forbes.com.tr/ekonomi/tcmb-acikladi-ekimde-cari-fazla-1-milyar-43-milyon-dolar-oldu"
     },
     {
-      "baslik": "Sanayi üretimi ekimde yıllık yüzde 2,6 arttı, aylık geriledi",
-      "ozet": "TÜİK verilerine göre sanayi üretimi geçen yılın aynı ayına göre yüzde 2,6 yükselirken eylüle kıyasla yüzde 0,5 azaldı; imalat yıllık yüzde 2,9 büyüdü, madencilik ise daraldı.",
-      "neden_onemli": "Büyümenin son çeyrekte ivme kaybedip kaybetmediğine dair önemli bir sinyal.",
-      "kaynak": "Hisse.net",
-      "url": "https://www.hisse.net/haber/tuik-acikladi-sanayi-uretimi-ekimde-yillik-yuzde-2-6-artti-aylik-oran-geriledi-111163"
+      "baslik": "Meclis'te bugün Hazine ve Maliye ile Dışişleri bütçeleri görüşülüyor",
+      "ozet": "2027 bütçe maratonunda dün Ticaret, Kültür ve Turizm bakanlıkları ile RTÜK'ün bütçeleri ele alınırken TBMM Genel Kurulu bugün Hazine ve Maliye ile Dışişleri bakanlıklarının bütçelerini görüşecek.",
+      "neden_onemli": "Vergi politikası ve kamu harcamalarının gelecek yılki çerçevesini belirliyor.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1186955/12-aralik-2026-dan-onemli-gundem-basliklari.html"
     },
     {
-      "baslik": "İsrail'deki hükümet değişikliği Ankara'da yakından izleniyor",
-      "ozet": "Daha önce Türkiye'nin Gazze ve Suriye'deki rolünü eleştiren Gadi Eisenkot'un başbakan olmasıyla iki ülke ilişkilerinin seyri tartışılıyor; uzmanlar yeni hükümetin önceliğinin Türkiye ile normalleşme olmayacağını değerlendiriyor.",
-      "neden_onemli": "Gazze'deki ateşkes süreci ve Suriye'deki askeri dengeler açısından Türkiye'yi doğrudan ilgilendiriyor.",
-      "kaynak": "Son Dakika",
-      "url": "https://www.sondakika.com/dunya/haber-eisenkot-un-basbakanligi-turkiye-israil-iliskileri-20514039/"
-    },
-    {
-      "baslik": "Meclis'te 2027 bütçe maratonu sürüyor",
-      "ozet": "TBMM Genel Kurulu bütçe görüşmelerinin üçüncü gününde İçişleri ve Sağlık bakanlıklarının 2027 bütçelerini kabul etti; görüşmeler diğer bakanlıklarla devam ediyor.",
-      "neden_onemli": "Gelecek yılın kamu harcama önceliklerini ve vergi yükünü belirliyor.",
+      "baslik": "Asgari ücret görüşmeleri işçi tarafının boykotuyla sürüyor",
+      "ozet": "2027 asgari ücretini belirleyecek komisyonun ilk toplantısına TÜRK-İŞ katılmadı; konfederasyon 46 bin lira talep ederken ikinci toplantının 15 Aralık'ta yapılacağı açıklandı.",
+      "neden_onemli": "Milyonlarca çalışanın geliri ile enflasyon ve şirket maliyetleri bu karara bağlı.",
       "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/10/10-aralik-2026-gunun-en-onemli-haberleri/"
+      "url": "https://medyascope.tv/2026/12/09/asgari-ucret-tespit-komisyonunun-ilk-toplantisi-tamamladi-ikincisi-15-aralikta/"
     },
     {
-      "baslik": "Cari denge verileri bugün açıklanıyor",
-      "ozet": "Merkez Bankası ekim ayı ödemeler dengesi istatistiklerini bugün yayımlayacak; eylülde cari işlemler hesabı 2,72 milyar dolar fazla vermişti.",
-      "neden_onemli": "Döviz ihtiyacı ve TL'nin dış kırılganlığı hakkında fikir veriyor.",
-      "kaynak": "İstanbul Ticaret Gazetesi",
-      "url": "https://istanbulticaretgazetesi.com/ekonomide-aralik-ayi-yogun-gececek-asgari-ucret-emekli-zammi-ve-faiz-karari-gundemde"
+      "baslik": "AB, Türkiye'deki projeler için 666 milyon euro kaynak ayırdı",
+      "ozet": "AB Komisyonu'nun Genişlemeden Sorumlu Üyesi Marta Kos, Avrupa Yatırım Bankası'nın Türkiye'deki ulaşım ve bağlantısallık başta olmak üzere çeşitli projeler için 666 milyon euro yeni kaynak kullanacağını açıkladı.",
+      "neden_onemli": "Türkiye-AB ekonomik ilişkilerinde yeniden canlanma ve uzun vadeli dış finansman açısından önemli.",
+      "kaynak": "Euronews Türkçe",
+      "url": "https://tr.euronews.com/2026/12/09/abden-turkiyedeki-projeler-icin-avrupa-yatirim-bankasina-666-milyon-euroluk-kaynak"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1941,
-      "olay": "Pearl Harbor baskınından dört gün sonra Almanya ve İtalya, ABD'ye savaş ilan etti; böylece ABD Avrupa cephesinde de İkinci Dünya Savaşı'na girmiş oldu."
+      "yil": 1901,
+      "olay": "Guglielmo Marconi, İngiltere'den gönderilen radyo sinyalini Kanada'nın Newfoundland adasında alarak Atlantik'i aşan ilk telsiz iletişimini gerçekleştirdiğini duyurdu."
     },
     {
-      "yil": 1946,
-      "olay": "BM Genel Kurulu, savaştan etkilenen çocuklara acil yardım ulaştırmak amacıyla UNICEF'i kurdu."
+      "yil": 1963,
+      "olay": "Kenya, İngiltere'den bağımsızlığını kazandı; bu gün ülkede Jamhuri Günü olarak kutlanıyor."
     },
     {
-      "yil": 1997,
-      "olay": "Japonya'nın Kyoto kentinde, sanayileşmiş ülkelere sera gazı salımlarını azaltma yükümlülüğü getiren Kyoto Protokolü kabul edildi."
+      "yil": 2015,
+      "olay": "Paris'teki COP21 zirvesinde, küresel ısınmayı 2 derecenin belirgin biçimde altında tutmayı hedefleyen Paris İklim Anlaşması kabul edildi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Havaiice",
-    "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi.",
-    "anlam": "Bilginin tamamı tek bir okulda öğrenilmez; farklı kaynaklardan ve insanlardan öğrenmeye açık ol.",
-    "kultur_notu": "Geleneksel Hawaii atasözlerini derleyen ʻŌlelo Noʻeau koleksiyonunda yer alan bu söz, hula ve zanaat okullarını (hālau) anarak alçakgönüllülüğü ve öğrenmenin sınırsızlığını vurgular.",
-    "ornek": "Ustasından yıllarca ders alan aşçı, köydeki ninelerden de yeni tarifler öğrendi; ne de olsa bilginin tamamı tek bir okulda öğrenilmez."
+    "dil": "Tayca",
+    "deyim": "น้ำขึ้นให้รีบตัก",
+    "okunus": "Nam khuen hai rip tak",
+    "anlam": "Su yükselince hemen doldur; fırsat önüne geldiğinde vakit kaybetmeden değerlendir.",
+    "kultur_notu": "Nehirler ve gelgitle iç içe yaşayan Tayland'da suyun yükseldiği an kovaları doldurmanın en kolay zamanıdır; atasözü bu gündelik deneyimden doğmuştur.",
+    "ornek": "Yıllardır görmek istediği şehre ucuz bilet bulunca hiç düşünmeden aldı; su yükselince hemen doldurmak gerek."
   },
   "bilim_kesif": {
-    "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu",
-    "ozet": "Robotik denizaltı Jason ile Challenger Derinliği yakınında yapılan dalışlarda, deniz seviyesinin 6.148 metre altında patlamalı su altı volkanizmasından kalma piroklastik kayaçlar keşfedildi. Mantonun bu bölgede genellikle erime için fazla soğuk olması, bulguyu yerbilimciler için hem şaşırtıcı hem de yeni sorular doğuran bir keşif haline getiriyor.",
-    "kaynak": "ScienceDaily (Frontiers in Earth Science)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+    "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti",
+    "ozet": "Araştırmacılar, yetiştirme sırasındaki ışık koşullarını ayarlayarak spirulina alginin vücudun kullanabildiği aktif B12 vitamini üretimini sığır etiyle yarışacak düzeye çıkardı. Bir milyardan fazla insanı etkileyen B12 eksikliğine karşı et ve süt ürünlerine bağımlılığı azaltan sürdürülebilir bir kaynak umudu doğuyor.",
+    "kaynak": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W50",
@@ -110,8 +104,8 @@
     "neden_okumali": "Güvende sanılan bir düzenin ne kadar hızlı değişebileceğini ve insanlığın kültürle nasıl ayakta kaldığını derinden hissettiriyor."
   },
   "gunun_notu": {
-    "tema": "Merak",
-    "metin": "Bugün bildiğini sandığın bir şeye ilk kez görüyormuş gibi bak: her gün geçtiğin sokağa, sık dinlediğin bir şarkıya, tanıdık bir yüze. Merak, dünyayı büyütmenin en ucuz yoludur; tek gereken bir soru sormaya cesaret etmek. Akşam olduğunda yeni öğrendiğin küçük bir şey, günü sana ait kılacak."
+    "tema": "Dinlenme",
+    "metin": "Toprak da kış boyunca dinlenir ve kimse ona tembel demez; baharın bereketi o sessiz aylarda hazırlanır. Bugün kendine hiçbir şey üretmek zorunda olmadığın birkaç saat tanı. Durmak, yoldan çıkmak değil; bir sonraki adıma güç toplamaktır."
   },
-  "aksam_sorusu": "Bugün seni şaşırtan ya da yeni öğrendiğin küçük bir şey neydi?"
+  "aksam_sorusu": "Bugün seni gerçekten dinlendiren, içini yumuşatan an hangisiydi?"
 }
