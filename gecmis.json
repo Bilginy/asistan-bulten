@@ -14,7 +14,8 @@
     {"tarih": "2026-12-09", "dil": "İzlandaca", "deyim": "Sjaldan er ein báran stök"},
     {"tarih": "2026-12-10", "dil": "Amharca", "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"},
     {"tarih": "2026-12-11", "dil": "Havaiice", "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."},
-    {"tarih": "2026-12-12", "dil": "Tayca", "deyim": "น้ำขึ้นให้รีบตัก"}
+    {"tarih": "2026-12-12", "dil": "Tayca", "deyim": "น้ำขึ้นให้รีบตัก"},
+    {"tarih": "2026-12-13", "dil": "Keçuva (Quechua)", "deyim": "Ama suwa, ama llulla, ama qhilla"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -36,6 +37,7 @@
     {"tarih": "2026-12-09", "baslik": "'Sonsuz kimyasallar' PFAS'ı parçalayan yeni arıtma teknolojisi"},
     {"tarih": "2026-12-10", "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"},
     {"tarih": "2026-12-11", "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"},
-    {"tarih": "2026-12-12", "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"}
+    {"tarih": "2026-12-12", "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"},
+    {"tarih": "2026-12-13", "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"}
   ]
 }
