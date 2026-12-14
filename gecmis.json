@@ -15,12 +15,14 @@
     {"tarih": "2026-12-10", "dil": "Amharca", "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"},
     {"tarih": "2026-12-11", "dil": "Havaiice", "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."},
     {"tarih": "2026-12-12", "dil": "Tayca", "deyim": "น้ำขึ้นให้รีบตัก"},
-    {"tarih": "2026-12-13", "dil": "Keçuva (Quechua)", "deyim": "Ama suwa, ama llulla, ama qhilla"}
+    {"tarih": "2026-12-13", "dil": "Keçuva (Quechua)", "deyim": "Ama suwa, ama llulla, ama qhilla"},
+    {"tarih": "2026-12-14", "dil": "Tagalogca (Filipinler)", "deyim": "Kapag may tiyaga, may nilaga."}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
     {"hafta": "2026-W49", "baslik": "Denemeler", "yazar": "Michel de Montaigne"},
-    {"hafta": "2026-W50", "baslik": "Dünün Dünyası", "yazar": "Stefan Zweig"}
+    {"hafta": "2026-W50", "baslik": "Dünün Dünyası", "yazar": "Stefan Zweig"},
+    {"hafta": "2026-W51", "baslik": "Kozmos", "yazar": "Carl Sagan"}
   ],
   "bilim": [
     {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
@@ -38,6 +40,7 @@
     {"tarih": "2026-12-10", "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"},
     {"tarih": "2026-12-11", "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"},
     {"tarih": "2026-12-12", "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"},
-    {"tarih": "2026-12-13", "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"}
+    {"tarih": "2026-12-13", "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"},
+    {"tarih": "2026-12-14", "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"}
   ]
 }
