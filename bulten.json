@@ -1,92 +1,106 @@
 {
-  "tarih": "2026-12-14",
-  "olusturulma": "2026-12-14T07:35:00+03:00",
+  "tarih": "2026-12-15",
+  "olusturulma": "2026-12-15T07:26:00+03:00",
   "dunya": [
     {
-      "baslik": "Çin'in Gansu eyaletinde deprem: en az 39 ölü",
-      "ozet": "Gansu'nun Baiyin kentine bağlı Huining ilçesinde yerel saatle sabah 05.13'te meydana gelen 5,8 büyüklüğündeki depremde en az 39 kişi hayatını kaybetti, 88 kişi yaralandı; enkaz altında 41 kişinin olduğu tahmin ediliyor.",
-      "neden_onemli": "Kırsal ve yoksul bir bölgede kışın yaşanan yıkım, Çin'de geniş çaplı yardım seferberliği gerektiriyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+      "baslik": "Rusya ve Ukrayna üç bayram ateşkesinde anlaştı",
+      "ozet": "Trump'ın girişimiyle iki taraf da 24-26 Aralık, 31 Aralık-2 Ocak ve 6-8 Ocak dönemlerinde çatışmalara ara vereceğini doğruladı; kalıcı barış görüşmelerinde ise henüz ilerleme yok.",
+      "neden_onemli": "Kısa süreli de olsa daha geniş bir barış görüşmesine kapı aralayabilir.",
+      "kaynak": "RTÉ",
+      "url": "https://www.rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire/"
     },
     {
-      "baslik": "G20 Miami zirvesi bugün başlıyor; Şi Cinping ABD'de",
-      "ozet": "Trump'ın ev sahipliğindeki iki günlük G20 Liderler Zirvesi Miami'de açılırken Çin Devlet Başkanı Şi Cinping de kente ulaştı; iki liderin bu yılki dördüncü görüşmesi olacak salı akşamki yemekte kırılgan ticaret ateşkesinin ele alınması bekleniyor.",
-      "neden_onemli": "ABD-Çin ticaret ilişkileri ile İran ve Ukrayna diplomasisi küresel piyasaların yönünü etkiliyor.",
-      "kaynak": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+      "baslik": "G20 Miami'de açıldı: gündem ticaret ve savaşlar",
+      "ozet": "Zirvenin ilk gününde Trump yeni ticaret anlaşmalarını öne çıkarırken Şi Cinping korumacılığı eleştirdi; iki liderin bu akşam yemekte bir araya gelmesi planlanıyor.",
+      "neden_onemli": "Dünyanın en büyük iki ekonomisinin ilişkisi tarifeleri ve tedarik zincirlerini belirliyor.",
+      "kaynak": "Reuters / U.S. News",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-14/trump-gathers-world-leaders-in-south-florida-for-g20-summit"
     },
     {
-      "baslik": "Hürmüz'de yeni tanker olayları; Suudiler Trump'tan gerilimi düşürmesini isteyecek",
-      "ozet": "İran Devrim Muhafızları Hürmüz Boğazı'nda 'izinsiz' rotaları kullanan tankerlerin mayınlara çarptığını açıklarken Suudi Savunma Bakanı Halid bin Selman'ın Miami'de Trump'tan İran'la gerginliği azaltmasını talep edeceği bildirildi.",
-      "neden_onemli": "Küresel petrol sevkiyatının kilit geçidindeki riskler enerji fiyatlarını doğrudan etkiliyor.",
-      "kaynak": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-13-2026"
+      "baslik": "Hürmüz'de beş tanker yandı, petrol yerinde saydı",
+      "ozet": "İran donanmasının deniz mayınlarına bağladığı yangınlara ve Suudi Arabistan'ın kasımda üretimini yüzde 10'dan fazla kısmasına rağmen Brent petrol, 2027'de arz fazlası beklentisiyle günü 84,78 dolardan kapattı.",
+      "neden_onemli": "Boğazdaki güvenlik riski sürse de fiyatlar dört ayın en düşük düzeylerine yakın seyrediyor.",
+      "kaynak": "The Nation",
+      "url": "https://www.nationthailand.com/news/world/40074640"
     },
     {
-      "baslik": "Petrol fiyatları dört ayın en düşük seviyesinde",
-      "ozet": "ABD Temsilciler Meclisi'nin İran savaşını sınırlayan oylaması ve İsrail'de Eisenkot hükümetinin göreve başlamasıyla jeopolitik risk primi eriyen Brent petrol cuma günü yaklaşık yüzde 6 düşüşle varil başına 84,77 dolardan kapandı; ancak rafineri hasarları nedeniyle dizel fiyatları daha yavaş geriliyor.",
-      "neden_onemli": "Enerji ithalatçısı ülkelerde enflasyon ve akaryakıt fiyatları için rahatlama sinyali.",
-      "kaynak": "Forbes",
-      "url": "https://forbes.com/sites/guneyyildiz/2026/12/11/oil-is-getting-cheaper-diesel-isnt"
+      "baslik": "İngiltere, enerji sektörüne siber saldırıdan Rusya'yı sorumlu tuttu",
+      "ozet": "Başbakan Andy Burnham, haziranda enerji sektöründeki bir hedefe yapılan saldırının arkasında neredeyse kesin olarak Rus güvenlik servisi FSB'nin bulunduğunu söyledi ve kurumun 16. Merkez birimine yaptırım açıkladı; Moskova suçlamayı reddediyor.",
+      "neden_onemli": "Londra'ya göre Rus devletinin İngiliz enerji altyapısına yönelik bilinen ilk siber saldırısı.",
+      "kaynak": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector"
+    },
+    {
+      "baslik": "Çin'deki depremde can kaybı 62'ye çıktı",
+      "ozet": "Gansu eyaletini dün sabaha karşı vuran 5,8 büyüklüğündeki depremin ardından arama çalışmaları dondurucu soğukta sürerken bölgeye ulusal sağlık ekipleri gönderildi.",
+      "neden_onemli": "Soğuk hava, enkaz altındakiler ve evsiz kalanlar için zamanı daraltıyor.",
+      "kaynak": "Qazinform (Xinhua)",
+      "url": "https://qazinform.com/news/death-toll-from-china-earthquake-rises-to-62-as-medical-teams-intensify-rescue-efforts-739d5d"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Erdoğan Miami'de; Trump görüşmesinde F-35 ve S-400 masada",
-      "ozet": "G20 Liderler Zirvesi için ABD'ye giden Cumhurbaşkanı Erdoğan'ın Trump'la yapacağı ikili görüşmede F-35 teslimatı, S-400 sorunu, CAATSA yaptırımları ve 100 milyar dolarlık ticaret hedefinin ele alınması bekleniyor.",
-      "neden_onemli": "Savunma sanayii ve Türkiye-ABD ilişkilerinde yıllardır süren düğümün çözümü açısından kritik.",
-      "kaynak": "Halk TV",
-      "url": "https://halktv.com.tr/turkiye/erdogan-g20-zirvesi-icin-miamiye-gidiyor-1063696h"
+      "baslik": "Trump: F-35 konusunda Türkiye ile anlaştık diyebiliriz",
+      "ozet": "Miami'de Erdoğan'la görüşen Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini ve F-35 sayısının müzakere edildiğini söyledi; Türk tarafı sürecin olumlu ilerlediğini belirtirken satış için ABD yasalarındaki engellerin aşılması gerekiyor.",
+      "neden_onemli": "2019'dan beri süren savunma krizinin çözümünde önemli bir eşik olabilir.",
+      "kaynak": "Reuters / WHTC",
+      "url": "https://whtc.com/2026/12/14/trump-says-turkey-wants-to-buy-large-number-of-f-35s-talks-ongoing/"
     },
     {
-      "baslik": "Motorine litrede 3,5 lirayı aşan yeni indirim bekleniyor",
-      "ozet": "Uluslararası piyasalardaki ürün fiyatı düşüşünün yansımasıyla motorinin litre fiyatında 15 Aralık salı gecesinden itibaren 3,5 liranın üzerinde indirim yapılması, böylece İstanbul'da fiyatın 82 lira civarına inmesi bekleniyor.",
-      "neden_onemli": "Geçen haftaki 5,72 liralık indirimin ardından ulaşım ve lojistik maliyetleri ile enflasyonu aşağı çekebilir.",
-      "kaynak": "Son Dakika",
-      "url": "https://www.sondakika.com/ekonomi/haber-akaryakitta-indirim-gorundu-litrede-35-liranin-20520782/"
+      "baslik": "Asgari ücrette ikinci toplantı bugün",
+      "ozet": "Asgari Ücret Tespit Komisyonu saat 09.00'da yeniden toplanıyor; net 46 bin lira talep eden TÜRK-İŞ, komisyonun yapısına itiraz ederek görüşmelere katılmama kararını sürdürüyor.",
+      "neden_onemli": "Halen net 28 bin 75 lira olan ücretin yeni tutarı milyonlarca çalışanı ve işvereni etkileyecek.",
+      "kaynak": "Ekonomim",
+      "url": "https://www.ekonomim.com/ekonomi/asgari-ucret-gorusmelerinde-ikinci-toplantinin-saati-belli-oldu-haberi-937514"
     },
     {
-      "baslik": "Asgari ücret komisyonu yarın ikinci kez toplanıyor",
-      "ozet": "2027'de geçerli olacak asgari ücreti belirleyecek Asgari Ücret Tespit Komisyonu, ilk toplantıda rakam konuşulmamasının ardından 15 Aralık'ta Çalışma ve Sosyal Güvenlik Bakanlığı'nda ikinci kez bir araya gelecek.",
-      "neden_onemli": "Milyonlarca çalışanın geliri, işveren maliyetleri ve 2027 enflasyon patikası bu karara bağlı.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874"
+      "baslik": "Erdoğan'dan G20'de ticaret ve deniz yolları mesajı",
+      "ozet": "Cumhurbaşkanı Erdoğan, Türkiye'nin dışarıda kaldığı bir Avrupa ekonomisinin rekabet gücü kaybedeceğini savundu ve kritik deniz yollarında seyrüsefer serbestisi için ortak bir çalışma başlatılmasını önerdi.",
+      "neden_onemli": "AB'nin yerli üretimi önceleyen politikaları Türkiye'nin ihracatını yakından ilgilendiriyor.",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/dunya/cumhurbaskani-erdogan-g20-liderler-zirvesinde-aciklamalarda-bulunuyor-1755516"
     },
     {
-      "baslik": "Meclis'te bütçe maratonu son haftaya giriyor",
-      "ozet": "TBMM Genel Kurulu'nda 7 Aralık'ta başlayan 2027 yılı merkezi yönetim bütçesi görüşmeleri hafta sonu da kesintisiz sürüyor; bakanlık bütçelerinin ardından bütçenin tümü 20 Aralık'ta oylanacak.",
-      "neden_onemli": "Vergi, harç ve kamu harcamalarının gelecek yılki çerçevesini belirliyor.",
-      "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/tbmm-de-2027-yili-butce-maratonu-basliyor-3796714"
+      "baslik": "Bütçede maddelere yarın geçiliyor",
+      "ozet": "TBMM Genel Kurulu bugün Adalet ile Gençlik ve Spor bakanlıklarının 2027 bütçelerini görüşecek; bütçe teklifinin maddeleri yarından itibaren, tümü ise 20 Aralık'ta oylanacak.",
+      "neden_onemli": "Kamunun gelecek yılki gelir ve harcama çerçevesi bu hafta kesinleşiyor.",
+      "kaynak": "Yeni Asır",
+      "url": "https://yeniasir.com.tr/gundem/2026/12/14/butce-gorusmelerinde-son-haftaya-girildi"
+    },
+    {
+      "baslik": "Partilere Hazine yardımı 9,26 milyar liraya çıkıyor",
+      "ozet": "2027 bütçesine göre beş partiye verilecek destek yaklaşık yüzde 44 artacak; dağıtım son genel seçimin oylarına dayandığı için o seçime girmeyen Yeni Parti pay alamayacak.",
+      "neden_onemli": "Kamu kaynağının partiler arasındaki dağılımı siyasi rekabetin koşullarını etkiliyor.",
+      "kaynak": "Cumhuriyet",
+      "url": "https://cumhuriyet.com.tr/turkiye/siyasi-partilere-yapilacak-hazine-yardimi-yuzde-44-artacak-en-buyuk-payi-yine-akp-alacak-akp-ye-3-7-milyar-yeni-parti-ye-tek-kurus-yok-2564975"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1900,
-      "olay": "Max Planck, Berlin'deki Alman Fizik Derneği'nde enerjinin kesikli paketler hâlinde yayıldığı fikrini sunarak kuantum fiziğinin doğuşunu başlattı."
+      "yil": 1256,
+      "olay": "Hülagü Han komutasındaki Moğol kuvvetleri, Nizari İsmaililerin merkezi Alamut Kalesi'ni teslim alarak yıkmaya başladı."
     },
     {
-      "yil": 1911,
-      "olay": "Norveçli kâşif Roald Amundsen ve ekibi Güney Kutbu'na ulaşan ilk insanlar oldu."
+      "yil": 1791,
+      "olay": "ABD Anayasası'nın ifade ve inanç özgürlüğü gibi temel hakları güvenceye alan ilk on değişikliği, Haklar Bildirgesi olarak yürürlüğe girdi."
     },
     {
-      "yil": 1995,
-      "olay": "Bosna Savaşı'nı sona erdiren Dayton Barış Anlaşması Paris'te resmen imzalandı."
+      "yil": 1970,
+      "olay": "Sovyet uzay aracı Venera 7, Venüs'e inerek başka bir gezegene yumuşak iniş yapan ilk araç oldu."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Tagalogca (Filipinler)",
-    "deyim": "Kapag may tiyaga, may nilaga.",
-    "anlam": "Sebat eden, sonunda emeğinin karşılığını alır; sabır ve azim ödülsüz kalmaz.",
-    "kultur_notu": "'Nilaga', Filipin mutfağında saatlerce kaynatılarak pişirilen bir et yemeğidir; deyim, ancak sabırla bekleyenin sofraya sıcak bir yemek koyabileceği imgesine dayanır.",
-    "ornek": "Aylardır her sabah erken kalkıp çalıştı ve sonunda sınavı geçti; sebat eden, tencerenin kaynamasını da görür."
+    "dil": "Yorubaca (Nijerya)",
+    "deyim": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀-ọ́ bá sọnù, òwe la fi ńwá a.",
+    "anlam": "Atasözü sözün atıdır; söz kaybolduğunda onu atasözüyle ararız. Anlatmakta zorlandığımız şeyi bazen bir benzetme yerine ulaştırır.",
+    "kultur_notu": "Yoruba kültüründe atasözleri, sohbetin süsü değil düşünceyi taşıyan temel araçlardan biri sayılır; bu söz de atasözünün kendisini anlatır.",
+    "ornek": "Derdini bir türlü anlatamayınca dedesinin bir sözünü hatırlattı ve herkes onu anladı; söz kaybolunca atasözü atına binip onu buldu."
   },
   "bilim_kesif": {
-    "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi",
-    "ozet": "Kopenhag Üniversitesi öncülüğündeki bir ekip, porsuk ağacından 20'yi aşkın geni tütün akrabası Nicotiana benthamiana'ya aktararak meme, yumurtalık ve akciğer kanserlerinde kullanılan paklitakselin (taksol) baştan sona tüm biyosentez yolunu ilk kez eksiksiz kurdu. Bitkilerin ürettiği ilaç miktarı porsuk kabuğundaki düzeylere ulaştı; bu da pahalı ilacın gelecekte çok daha ucuz ve erişilebilir üretilmesinin yolunu açabilir.",
-    "kaynak": "SciTechDaily (Nature Chemical Biology)",
-    "url": "https://scitechdaily.com/scientists-uncover-recipe-for-one-of-the-worlds-most-important-cancer-drugs/"
+    "baslik": "BepiColombo, Merkür'ün yörüngesinde iki uzay aracına ayrıldı",
+    "ozet": "Sekiz yıllık yolculuğun ardından Avrupa'nın MPO ve Japonya'nın Mio araçları 9 Aralık gecesi birbirinden ayrıldı; böylece Merkür'ün çevresinde ilk kez iki araç aynı anda dolanıyor. Nisan 2027'de başlayacak bilim çalışmalarında biri gezegenin yüzeyini ve kutup kraterlerindeki olası su buzunu, diğeri manyetik alanını ve uzay ortamını inceleyecek.",
+    "kaynak": "ESA",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W51",
@@ -96,8 +110,8 @@
     "neden_okumali": "Kendimizi 'yıldız tozundan' oluşmuş bir evrenin parçası olarak görmeyi öğretip gökyüzüne bakışınızı kalıcı olarak değiştiriyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Toprak bile bir mevsim nadasa bırakılmadan bereketini geri kazanamaz. Bugün bir anlığına durmayı tembellik değil, yeniden filizlenmek için verilen bir nefes olarak gör. Dinlenmiş bir zihin, yorgun bir zihnin göremediği yolları kendiliğinden fark eder."
+    "tema": "Merak",
+    "metin": "Her gün geçtiğin sokakta hiç başını kaldırıp bakmadığın bir pencere mutlaka vardır. Bugün bildiğini sandığın bir şeye ilk kez görüyormuş gibi bak ve ona küçük bir soru sor. Dünya, soru soranlara bir kat daha açılan eski bir ev gibidir."
   },
-  "aksam_sorusu": "Bugün kendine nefes almak için ayırdığın küçük bir an oldu mu, olduysa sana ne hissettirdi?"
+  "aksam_sorusu": "Bugün seni şaşırtan ya da 'bunu hiç fark etmemiştim' dedirten ne oldu?"
 }
