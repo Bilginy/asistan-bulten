@@ -16,7 +16,8 @@
     {"tarih": "2026-12-11", "dil": "Havaiice", "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."},
     {"tarih": "2026-12-12", "dil": "Tayca", "deyim": "น้ำขึ้นให้รีบตัก"},
     {"tarih": "2026-12-13", "dil": "Keçuva (Quechua)", "deyim": "Ama suwa, ama llulla, ama qhilla"},
-    {"tarih": "2026-12-14", "dil": "Tagalogca (Filipinler)", "deyim": "Kapag may tiyaga, may nilaga."}
+    {"tarih": "2026-12-14", "dil": "Tagalogca (Filipinler)", "deyim": "Kapag may tiyaga, may nilaga."},
+    {"tarih": "2026-12-15", "dil": "Yorubaca (Nijerya)", "deyim": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀-ọ́ bá sọnù, òwe la fi ńwá a."}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -41,6 +42,7 @@
     {"tarih": "2026-12-11", "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"},
     {"tarih": "2026-12-12", "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"},
     {"tarih": "2026-12-13", "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"},
-    {"tarih": "2026-12-14", "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"}
+    {"tarih": "2026-12-14", "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"},
+    {"tarih": "2026-12-15", "baslik": "BepiColombo, Merkür'ün yörüngesinde iki uzay aracına ayrıldı"}
   ]
 }
