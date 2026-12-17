@@ -1,107 +1,107 @@
 {
-  "tarih": "2026-12-16",
-  "olusturulma": "2026-12-16T07:25:20+03:00",
+  "tarih": "2026-12-17",
+  "olusturulma": "2026-12-17T07:25:18+03:00",
   "dunya": [
     {
-      "baslik": "Rusya ve Ukrayna savaşın en büyük esir takasına başladı",
-      "ozet": "Belarus sınırında iki taraf ilk aşamada 500'er savaş esirini serbest bıraktı ve takasın bugün tamamlanması bekleniyor; saatler sonra Kiev'e düzenlenen Rus saldırısında ise dört kişi öldü.",
-      "neden_onemli": "Barış görüşmeleri tıkalıyken iki taraf arasında işleyen az sayıdaki kanaldan biri.",
-      "kaynak": "AP / ABC7 Chicago",
-      "url": "https://abc7chicago.com/story/russia-ukraine-say-exchanged-500-prisoners-each-side-first-stage-swap/20166290/"
-    },
-    {
-      "baslik": "G20 bitti, Trump-Şi yemeğinden anlaşma haberi gelmedi",
-      "ozet": "Miami'deki zirve iki liderin baş başa yemeğiyle kapanırken ticaret gerilimi ve yapay zekâ riskleri konusunda büyük bir uzlaşma duyurulmadı; ABD-Çin ticaret ateşkesinin süresi 10 Ocak'ta doluyor.",
-      "neden_onemli": "Ateşkes uzatılmazsa dünyanın en büyük iki ekonomisi arasında tarife gerilimi yeniden tırmanabilir.",
+      "baslik": "AB ve Hindistan serbest ticaret anlaşmasını imzaladı",
+      "ozet": "Yaklaşık yirmi yıllık müzakerenin ardından Brüksel'de imzalanan anlaşma, iki taraf arasındaki malların neredeyse tamamında serbest ticaret öngörüyor; yürürlüğe girmesi için Avrupa Parlamentosu'nun onayı gerekiyor.",
+      "neden_onemli": "Yaklaşık 2 milyar kişilik bir pazarı ilgilendiriyor ve küresel ticaretin yönünü etkileyebilir.",
       "kaynak": "AP / News4Jax",
-      "url": "https://www.news4jax.com/news/world/2026/12/15/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance/"
+      "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
     },
     {
-      "baslik": "İran: ABD ablukasını kırma girişimi başladı",
-      "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, silahlı kuvvetlere ilk emrin verildiğini ve belirlenen mesafeden fazla yaklaşan ABD savaş gemilerinin hedef alınacağını söyledi.",
-      "neden_onemli": "Hürmüz çevresinde doğrudan çatışma riskini artırıyor.",
-      "kaynak": "Euronews",
-      "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+      "baslik": "Avrupa Merkez Bankası'nın yeni başkanı Hernández de Cos",
+      "ozet": "AB liderleri, İspanyol iktisatçı Pablo Hernández de Cos'u resmen atadı; de Cos görevi 8 Şubat 2027'de Christine Lagarde'dan devralacak.",
+      "neden_onemli": "Euro Bölgesi'nin faiz politikasını önümüzdeki sekiz yıl yönlendirecek isim belli oldu; banka bugün de faiz kararını açıklıyor.",
+      "kaynak": "AB Konseyi",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"
     },
     {
-      "baslik": "Petrol dört ayın en düşük seviyesinde",
-      "ozet": "Büyüme ve talep kaygıları Orta Doğu'daki gemi saldırılarının etkisini bastırdı; Brent yüzde 1,9 düşerek günü 83,17 dolardan kapattı.",
-      "neden_onemli": "Enerji ithal eden ülkelerde enflasyon ve cari açık baskısını hafifletebilir.",
-      "kaynak": "Reuters / Yahoo Finance",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html"
+      "baslik": "Golan'da İsrail ateşi dört BM barış gücü askerini öldürdü",
+      "ozet": "BM mevzisine isabet eden topçu ateşinde dört Nepalli asker hayatını kaybetti, on asker yaralandı; İsrail ordusu atışın kasıtsız olduğunu açıkladı, Şam ise olayı saldırı olarak kınadı.",
+      "neden_onemli": "1974'ten beri tampon bölgeyi izleyen BM gücünün güvenliğini ve bölgedeki gerilimi gündeme taşıyor.",
+      "kaynak": "BM Barış Gücü",
+      "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
     },
     {
-      "baslik": "İsrail'de başsavcının yetkilerini kısan yasa kaldırıldı",
-      "ozet": "Knesset, Netanyahu hükümeti döneminde temmuzda çıkarılan ve ocakta yürürlüğe girecek olan yasayı 40'a karşı 59 oyla iptal etti.",
-      "neden_onemli": "Yeni hükümetin, ülkeyi bölen yargı düzenlemesini geri almasında önemli bir adım.",
-      "kaynak": "The Media Line",
-      "url": "https://themedialine.org/headlines/knesset-repeals-netanyahu-era-law-restricting-attorney-generals-powers-before-it-takes-effect/"
+      "baslik": "İran: Hürmüz çevresinde dört tanker alev aldı",
+      "ozet": "Devrim Muhafızları dört petrol tankerinde patlama olduğunu ve boğazda yeni bir denetim dönemi başlattıklarını duyurdu; iddia bağımsız kaynaklarca doğrulanmadı.",
+      "neden_onemli": "Brent petrol günü yüzde 3,6 artışla 86,18 dolardan kapattı; enerji arzı kaygıları yeniden fiyatlara yansıyor.",
+      "kaynak": "Iran International",
+      "url": "https://www.iranintl.com/en/202612162767"
+    },
+    {
+      "baslik": "Kuzey Kore Sarı Deniz'e balistik füze fırlattı",
+      "ozet": "Güney Kore ordusu, Pyongyang'ın nükleer gücünü hızla artıracağını açıklamasından bir gün sonra, aralarında kısa menzilli balistik füzelerin de bulunduğu atışlar yapıldığını bildirdi.",
+      "neden_onemli": "Kore Yarımadası'nda nükleer gerilimin tırmanabileceğine işaret ediyor.",
+      "kaynak": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-missile-launch-Yellow-Sea/3881797412310"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Akaryakıtta ÖTV arttı, beklenen indirim pompaya yansımayacak",
-      "ozet": "Resmî Gazete'de yayımlanan kararla litre başına ÖTV motorinde 12 liradan 16,02 liraya, 95 oktan benzinde 14,83 liradan 16,28 liraya çıktı.",
-      "neden_onemli": "Petroldeki düşüş tüketiciye indirim yerine bütçeye vergi geliri olarak dönecek.",
+      "baslik": "Erdoğan: F-35 programına dönüş iradesi güçlendi",
+      "ozet": "G20 dönüşü konuşan Cumhurbaşkanı Erdoğan, Trump'la görüşmesinde F-35 konusunu ele aldıklarını, S-400'ler için de Endonezya ile temas kurulduğunu ve Rusya ile istişare edildiğini söyledi.",
+      "neden_onemli": "Türkiye'nin hava savunması ile ABD ve Rusya ilişkilerinin yönünü etkileyebilir.",
+      "kaynak": "Dünya Gazetesi",
+      "url": "https://www.dunya.com/gundem/erdogandan-abd-donusu-kritik-mesajlar-made-in-eu-f-35-ve-s-400-aciklamasi-haberi-851230"
+    },
+    {
+      "baslik": "'Made in EU' görüşmesi bugüne ertelendi",
+      "ozet": "AB üyelerinin daimi temsilcileri, Türkiye'yi otomotivdeki bazı avantajların dışında bırakabilecek düzenlemeyi dün yerine bugün 16.30'da görüşecek.",
+      "neden_onemli": "Türkiye'de üretilen elektrikli araçlar AB'deki bazı kamu ihalelerine giremeyebilir.",
+      "kaynak": "ANKA / Habererk",
+      "url": "https://www.habererk.com/haber/made-in-eu-duzenlemesinde-bruksel-gorusmesi-yarina-kaldi_366909/"
+    },
+    {
+      "baslik": "Merkez Bankası reeskont ve avans faizlerini indirdi",
+      "ozet": "Bugünkü Resmî Gazete'de yayımlanan tebliğle reeskont faizi yüzde 38,75'ten 36,75'e, avans faizi yüzde 39,75'ten 37,75'e çekildi.",
+      "neden_onemli": "Avans faizi ticari alacaklarda gecikme faizine de temel oluşturduğu için şirketleri yakından ilgilendiriyor.",
+      "kaynak": "Ensonhaber",
+      "url": "https://www.ensonhaber.com/merkez-bankasindan-reeskont-ve-avans-faiz-oranlari-karari-h1591776"
+    },
+    {
+      "baslik": "Emekli aylığına yasal zammın üzerinde artış çalışılıyor",
+      "ozet": "Çalışma Bakanı Işıkhan, Meclis'teki bütçe görüşmelerinde ocaktaki yasal artışa ek iyileştirme için çalışmaların sürdüğünü ve düşük aylıkların gözetildiğini söyledi; henüz bir oran açıklanmadı.",
+      "neden_onemli": "Milyonlarca emeklinin geliri ve 2027 bütçesi üzerinde doğrudan etkisi olacak.",
       "kaynak": "Memurlar.Net",
-      "url": "https://www.memurlar.net/haber/1187356/motorin-otv-si-4-tl-artti-pompada-indirim-olmayacak.html"
+      "url": "https://www.memurlar.net/haber/1187459/bakan-isikhan-asgari-ucrette-en-iyi-noktada-bulusmak-istiyoruz.html"
     },
     {
-      "baslik": "Asgari ücrette ikinci toplantıdan rakam çıkmadı",
-      "ozet": "TÜRK-İŞ'in katılmadığı ve yaklaşık bir buçuk saat süren toplantıda ekonomik veriler ele alındı; üçüncü toplantının 21 Aralık haftasında yapılması bekleniyor.",
-      "neden_onemli": "Net 28 bin 75 lira olan ücretin yeni tutarı milyonlarca çalışanı ve işvereni ilgilendiriyor.",
-      "kaynak": "Ekotürk",
-      "url": "https://ekoturk.com/ekonomi-verileri/asgari-ucrette-ucuncu-toplanti-bekleniyor-iste-6-zam-senaryosu"
-    },
-    {
-      "baslik": "AB'nin 'Made in EU' metni bugün üye ülkelerin masasında",
-      "ozet": "Avrupa Parlamentosu komitelerinin kabul ettiği metinde Türkiye, otomotivde menşe avantajı tanınacak ülkeler arasında yer almadı; üye ülkelerin daimi temsilcilerinin düzenlemeyi bugün yeniden görüşmesi bekleniyor.",
-      "neden_onemli": "Türkiye'de üretilen araçlar AB'deki kamu alımları ve teşviklerin dışında kalabilir.",
-      "kaynak": "Memurlar.Net",
-      "url": "https://www.memurlar.net/haber/1187313/ab-nin-yeni-sanayi-planinda-turkiye-ye-yer-verilmedi.html"
-    },
-    {
-      "baslik": "Merkez Bankası kredi freninin süresini uzattı",
-      "ozet": "Kredi büyümesine ve kredili mevduat hesabı limitlerindeki artışa bağlı zorunlu karşılık uygulamaları 31 Aralık 2026 yerine 28 Ocak 2028'e kadar sürecek.",
-      "neden_onemli": "Bankaların kredi verme hızını sınırlayan sıkı duruşun 2027 boyunca korunacağını gösteriyor.",
-      "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823"
-    },
-    {
-      "baslik": "Erdoğan'dan G20'de enerji yatırımı mesajı",
-      "ozet": "Cumhurbaşkanı Erdoğan, 2053 sıfır emisyon hedefi kapsamında yaklaşık 300 milyar dolarlık yatırım planladıklarını ve yabancı yatırımcı için izin süreçlerini hızlandırdıklarını söyledi.",
-      "neden_onemli": "Enerjide dışa bağımlılığın azalması cari açığı ve faturaları etkileyebilir.",
-      "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/erdogan-dan-g20-de-300-milyar-dolarlik-yatirim-mesaji-3797803"
+      "baslik": "Konut fiyatları enflasyonun gerisinde kalmayı sürdürüyor",
+      "ozet": "Merkez Bankası verilerine göre fiyatlar kasımda yıllık yüzde 19,5 arttı, enflasyondan arındırıldığında ise yüzde 8,1 geriledi.",
+      "neden_onemli": "Ev sahibi olmak isteyenlerden inşaat sektörüne kadar geniş bir kesimi etkiliyor.",
+      "kaynak": "Ekonomim",
+      "url": "https://www.ekonomim.com/ekonomi/konut-fiyatlarinda-reel-dusus-suruyor-haberi-937845"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1707,
-      "olay": "Japonya'daki Fuji Dağı'nın bilinen son patlaması olan Hōei patlaması başladı; yaklaşık iki hafta boyunca çevreye büyük miktarda volkanik kül yayıldı."
+      "yil": 1273,
+      "olay": "Mevlânâ Celâleddîn-i Rûmî Konya'da hayatını kaybetti; ölümünü sevgiliye kavuşma olarak gördüğü için bu gece Şebiarus, yani 'düğün gecesi' adıyla anılıyor."
     },
     {
-      "yil": 1773,
-      "olay": "Boston'da Çay Yasası'nı protesto eden koloniciler 342 sandık çayı limana döktü; Boston Çay Partisi, Amerikan Devrimi'ne giden yolun simgelerinden biri oldu."
+      "yil": 1790,
+      "olay": "Mexico City'nin ana meydanındaki onarım çalışmaları sırasında, yaklaşık 24 ton ağırlığındaki Aztek Güneş Taşı yeniden gün ışığına çıkarıldı."
     },
     {
-      "yil": 1971,
-      "olay": "Pakistan kuvvetlerinin Dakka'da teslim olmasıyla Bangladeş Kurtuluş Savaşı sona erdi ve ülke bağımsızlığına kavuştu."
+      "yil": 1903,
+      "olay": "Wright kardeşler, Kuzey Carolina'da motorlu ve kontrollü ilk başarılı uçak uçuşunu yaptı; ilk deneme yalnızca 12 saniye sürdü."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Gürcüce",
-    "deyim": "თაგვმა თხარა, თხარა, კატა გამოთხარაო",
-    "okunus": "Tagvma thara, thara, kata gamotharao",
-    "anlam": "Fare kazdı, kazdı, sonunda kediyi çıkardı. Başkasının işini gereğinden fazla kurcalayan, sonunda kendi başına dert açabilir.",
-    "kultur_notu": "Gürcistan'da çocuklara davranışların sonuçlarını ve ölçülü olmayı anlatmak için söylenen atasözlerinden biridir.",
-    "ornek": "Komşusunun açığını bulmak için eski defterleri karıştırırken kendi borcu ortaya çıktı; fare kaza kaza kediyi çıkardı."
+    "dil": "Moğolca",
+    "deyim": "Дусал дуслыг хураавал далай",
+    "okunus": "Dusal duslıg huraaval dalay",
+    "anlam": "Damla damla biriktirirsen okyanus olur. Küçük ama sürekli çabalar zamanla büyük sonuçlar doğurur.",
+    "kultur_notu": "Moğolcada 'dalay' engin suları anlatır; denize kıyısı olmayan ülkede büyük Hövsgöl Gölü de halk arasında 'Dalay Ana' diye anılır.",
+    "ornek": "Her akşam birkaç sayfa okuyarak koca kitaplığı bitirdi; damla damla biriktirince okyanus oluyormuş."
   },
   "bilim_kesif": {
-    "baslik": "Colorado dağlarında yeni bir memeli türü keşfedildi",
-    "ozet": "Colorado Boulder Üniversitesi ekibi, yaklaşık 7-8 santimetre boyunda ve bir madeni paradan hafif olan yeni bir sivri fare türünü kafatası taramaları ve genom analiziyle tanımladı. ABD'de yeni toplanan örneklerle 80 yılı aşkın süredir ilk kez yeni bir kara memelisi bulundu; türe, Ute halkının dilindeki 'minik' sözcüğünden esinlenen Sorex miipuvuchi adı verildi.",
-    "kaynak": "University of Colorado Boulder",
-    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades"
+    "baslik": "Doku kadar yumuşak elektronik devreler üretildi",
+    "ozet": "Pekin Üniversitesi ekibi, su içeren jellerden yarı iletken devreler yaparak santimetrekareye 167 bin transistör sığdırdı ve vücut sinyallerini 400 kattan fazla güçlendirdi. Henüz laboratuvar aşamasındaki teknoloji, ileride beyin-bilgisayar arayüzleri ve vücutla uyumlu sağlık sensörleri için yol açabilir.",
+    "kaynak": "Peking University",
+    "url": "https://newsen.pku.edu.cn/news_events/news/research/15770.html"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W51",
@@ -111,8 +111,8 @@
     "neden_okumali": "Kendimizi 'yıldız tozundan' oluşmuş bir evrenin parçası olarak görmeyi öğretip gökyüzüne bakışınızı kalıcı olarak değiştiriyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Kışın çıplak duran ağaç eksik değildir; yalnızca mevsimini bilir. Bugün kendine hiçbir işe yaramak zorunda olmayan on dakika ayır: bir pencere, bir fincan, biraz sessizlik. Bazı şeyler ancak sen onları çekiştirmeyi bıraktığında yerine oturur."
+    "tema": "Merak",
+    "metin": "Her gün geçtiğin sokakta hiç okumadığın bir tabela, hiç bakmadığın bir pencere var. Bugün bildiğini sandığın bir şeye ilk kez görüyormuş gibi bak ve ona tek bir soru sor. Dünya çoğu zaman büyümez; biz ona biraz daha yaklaşırız."
   },
-  "aksam_sorusu": "Bugün hangi an, kısacık da olsa, omuzlarını gevşetti?"
+  "aksam_sorusu": "Bugün seni küçük de olsa şaşırtan ne oldu?"
 }
