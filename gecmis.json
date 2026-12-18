@@ -19,7 +19,8 @@
     {"tarih": "2026-12-14", "dil": "Tagalogca (Filipinler)", "deyim": "Kapag may tiyaga, may nilaga."},
     {"tarih": "2026-12-15", "dil": "Yorubaca (Nijerya)", "deyim": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀-ọ́ bá sọnù, òwe la fi ńwá a."},
     {"tarih": "2026-12-16", "dil": "Gürcüce", "deyim": "თაგვმა თხარა, თხარა, კატა გამოთხარაო"},
-    {"tarih": "2026-12-17", "dil": "Moğolca", "deyim": "Дусал дуслыг хураавал далай"}
+    {"tarih": "2026-12-17", "dil": "Moğolca", "deyim": "Дусал дуслыг хураавал далай"},
+    {"tarih": "2026-12-18", "dil": "Haiti Kreyolu", "deyim": "Dèyè mòn, gen mòn"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -47,6 +48,7 @@
     {"tarih": "2026-12-14", "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"},
     {"tarih": "2026-12-15", "baslik": "BepiColombo, Merkür'ün yörüngesinde iki uzay aracına ayrıldı"},
     {"tarih": "2026-12-16", "baslik": "Colorado dağlarında yeni bir memeli türü keşfedildi"},
-    {"tarih": "2026-12-17", "baslik": "Doku kadar yumuşak elektronik devreler üretildi"}
+    {"tarih": "2026-12-17", "baslik": "Doku kadar yumuşak elektronik devreler üretildi"},
+    {"tarih": "2026-12-18", "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"}
   ]
 }
