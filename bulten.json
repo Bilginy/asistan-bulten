@@ -1,107 +1,107 @@
 {
-  "tarih": "2026-12-18",
-  "olusturulma": "2026-12-18T07:25:11+03:00",
+  "tarih": "2026-12-19",
+  "olusturulma": "2026-12-19T07:25:36+03:00",
   "dunya": [
     {
-      "baslik": "Orta Doğu'da bir günde en az sekiz petrol tankeri vuruldu",
-      "ozet": "Deniz güvenliği kaynaklarına göre İran, perşembeye kadarki 24 saatte en az sekiz tankeri hedef aldı; bu, savaşın başladığı şubattan bu yana bir gündeki en yüksek sayı.",
-      "neden_onemli": "Brent petrol günü yüzde 4 artışla 89,66 dolardan kapattı; enerji faturaları ve enflasyon üzerindeki baskı artabilir.",
-      "kaynak": "The Nation Thailand",
-      "url": "https://www.nationthailand.com/news/world/40074764"
+      "baslik": "BM, Lübnan'daki barış gücünün çekilme koşullarını belirledi",
+      "ozet": "Güvenlik Konseyi, 1978'den beri görev yapan UNIFIL'in görevinin 31 Aralık'ta bitmesini ve yaklaşık 7.500 kişilik gücün bir yıl içinde çekilmesini düzenleyen kararı 13 oyla kabul etti; Çin ve Rusya çekimser kaldı.",
+      "neden_onemli": "Güney Lübnan'da barış gücünün yerini neyin alacağı hâlâ belirsiz.",
+      "kaynak": "AP / KSAT",
+      "url": "https://www.ksat.com/news/2026/12/18/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/"
     },
     {
-      "baslik": "Avrupa ve Japonya faiz artırdı, İngiltere sürpriz yaptı",
-      "ozet": "Avrupa Merkez Bankası mevduat faizini yüzde 2,75'e çıkardı, İngiltere Merkez Bankası beklentilerin aksine yüzde 4'te bıraktı; Japonya Merkez Bankası da bu sabah faizi 31 yılın zirvesi olan yüzde 1,5'e yükseltti.",
-      "neden_onemli": "Enerji kaynaklı enflasyona karşı dünyada borçlanma maliyetleri yükseliyor.",
+      "baslik": "Zelenskiy bayram ateşkesinin uzatılmasını istedi",
+      "ozet": "Ukrayna lideri, Noel ve yılbaşı için planlanan kısa ateşkeslerin 8 Ocak sonrasına uzatılmasını Trump'a önerdi ve tatilden sonra Abu Dabi'de yeni görüşme teklif etti; aynı gün Ukrayna, Kerç Köprüsü'ne yeniden saldırdı.",
+      "neden_onemli": "Geçici ateşkesler, beşinci yılındaki savaşta kalıcı bir duraklama için sınav olacak.",
+      "kaynak": "AP / AsiaOne",
+      "url": "https://www.asiaone.com/world/ukraine-strikes-crimeas-kerch-bridge-again-zelenskiy-urges-extended-ceasefire"
+    },
+    {
+      "baslik": "Brent petrol haftayı 90 doların üzerinde kapattı",
+      "ozet": "Tanker saldırılarının Hürmüz Boğazı'nın dışına da yayılmasıyla Brent 90,02 dolara çıktı ve haftalık yükseliş yüzde 5'i aştı.",
+      "neden_onemli": "Petroldeki artış akaryakıt fiyatlarına ve enflasyona yansıyabilir.",
       "kaynak": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
     },
     {
-      "baslik": "ABD Kongresi Çin araçlarını en az 15 yıl yasaklayan tasarıyı geçirdi",
-      "ozet": "Çin, Rusya, İran ve Kuzey Kore bağlantılı araçlarla bazı otomotiv yazılım ve donanımlarının ithalatını, üretimini ve satışını yasaklayan tasarı, Başkan Trump'ın imzasına gidiyor.",
-      "neden_onemli": "Küresel otomotiv ticaretini ve ABD-Çin ilişkilerini etkileyebilir.",
-      "kaynak": "AP / The Telegraph",
-      "url": "https://www.thetelegraph.com/business/article/congress-votes-to-ban-chinese-vehicles-for-at-22586409.php"
+      "baslik": "ABD, küçük ithalatçılara da gümrük vergisi iadesi yapacak",
+      "ozet": "Trump yönetimi, Yüksek Mahkeme'nin hukuka aykırı bulduğu vergiler için önceki iadelerin dışında kalan küçük ithalatçıların ödemelerini de işleme almayı kabul etti.",
+      "neden_onemli": "İadelerin toplamı milyarlarca doları bulabilir.",
+      "kaynak": "Reuters / US News",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-18/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers"
     },
     {
-      "baslik": "AB liderleri Zelenskiy'ye destek verdi, Rusya'ya yeni yaptırım geldi",
-      "ozet": "Trump'ın G20'deki eleştirilerinin ardından Brüksel'de ağırlanan Zelenskiy ile savunma sanayisi iş birliği anlaşması imzalandı; gelecek yıl için 45 milyar avroluk ek finansman olasılığı da görüşüldü.",
-      "neden_onemli": "Ukrayna konusunda Avrupa ile ABD arasındaki görüş ayrılığının büyüdüğünü gösteriyor.",
-      "kaynak": "AP / WSLS",
-      "url": "https://www.wsls.com/business/2026/12/17/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin/"
-    },
-    {
-      "baslik": "AB'den TikTok'a 1,91 milyar avro ceza",
-      "ozet": "Avrupa Komisyonu, bağımlılık yapan tasarımının özellikle genç kullanıcılara zarar verdiği gerekçesiyle TikTok'a ceza kesti ve tasarımını değiştirmesini istedi.",
-      "neden_onemli": "Sosyal medya uygulamalarının tasarımı için emsal oluşturabilir.",
-      "kaynak": "Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/tiktok-fined-2-billion-european-173927279.html"
+      "baslik": "Hindistan'daki maden patlamasında can kaybı 42'ye çıktı",
+      "ozet": "Batı Bengal'de geçen pazar patlama yaşanan kömür madeninde ekipler, zehirli gazlar nedeniyle ondan fazla kayıp işçiye ulaşmakta zorlanıyor.",
+      "neden_onemli": "Kömüre bağımlı ülkede maden güvenliğini yeniden gündeme taşıyor.",
+      "kaynak": "Reuters / Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/hopes-fade-survivors-india-coal-033444224.html"
     }
   ],
   "turkiye": [
     {
-      "baslik": "'Made in EU' metnine Avrupa Parlamentosu'ndan müzakere onayı",
-      "ozet": "Türkiye'yi otomotiv avantajlarının dışında bırakan metin için AB Konseyi ile müzakere yetkisi 185'e karşı 318 oyla kabul edildi; metin henüz yasalaşmadı, üye ülkelerin de ortak tutum belirlemesi gerekiyor.",
-      "neden_onemli": "Türkiye'nin en önemli ihracat sektörlerinden otomotivin Avrupa'daki rekabet gücünü etkileyebilir.",
-      "kaynak": "Karar",
-      "url": "https://www.karar.com/guncel-haberler/turk-sanayisi-icin-korkulan-oluyor-avrupa-parlamentosundan-made-in-eu-2090920"
+      "baslik": "Merkez Bankası 2027 yol haritasını açıkladı",
+      "ozet": "TCMB yüzde 5'lik orta vadeli enflasyon hedefini korudu, sıkı duruşun süreceğini belirtti ve gelecek yıl sekiz faiz toplantısı yapacağını duyurdu; ilk karar 21 Ocak'ta.",
+      "neden_onemli": "Kredi, mevduat ve kur beklentilerine yön veren temel çerçeve.",
+      "kaynak": "CNBC-e",
+      "url": "https://www.cnbce.com/faiz/tcmbnin-2027-yol-haritasi-belli-oldu-enflasyon-hedefi-yuzde-5-ppk-8-kez-toplanacak-h44395"
     },
     {
-      "baslik": "Kredi kartı borç dilimleri yükseltildi",
-      "ozet": "Bugünkü Resmî Gazete'ye göre faizi belirleyen dönem borcu sınırları 1 Ocak 2027'den itibaren 30 bin liradan 40 bine, 180 bin liradan 200 bine çıkıyor; borç yapılandırmasında aylık faize de üst sınır getirildi.",
-      "neden_onemli": "Kart borcunu taksitlendiren ya da devreden milyonlarca kişiyi ilgilendiriyor.",
-      "kaynak": "İlkhaber",
-      "url": "https://www.ilkhaber-gazetesi.com/ekonomi/kredi-karti-kullananlara-yeni-duzenleme-borc-dilimleri-yukseldi-yapilandirmada-faiz-siniri-belirlendi-476107"
+      "baslik": "Savunma Bakanı Güler: S-400'leri elden çıkarmak istiyoruz",
+      "ozet": "Milli Savunma Bakanı Yaşar Güler, Meclis'teki bütçe görüşmelerinde Rusya'dan alınan sistemleri başka ihtiyaçlarla değiştirmek istediklerini söyledi.",
+      "neden_onemli": "ABD yaptırımları ve F-35 sürecinin yanı sıra Rusya ile ilişkileri de ilgilendiriyor.",
+      "kaynak": "Sabah",
+      "url": "https://www.sabah.com.tr/gundem/2026/12/18/milli-savunma-bakani-gulerden-s-400-aciklamasi"
     },
     {
-      "baslik": "MSB: S-400 devri sonrası CAATSA ve F-35 süreci birlikte yürüyebilir",
-      "ozet": "Milli Savunma Bakanlığı, S-400'lerin devri tamamlandıktan sonra yaptırımların kaldırılması ile F-35 tedarikine ilişkin adımların eş zamanlı atılabileceğini açıkladı; kesin bir tarih verilmedi.",
-      "neden_onemli": "Türkiye'nin hava gücünü ve ABD ile savunma ilişkilerini doğrudan ilgilendiriyor.",
-      "kaynak": "İstanbul Ticaret Gazetesi",
-      "url": "https://istanbulticaretgazetesi.com/son-dakika-msbden-f-35-s-400-ve-caatsa-aciklamasi-teslimat-takvimi-nasil-sekillenecek"
+      "baslik": "AB ülkeleri 'Made in EU' kurallarında yine anlaşamadı",
+      "ozet": "Üye ülkeler üçüncü toplantıda da ortak tutum belirleyemedi; son uzlaşı metni Türkiye'yi otomotivde kapsam dışında bırakırken Ankara kapsama alınma talebini yineledi.",
+      "neden_onemli": "Türkiye'de üretilen araçların Avrupa'daki teşviklere erişimi bu metne bağlı.",
+      "kaynak": "Medyascope",
+      "url": "https://medyascope.tv/2026/12/18/made-in-eu-muzakerelerinden-yine-ortak-tutum-cikmadi/"
     },
     {
-      "baslik": "AYM hisseli arsalarda fiilî kullanıma göre ayırmayı iptal etti",
-      "ozet": "Anayasa Mahkemesi, hisseli taşınmazların fiilî kullanım esas alınarak ayrı parsellere bölünebilmesini sağlayan kuralı mülkiyet hakkına aykırı buldu; iptal 17 Eylül 2027'de yürürlüğe girecek.",
-      "neden_onemli": "Özellikle miras yoluyla hisseli arsa ve arazi sahibi olanları etkiliyor.",
-      "kaynak": "Cumhuriyet",
-      "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-hisseli-tapularda-yeni-donem-basladi-2565673"
+      "baslik": "Yargıtay Başsavcılığı İmamoğlu kararının onanmasını istedi",
+      "ozet": "Ekrem İmamoğlu'na YSK üyelerine hakaretten verilen 2 yıl 7 ay 15 günlük hapis ve siyasi yasak kararı için savcılık onama görüşü bildirdi; savunma karara itiraz ediyor, son sözü Yargıtay 4. Ceza Dairesi söyleyecek.",
+      "neden_onemli": "Onanırsa ceza kesinleşecek; siyasi haklarını ve İstanbul yönetimini etkileyebilir.",
+      "kaynak": "Medyascope",
+      "url": "https://medyascope.tv/2026/12/18/ekrem-imamoglunun-ahmak-davasinda-kararin-onanmasi-talebi/"
     },
     {
-      "baslik": "Kısa vadeli dış borç 169,6 milyar dolara geriledi",
-      "ozet": "Merkez Bankası verilerine göre stok ekimde bir önceki aya kıyasla yüzde 2 azaldı; bir yıl içinde vadesi dolacak toplam dış borç ise 236,3 milyar dolar.",
-      "neden_onemli": "Ülkenin yakın dönem döviz ihtiyacını gösteren temel göstergelerden biri.",
-      "kaynak": "Memurlar.Net",
-      "url": "https://www.memurlar.net/haber/1187507/kisa-vadeli-dis-borc-stoku-ekimde-169-6-milyar-dolara-geriledi.html"
+      "baslik": "Asgari ücret öncesi zincir marketlere fiyat uyarısı",
+      "ozet": "Ticaret Bakanı Ömer Bolat, market zincirlerinden 2027 asgari ücret artışını gerekçe göstererek haksız zam yapmamalarını istedi; Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı gelecek hafta bekleniyor.",
+      "neden_onemli": "Hem milyonlarca çalışanın gelirini hem de market fiyatlarını ilgilendiriyor.",
+      "kaynak": "Dünya",
+      "url": "https://www.dunya.com/ekonomi/bakan-bolattan-zincir-marketlere-uyari-asgari-ucret-artisini-firsata-cevirmeyin-haberi-851482"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1271,
-      "olay": "Kubilay Han imparatorluğuna 'Yuan' adını verdi; böylece Çin'de Moğol kökenli Yuan Hanedanı resmen başladı."
+      "yil": 1154,
+      "olay": "II. Henry, Westminster Abbey'de İngiltere kralı olarak taç giydi; böylece Plantagenet hanedanının dönemi başladı."
     },
     {
-      "yil": 1865,
-      "olay": "ABD'de köleliği yasaklayan 13. Anayasa Değişikliği'nin kabul edildiği resmen ilan edildi."
+      "yil": 1972,
+      "olay": "Apollo 17 mürettebatı Dünya'ya döndü; Apollo programının insanlı Ay yolculukları sona erdi."
     },
     {
-      "yil": 1958,
-      "olay": "Dünyanın ilk iletişim uydusu sayılan SCORE, ABD tarafından uzaya fırlatıldı."
+      "yil": 1984,
+      "olay": "Çin ile Birleşik Krallık, Hong Kong'un 1997'de Çin'e devredilmesini öngören ortak bildiriyi imzaladı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Haiti Kreyolu",
-    "deyim": "Dèyè mòn, gen mòn",
-    "okunus": "Deye mon, gen mon",
-    "anlam": "Dağların ardında yine dağlar vardır. Bir zorluk aşıldığında yenisi çıkabilir; görünenin ötesinde hep başka bir şey vardır.",
-    "kultur_notu": "Haiti çok dağlık bir ülkedir; atasözü hem bu coğrafyayı hem de hayatın inişli çıkışlı yapısını anlatır.",
-    "ornek": "Taşınma bitti derken tadilat başladı; dağların ardında yine dağlar varmış, ama ilkini aşan ötekini de aşar."
+    "dil": "Galce (Galler)",
+    "deyim": "Dyfal donc a dyr y garreg",
+    "okunus": "Dıval donk a dır ı gareg",
+    "anlam": "Israrlı vuruşlar taşı kırar. Küçük ama sürekli çaba, en sert engeli bile aşar.",
+    "kultur_notu": "Galce öğrenenlerin birbirini yüreklendirmek için sıkça söylediği, çok bilinen bir atasözüdür.",
+    "ornek": "Her gün on dakika çalışarak gitarda o zor parçayı sonunda çaldı; ısrarlı vuruşlar taşı kırarmış."
   },
   "bilim_kesif": {
-    "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir",
-    "ozet": "UC Berkeley'den fizikçiler, atom saati taşıyan uydu çiftlerinden oluşan bir ağın kütleçekim dalgalarını erkenden yakalayıp nötron yıldızı çarpışmalarını yaklaşık üç hafta önceden bildirebileceğini hesapladı. Henüz kavramsal olan tasarımın uzaya taşınması on yıllar alabilir, ama gökbilimcilere bu dev olayları başından izleme şansı verebilir.",
-    "kaynak": "SciTechDaily",
-    "url": "https://scitechdaily.com/atomic-clocks-in-space-could-catch-stars-before-they-collide/"
+    "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi",
+    "ozet": "NASA'nın dört küçük uydudan oluşan PUNCH görevi, Güneş'ten akan görünmez parçacık selini saçılan ışığın polarizasyonundan yararlanarak üç boyutlu gösteren ilk görüntüleri üretti. 40 günlük gözlemden hazırlanan filmler, Dünya'ya yönelen güneş fırtınalarının daha iyi tahmin edilmesine yardımcı olabilir.",
+    "kaynak": "Phys.org",
+    "url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W51",
@@ -111,8 +111,8 @@
     "neden_okumali": "Kendimizi 'yıldız tozundan' oluşmuş bir evrenin parçası olarak görmeyi öğretip gökyüzüne bakışınızı kalıcı olarak değiştiriyor."
   },
   "gunun_notu": {
-    "tema": "İlişkiler",
-    "metin": "Birini gerçekten dinlemek, cevabını hazırlamayı bırakınca başlar. Bugün bir konuşmada araya girmek yerine iki saniye daha bekle; çoğu insan asıl söylemek istediğini o küçük boşlukta söyler. Bazen en iyi hediye, acele etmeyen bir kulaktır."
+    "tema": "Dinlenme",
+    "metin": "Kışın toprak boş durmaz, sadece sesini kısar. Bugün bir saatini hiçbir şeye yetişmeden geçir; pencere kenarı, sıcak bir bardak ve sessizlik yeter. Dinlenmek, hak edilmesi gereken bir ödül değil, nefesin öteki yarısıdır."
   },
-  "aksam_sorusu": "Bugün kimin sesi sana iyi geldi ve bunu ona söyledin mi?"
+  "aksam_sorusu": "Bugün hangi anda omuzların gevşedi, yarın o ana nasıl biraz daha yer açabilirsin?"
 }
