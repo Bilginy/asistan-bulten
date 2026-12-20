@@ -21,7 +21,8 @@
     {"tarih": "2026-12-16", "dil": "Gürcüce", "deyim": "თაგვმა თხარა, თხარა, კატა გამოთხარაო"},
     {"tarih": "2026-12-17", "dil": "Moğolca", "deyim": "Дусал дуслыг хураавал далай"},
     {"tarih": "2026-12-18", "dil": "Haiti Kreyolu", "deyim": "Dèyè mòn, gen mòn"},
-    {"tarih": "2026-12-19", "dil": "Galce (Galler)", "deyim": "Dyfal donc a dyr y garreg"}
+    {"tarih": "2026-12-19", "dil": "Galce (Galler)", "deyim": "Dyfal donc a dyr y garreg"},
+    {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -51,6 +52,7 @@
     {"tarih": "2026-12-16", "baslik": "Colorado dağlarında yeni bir memeli türü keşfedildi"},
     {"tarih": "2026-12-17", "baslik": "Doku kadar yumuşak elektronik devreler üretildi"},
     {"tarih": "2026-12-18", "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"},
-    {"tarih": "2026-12-19", "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"}
+    {"tarih": "2026-12-19", "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"},
+    {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"}
   ]
 }
