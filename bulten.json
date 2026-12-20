@@ -1,107 +1,100 @@
 {
-  "tarih": "2026-12-19",
-  "olusturulma": "2026-12-19T07:25:36+03:00",
+  "tarih": "2026-12-20",
+  "olusturulma": "2026-12-20T07:32:00+03:00",
   "dunya": [
     {
-      "baslik": "BM, Lübnan'daki barış gücünün çekilme koşullarını belirledi",
-      "ozet": "Güvenlik Konseyi, 1978'den beri görev yapan UNIFIL'in görevinin 31 Aralık'ta bitmesini ve yaklaşık 7.500 kişilik gücün bir yıl içinde çekilmesini düzenleyen kararı 13 oyla kabul etti; Çin ve Rusya çekimser kaldı.",
-      "neden_onemli": "Güney Lübnan'da barış gücünün yerini neyin alacağı hâlâ belirsiz.",
-      "kaynak": "AP / KSAT",
-      "url": "https://www.ksat.com/news/2026/12/18/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/"
+      "baslik": "Romanya, gemilere İHA saldırısından Rusya'yı sorumlu tuttu",
+      "ozet": "Cumhurbaşkanı Nicușor Dan, cuma günü Sulina açıklarında üç ticari gemiyi vuran insansız hava araçlarının Kırım'dan fırlatıldığını söyledi; Romanya F-16'ları cumartesi hava sahasına giren bir İHA'yı düşürdü.",
+      "neden_onemli": "Karadeniz'de NATO ile Rusya arasında doğrudan gerilim riskini artırıyor.",
+      "kaynak": "AP / ABC News",
+      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
     },
     {
-      "baslik": "Zelenskiy bayram ateşkesinin uzatılmasını istedi",
-      "ozet": "Ukrayna lideri, Noel ve yılbaşı için planlanan kısa ateşkeslerin 8 Ocak sonrasına uzatılmasını Trump'a önerdi ve tatilden sonra Abu Dabi'de yeni görüşme teklif etti; aynı gün Ukrayna, Kerç Köprüsü'ne yeniden saldırdı.",
-      "neden_onemli": "Geçici ateşkesler, beşinci yılındaki savaşta kalıcı bir duraklama için sınav olacak.",
-      "kaynak": "AP / AsiaOne",
-      "url": "https://www.asiaone.com/world/ukraine-strikes-crimeas-kerch-bridge-again-zelenskiy-urges-extended-ceasefire"
+      "baslik": "Trump, Güney Kore'den asker çekmekle tehdit etti",
+      "ozet": "ABD Başkanı, Güney Kore lideri Lee Jae Myung ile görüşmesinde ticaret açığı ve askeri maliyetler konusunda anlaşma olmazsa yaklaşık 28.500 askeri çekebileceğini söyledi; Seul, görüşmelerin süreceğini açıkladı.",
+      "neden_onemli": "Doğu Asya'daki güvenlik dengesini ve ticareti birlikte etkileyebilir.",
+      "kaynak": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
     },
     {
-      "baslik": "Brent petrol haftayı 90 doların üzerinde kapattı",
-      "ozet": "Tanker saldırılarının Hürmüz Boğazı'nın dışına da yayılmasıyla Brent 90,02 dolara çıktı ve haftalık yükseliş yüzde 5'i aştı.",
-      "neden_onemli": "Petroldeki artış akaryakıt fiyatlarına ve enflasyona yansıyabilir.",
-      "kaynak": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      "baslik": "Husiler ile Suudi Arabistan arasında saldırılar tırmanıyor",
+      "ozet": "Husiler, Sana'daki saldırıda 10 kişinin öldüğünü öne sürerek Suudi Arabistan'ı suçladı ve Cizan'da üç elektrik santralini vurduklarını duyurdu; Suudi öncülüğündeki koalisyon Sana'ya saldırı bildirmedi.",
+      "neden_onemli": "Kızıldeniz limanları ve bölgenin enerji altyapısı risk altında.",
+      "kaynak": "The New Arab",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"
     },
     {
-      "baslik": "ABD, küçük ithalatçılara da gümrük vergisi iadesi yapacak",
-      "ozet": "Trump yönetimi, Yüksek Mahkeme'nin hukuka aykırı bulduğu vergiler için önceki iadelerin dışında kalan küçük ithalatçıların ödemelerini de işleme almayı kabul etti.",
-      "neden_onemli": "İadelerin toplamı milyarlarca doları bulabilir.",
-      "kaynak": "Reuters / US News",
-      "url": "https://www.usnews.com/news/top-news/articles/2026-12-18/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers"
+      "baslik": "İran, Hürmüz çevresinde tankerlere baskıyı artırıyor",
+      "ozet": "Devrim Muhafızları, denizde gemiden gemiye petrol aktarımını daha sıkı izleyeceğini açıkladı ve iki tankerin daha mayına çarptığını öne sürdü; boğazdaki geçişler savaş öncesinin yaklaşık yüzde 80 altında.",
+      "neden_onemli": "Petrol arzı ve fiyatları üzerindeki baskı sürüyor.",
+      "kaynak": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
     },
     {
-      "baslik": "Hindistan'daki maden patlamasında can kaybı 42'ye çıktı",
-      "ozet": "Batı Bengal'de geçen pazar patlama yaşanan kömür madeninde ekipler, zehirli gazlar nedeniyle ondan fazla kayıp işçiye ulaşmakta zorlanıyor.",
-      "neden_onemli": "Kömüre bağımlı ülkede maden güvenliğini yeniden gündeme taşıyor.",
-      "kaynak": "Reuters / Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/hopes-fade-survivors-india-coal-033444224.html"
+      "baslik": "BM'ye yeni genel sekreter seçilemedi, geçici isim geliyor",
+      "ozet": "Diplomatlara göre Güvenlik Konseyi, António Guterres'in görevi 31 Aralık'ta biterken örgütü geçici olarak BM yetkilisi Catherine Pollard'ın yönetmesinde uzlaştı.",
+      "neden_onemli": "Konsey 1961'den beri ilk kez yeni genel sekreteri zamanında seçemedi.",
+      "kaynak": "AP / US News",
+      "url": "https://www.usnews.com/news/us/articles/2026-12-18/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Merkez Bankası 2027 yol haritasını açıkladı",
-      "ozet": "TCMB yüzde 5'lik orta vadeli enflasyon hedefini korudu, sıkı duruşun süreceğini belirtti ve gelecek yıl sekiz faiz toplantısı yapacağını duyurdu; ilk karar 21 Ocak'ta.",
-      "neden_onemli": "Kredi, mevduat ve kur beklentilerine yön veren temel çerçeve.",
-      "kaynak": "CNBC-e",
-      "url": "https://www.cnbce.com/faiz/tcmbnin-2027-yol-haritasi-belli-oldu-enflasyon-hedefi-yuzde-5-ppk-8-kez-toplanacak-h44395"
+      "baslik": "Van'da 5,7 büyüklüğünde deprem: 5 yaralı",
+      "ozet": "Merkez üssü Muradiye olan deprem gece 00.36'da meydana geldi; ilk resmi bilgilere göre can kaybı yok, bazı evlerde kısmi hasar var ve saha taraması sürüyor.",
+      "neden_onemli": "Artçılar devam ediyor; hasarlı binalar için resmi uyarıları izlemek gerekiyor.",
+      "kaynak": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html"
     },
     {
-      "baslik": "Savunma Bakanı Güler: S-400'leri elden çıkarmak istiyoruz",
-      "ozet": "Milli Savunma Bakanı Yaşar Güler, Meclis'teki bütçe görüşmelerinde Rusya'dan alınan sistemleri başka ihtiyaçlarla değiştirmek istediklerini söyledi.",
-      "neden_onemli": "ABD yaptırımları ve F-35 sürecinin yanı sıra Rusya ile ilişkileri de ilgilendiriyor.",
-      "kaynak": "Sabah",
-      "url": "https://www.sabah.com.tr/gundem/2026/12/18/milli-savunma-bakani-gulerden-s-400-aciklamasi"
+      "baslik": "2027 bütçesinde son oylama bugün bekleniyor",
+      "ozet": "Meclis Genel Kurulu bütçe teklifinin 14 maddesini de kabul etti; teklifin tümü, bugünkü konuşmaların ardından oylanacak.",
+      "neden_onemli": "Gelecek yılın vergi, maaş, yatırım ve sosyal destek kaynaklarını belirliyor.",
+      "kaynak": "İlke TV",
+      "url": "https://ilketv.com.tr/2027-butcesi-14-maddenin-tamami-mecliste-kabul-edildi/"
     },
     {
-      "baslik": "AB ülkeleri 'Made in EU' kurallarında yine anlaşamadı",
-      "ozet": "Üye ülkeler üçüncü toplantıda da ortak tutum belirleyemedi; son uzlaşı metni Türkiye'yi otomotivde kapsam dışında bırakırken Ankara kapsama alınma talebini yineledi.",
-      "neden_onemli": "Türkiye'de üretilen araçların Avrupa'daki teşviklere erişimi bu metne bağlı.",
-      "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/18/made-in-eu-muzakerelerinden-yine-ortak-tutum-cikmadi/"
+      "baslik": "Fidan'dan Berlin'de 'Made in Europe' uyarısı",
+      "ozet": "Dışişleri Bakanı Hakan Fidan, Alman ve Fransız mevkidaşlarına AB üretimini önceleyen tasarının Türkiye'yi olumsuz etkilememesi gerektiğini, aksi halde jeostratejik bir kırılma doğabileceğini iletti.",
+      "neden_onemli": "Başta otomotiv olmak üzere Avrupa'ya ihracatı ilgilendiriyor.",
+      "kaynak": "Euronews Türkçe",
+      "url": "https://tr.euronews.com/2026/12/19/hakan-fidandan-made-in-europe-yorumu-jeostratejik-kirilma-yaratabilir"
     },
     {
-      "baslik": "Yargıtay Başsavcılığı İmamoğlu kararının onanmasını istedi",
-      "ozet": "Ekrem İmamoğlu'na YSK üyelerine hakaretten verilen 2 yıl 7 ay 15 günlük hapis ve siyasi yasak kararı için savcılık onama görüşü bildirdi; savunma karara itiraz ediyor, son sözü Yargıtay 4. Ceza Dairesi söyleyecek.",
-      "neden_onemli": "Onanırsa ceza kesinleşecek; siyasi haklarını ve İstanbul yönetimini etkileyebilir.",
-      "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/18/ekrem-imamoglunun-ahmak-davasinda-kararin-onanmasi-talebi/"
-    },
-    {
-      "baslik": "Asgari ücret öncesi zincir marketlere fiyat uyarısı",
-      "ozet": "Ticaret Bakanı Ömer Bolat, market zincirlerinden 2027 asgari ücret artışını gerekçe göstererek haksız zam yapmamalarını istedi; Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı gelecek hafta bekleniyor.",
-      "neden_onemli": "Hem milyonlarca çalışanın gelirini hem de market fiyatlarını ilgilendiriyor.",
-      "kaynak": "Dünya",
-      "url": "https://www.dunya.com/ekonomi/bakan-bolattan-zincir-marketlere-uyari-asgari-ucret-artisini-firsata-cevirmeyin-haberi-851482"
+      "baslik": "Motorine salı günü zam bekleniyor",
+      "ozet": "Ürün fiyatlarındaki yükseliş nedeniyle motorinin litresine yaklaşık 3,15 lira zam gelmesi bekleniyor; henüz resmi bir duyuru yok.",
+      "neden_onemli": "Taşımacılık maliyetleri üzerinden gıda ve diğer fiyatlara yansıyabilir.",
+      "kaynak": "Doviz.com",
+      "url": "https://haber.doviz.com/gundem-haberleri/tarih-belli-oldu-motorin-fiyatlarina-zam-geliyor/971438"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1154,
-      "olay": "II. Henry, Westminster Abbey'de İngiltere kralı olarak taç giydi; böylece Plantagenet hanedanının dönemi başladı."
+      "yil": 1803,
+      "olay": "Fransa, Louisiana topraklarını New Orleans'taki törenle ABD'ye devretti; ülkenin yüzölçümü yaklaşık iki katına çıktı."
     },
     {
-      "yil": 1972,
-      "olay": "Apollo 17 mürettebatı Dünya'ya döndü; Apollo programının insanlı Ay yolculukları sona erdi."
+      "yil": 1951,
+      "olay": "ABD'nin Idaho eyaletindeki EBR-I reaktörü nükleer enerjiden elektrik üretti ve dört ampulü yaktı."
     },
     {
-      "yil": 1984,
-      "olay": "Çin ile Birleşik Krallık, Hong Kong'un 1997'de Çin'e devredilmesini öngören ortak bildiriyi imzaladı."
+      "yil": 2016,
+      "olay": "İstanbul'da Asya ile Avrupa'yı deniz tabanının altından kara yoluyla bağlayan Avrasya Tüneli açıldı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Galce (Galler)",
-    "deyim": "Dyfal donc a dyr y garreg",
-    "okunus": "Dıval donk a dır ı gareg",
-    "anlam": "Israrlı vuruşlar taşı kırar. Küçük ama sürekli çaba, en sert engeli bile aşar.",
-    "kultur_notu": "Galce öğrenenlerin birbirini yüreklendirmek için sıkça söylediği, çok bilinen bir atasözüdür.",
-    "ornek": "Her gün on dakika çalışarak gitarda o zor parçayı sonunda çaldı; ısrarlı vuruşlar taşı kırarmış."
+    "dil": "Kazakça",
+    "deyim": "Құтты қонақ келсе, қой егіз табады",
+    "okunus": "Kuttı konak kelse, koy egiz tabadı",
+    "anlam": "Kutlu konuk gelirse koyun ikiz doğurur. Kapısını misafire açanın evine bereket gelir.",
+    "kultur_notu": "Konukseverlik, Kazak kültürünün en belirgin değerlerinden biridir; söz, bereketi sürünün çoğalmasıyla anlatır.",
+    "ornek": "Teyzem habersiz gelen misafirlere hemen sofra kurdu; kutlu konuk gelince koyun ikiz doğururmuş."
   },
   "bilim_kesif": {
-    "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi",
-    "ozet": "NASA'nın dört küçük uydudan oluşan PUNCH görevi, Güneş'ten akan görünmez parçacık selini saçılan ışığın polarizasyonundan yararlanarak üç boyutlu gösteren ilk görüntüleri üretti. 40 günlük gözlemden hazırlanan filmler, Dünya'ya yönelen güneş fırtınalarının daha iyi tahmin edilmesine yardımcı olabilir.",
-    "kaynak": "Phys.org",
-    "url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html"
+    "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu",
+    "ozet": "Araştırmacılar, Portekiz'deki Escoural ve İspanya'daki Covarón mağaralarının duvarlarından alınan örneklerde binlerce yıl korunmuş insan DNA'sı saptadı. DNA'nın resimleri yapanlara ait olduğu henüz gösterilemedi, ancak yöntem tarih öncesi insanların izini kemik bulunmadan da sürmeye yardımcı olabilir.",
+    "kaynak": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W51",
@@ -111,8 +104,8 @@
     "neden_okumali": "Kendimizi 'yıldız tozundan' oluşmuş bir evrenin parçası olarak görmeyi öğretip gökyüzüne bakışınızı kalıcı olarak değiştiriyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Kışın toprak boş durmaz, sadece sesini kısar. Bugün bir saatini hiçbir şeye yetişmeden geçir; pencere kenarı, sıcak bir bardak ve sessizlik yeter. Dinlenmek, hak edilmesi gereken bir ödül değil, nefesin öteki yarısıdır."
+    "tema": "İlişkiler",
+    "metin": "Uzun zamandır aramadığın birinin sesi, sandığından daha yakında duruyor. Bugün özel bir neden aramadan birine \"aklıma geldin\" de. Bazı kapılar kilitli değildir, sadece iki taraf da önce ötekinin çalmasını bekler."
   },
-  "aksam_sorusu": "Bugün hangi anda omuzların gevşedi, yarın o ana nasıl biraz daha yer açabilirsin?"
+  "aksam_sorusu": "Bugün kimin sesi ya da gülüşü içini ısıttı, bunu ona söyledin mi?"
 }
