@@ -22,13 +22,15 @@
     {"tarih": "2026-12-17", "dil": "Moğolca", "deyim": "Дусал дуслыг хураавал далай"},
     {"tarih": "2026-12-18", "dil": "Haiti Kreyolu", "deyim": "Dèyè mòn, gen mòn"},
     {"tarih": "2026-12-19", "dil": "Galce (Galler)", "deyim": "Dyfal donc a dyr y garreg"},
-    {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"}
+    {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"},
+    {"tarih": "2026-12-21", "dil": "Volofça (Senegal)", "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
     {"hafta": "2026-W49", "baslik": "Denemeler", "yazar": "Michel de Montaigne"},
     {"hafta": "2026-W50", "baslik": "Dünün Dünyası", "yazar": "Stefan Zweig"},
-    {"hafta": "2026-W51", "baslik": "Kozmos", "yazar": "Carl Sagan"}
+    {"hafta": "2026-W51", "baslik": "Kozmos", "yazar": "Carl Sagan"},
+    {"hafta": "2026-W52", "baslik": "Memleketimden İnsan Manzaraları", "yazar": "Nâzım Hikmet"}
   ],
   "bilim": [
     {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
@@ -53,6 +55,7 @@
     {"tarih": "2026-12-17", "baslik": "Doku kadar yumuşak elektronik devreler üretildi"},
     {"tarih": "2026-12-18", "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"},
     {"tarih": "2026-12-19", "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"},
-    {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"}
+    {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"},
+    {"tarih": "2026-12-21", "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"}
   ]
 }
