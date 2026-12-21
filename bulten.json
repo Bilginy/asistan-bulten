@@ -1,111 +1,118 @@
 {
-  "tarih": "2026-12-20",
-  "olusturulma": "2026-12-20T07:32:00+03:00",
+  "tarih": "2026-12-21",
+  "olusturulma": "2026-12-21T07:35:00+03:00",
   "dunya": [
     {
-      "baslik": "Romanya, gemilere İHA saldırısından Rusya'yı sorumlu tuttu",
-      "ozet": "Cumhurbaşkanı Nicușor Dan, cuma günü Sulina açıklarında üç ticari gemiyi vuran insansız hava araçlarının Kırım'dan fırlatıldığını söyledi; Romanya F-16'ları cumartesi hava sahasına giren bir İHA'yı düşürdü.",
-      "neden_onemli": "Karadeniz'de NATO ile Rusya arasında doğrudan gerilim riskini artırıyor.",
-      "kaynak": "AP / ABC News",
-      "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+      "baslik": "Ukrayna, Kırım Köprüsü'nde ulaşımın tamamen durduğunu açıkladı",
+      "ozet": "Kiev'e göre pazar günkü yeni saldırılar köprünün demir yolu bölümünü vurdu; kara yolu bölümü geçen ayki saldırılarda yıkılmıştı.",
+      "neden_onemli": "Rusya'nın Kırım'a ikmal hattını zorluyor ve savaşta tırmanma riskini artırıyor.",
+      "kaynak": "Reuters / US News",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says"
     },
     {
-      "baslik": "Trump, Güney Kore'den asker çekmekle tehdit etti",
-      "ozet": "ABD Başkanı, Güney Kore lideri Lee Jae Myung ile görüşmesinde ticaret açığı ve askeri maliyetler konusunda anlaşma olmazsa yaklaşık 28.500 askeri çekebileceğini söyledi; Seul, görüşmelerin süreceğini açıkladı.",
-      "neden_onemli": "Doğu Asya'daki güvenlik dengesini ve ticareti birlikte etkileyebilir.",
+      "baslik": "Beyrut'taki dev Hizbullah mitinginin ardından silahlı saldırı",
+      "ozet": "Hizbullah'ın hükümet karşıtı bugüne kadarki en büyük gösterisi dağılırken açılan ateşte güvenlik yetkililerine göre iki kişi öldü, çok sayıda kişi yaralandı.",
+      "neden_onemli": "Örgütün silahsızlandırılması tartışması Lübnan'daki iç gerilimi büyütüyor.",
+      "kaynak": "Euronews",
+      "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+    },
+    {
+      "baslik": "Suudi Arabistan'ın Cidde kentinde gaz tesisine İHA saldırısı",
+      "ozet": "Suudi öncülüğündeki koalisyon, Husilerin fırlattığı bir insansız hava aracının sıvılaştırılmış petrol gazı tesisini vurduğunu duyurdu; saldırı, Ras Isa limanının bombalanmasının ardından geldi.",
+      "neden_onemli": "Çatışma Kızıldeniz kıyısındaki enerji altyapısına yayılıyor.",
       "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
     },
     {
-      "baslik": "Husiler ile Suudi Arabistan arasında saldırılar tırmanıyor",
-      "ozet": "Husiler, Sana'daki saldırıda 10 kişinin öldüğünü öne sürerek Suudi Arabistan'ı suçladı ve Cizan'da üç elektrik santralini vurduklarını duyurdu; Suudi öncülüğündeki koalisyon Sana'ya saldırı bildirmedi.",
-      "neden_onemli": "Kızıldeniz limanları ve bölgenin enerji altyapısı risk altında.",
-      "kaynak": "The New Arab",
-      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"
+      "baslik": "Rubio: İran'la savaşın çözümüne yaklaşmış değiliz",
+      "ozet": "ABD Dışişleri Bakanı, İran'ın gemilere saldırıları sürse de Hürmüz Boğazı'ndaki enerji akışının yüzde 80 oranında geri geldiğini öne sürdü.",
+      "neden_onemli": "Savaşın süresi ve boğazın durumu petrol fiyatlarını doğrudan etkiliyor.",
+      "kaynak": "Iran International",
+      "url": "https://www.iranintl.com/en/202612201465"
     },
     {
-      "baslik": "İran, Hürmüz çevresinde tankerlere baskıyı artırıyor",
-      "ozet": "Devrim Muhafızları, denizde gemiden gemiye petrol aktarımını daha sıkı izleyeceğini açıkladı ve iki tankerin daha mayına çarptığını öne sürdü; boğazdaki geçişler savaş öncesinin yaklaşık yüzde 80 altında.",
-      "neden_onemli": "Petrol arzı ve fiyatları üzerindeki baskı sürüyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
-    },
-    {
-      "baslik": "BM'ye yeni genel sekreter seçilemedi, geçici isim geliyor",
-      "ozet": "Diplomatlara göre Güvenlik Konseyi, António Guterres'in görevi 31 Aralık'ta biterken örgütü geçici olarak BM yetkilisi Catherine Pollard'ın yönetmesinde uzlaştı.",
-      "neden_onemli": "Konsey 1961'den beri ilk kez yeni genel sekreteri zamanında seçemedi.",
-      "kaynak": "AP / US News",
-      "url": "https://www.usnews.com/news/us/articles/2026-12-18/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
+      "baslik": "Çin gösterge kredi faizlerini 19. ayda da değiştirmedi",
+      "ozet": "Bir yıllık kredi faizi yüzde 3,00'te, konut kredilerine referans olan beş yıllık faiz yüzde 3,50'de bırakıldı; karar beklentilerle uyumlu.",
+      "neden_onemli": "Dünyanın ikinci büyük ekonomisinde yeni teşvikin aceleye getirilmediğini gösteriyor.",
+      "kaynak": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Van'da 5,7 büyüklüğünde deprem: 5 yaralı",
-      "ozet": "Merkez üssü Muradiye olan deprem gece 00.36'da meydana geldi; ilk resmi bilgilere göre can kaybı yok, bazı evlerde kısmi hasar var ve saha taraması sürüyor.",
-      "neden_onemli": "Artçılar devam ediyor; hasarlı binalar için resmi uyarıları izlemek gerekiyor.",
+      "baslik": "2027 bütçesi Meclis'te kabul edildi",
+      "ozet": "Bütçe 224 ret oyuna karşı 327 oyla geçti; 2027 için 27 trilyon 309 milyar lira gider, 23 trilyon 441 milyar lira gelir öngörülüyor.",
+      "neden_onemli": "Gelecek yılın kamu harcamalarını, vergi hedeflerini ve bütçe açığını belirliyor.",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480"
+    },
+    {
+      "baslik": "Kabine bugün yoğun gündemle toplanıyor",
+      "ozet": "Cumhurbaşkanı Erdoğan başkanlığındaki toplantıda asgari ücret, Terörsüz Türkiye süreci, G20 Zirvesi'nin sonuçları ve ABD ile F-35/S-400 dosyasının ele alınması bekleniyor.",
+      "neden_onemli": "Ücretlerden savunmaya birçok alanda yeni adımların işareti gelebilir.",
+      "kaynak": "Sabah",
+      "url": "https://www.sabah.com.tr/gundem/2026/12/21/yilin-son-kabinesinde-yogun-gundem"
+    },
+    {
+      "baslik": "Asgari ücrette kritik hafta başladı",
+      "ozet": "Tespit Komisyonu'nun üçüncü toplantısını bu hafta yapması bekleniyor; toplantının günü ve yeni ücret henüz açıklanmadı.",
+      "neden_onemli": "Milyonlarca çalışanın geliri ile işletmelerin maliyetlerini belirleyecek.",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/2027-asgari-ucret-ne-kadar-olacak-kritik-haftaya-girildi-iste-yuzde-20-den-40-a-zam-hesabi-p392189"
+    },
+    {
+      "baslik": "Emekli aylıklarına refah payı için çalışma sürüyor",
+      "ozet": "Çalışma Bakanı Vedat Işıkhan, düzenlemenin Cevdet Yılmaz'ın koordinasyonunda hazırlandığını ve en kısa sürede Meclis'e sunulacağını söyledi; oran veya kesin tarih vermedi.",
+      "neden_onemli": "Milyonlarca emeklinin yeni yıldaki gelirini ilgilendiriyor.",
+      "kaynak": "Yeniçağ",
+      "url": "https://www.yenicaggazetesi.com/bakan-isikhandan-emekliye-refah-payi-aciklamasi-en-kisa-surede-meclise-sunacagiz-1099342h.htm"
+    },
+    {
+      "baslik": "Fidan: Mekke Savunma İttifakı yeni üyelere açık",
+      "ozet": "Dışişleri Bakanı, Büyükelçiler Konferansı'nda Pakistan ve Suudi Arabistan'la kurulan ittifakın bölgesel istikrar için önemli olduğunu belirtti ve İran savaşının yeniden alevlenme riskine dikkat çekti.",
+      "neden_onemli": "Türkiye'nin bölgesel güvenlikte üstlendiği rolü ve dış politika yönünü gösteriyor.",
       "kaynak": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html"
-    },
-    {
-      "baslik": "2027 bütçesinde son oylama bugün bekleniyor",
-      "ozet": "Meclis Genel Kurulu bütçe teklifinin 14 maddesini de kabul etti; teklifin tümü, bugünkü konuşmaların ardından oylanacak.",
-      "neden_onemli": "Gelecek yılın vergi, maaş, yatırım ve sosyal destek kaynaklarını belirliyor.",
-      "kaynak": "İlke TV",
-      "url": "https://ilketv.com.tr/2027-butcesi-14-maddenin-tamami-mecliste-kabul-edildi/"
-    },
-    {
-      "baslik": "Fidan'dan Berlin'de 'Made in Europe' uyarısı",
-      "ozet": "Dışişleri Bakanı Hakan Fidan, Alman ve Fransız mevkidaşlarına AB üretimini önceleyen tasarının Türkiye'yi olumsuz etkilememesi gerektiğini, aksi halde jeostratejik bir kırılma doğabileceğini iletti.",
-      "neden_onemli": "Başta otomotiv olmak üzere Avrupa'ya ihracatı ilgilendiriyor.",
-      "kaynak": "Euronews Türkçe",
-      "url": "https://tr.euronews.com/2026/12/19/hakan-fidandan-made-in-europe-yorumu-jeostratejik-kirilma-yaratabilir"
-    },
-    {
-      "baslik": "Motorine salı günü zam bekleniyor",
-      "ozet": "Ürün fiyatlarındaki yükseliş nedeniyle motorinin litresine yaklaşık 3,15 lira zam gelmesi bekleniyor; henüz resmi bir duyuru yok.",
-      "neden_onemli": "Taşımacılık maliyetleri üzerinden gıda ve diğer fiyatlara yansıyabilir.",
-      "kaynak": "Doviz.com",
-      "url": "https://haber.doviz.com/gundem-haberleri/tarih-belli-oldu-motorin-fiyatlarina-zam-geliyor/971438"
+      "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-mekke-savunma-ittifaki-son-derece-onemli-967234.html"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1803,
-      "olay": "Fransa, Louisiana topraklarını New Orleans'taki törenle ABD'ye devretti; ülkenin yüzölçümü yaklaşık iki katına çıktı."
+      "yil": 1898,
+      "olay": "Marie ve Pierre Curie, Paris'teki çalışmalarında radyum elementini keşfetti; buluş birkaç gün sonra bilim dünyasına duyuruldu."
     },
     {
-      "yil": 1951,
-      "olay": "ABD'nin Idaho eyaletindeki EBR-I reaktörü nükleer enerjiden elektrik üretti ve dört ampulü yaktı."
+      "yil": 1963,
+      "olay": "Kıbrıs'ta \"Kanlı Noel\" olarak anılan şiddet olayları başladı; on binlerce Kıbrıslı Türk yerinden edildi."
     },
     {
-      "yil": 2016,
-      "olay": "İstanbul'da Asya ile Avrupa'yı deniz tabanının altından kara yoluyla bağlayan Avrasya Tüneli açıldı."
+      "yil": 1968,
+      "olay": "Apollo 8 fırlatıldı; üç kişilik mürettebatı Ay'a giden ve yörüngesine giren ilk insanlar oldu."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Kazakça",
-    "deyim": "Құтты қонақ келсе, қой егіз табады",
-    "okunus": "Kuttı konak kelse, koy egiz tabadı",
-    "anlam": "Kutlu konuk gelirse koyun ikiz doğurur. Kapısını misafire açanın evine bereket gelir.",
-    "kultur_notu": "Konukseverlik, Kazak kültürünün en belirgin değerlerinden biridir; söz, bereketi sürünün çoğalmasıyla anlatır.",
-    "ornek": "Teyzem habersiz gelen misafirlere hemen sofra kurdu; kutlu konuk gelince koyun ikiz doğururmuş."
+    "dil": "Volofça (Senegal)",
+    "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay",
+    "okunus": "Ndank-ndank ay capp golo cib nyay",
+    "anlam": "Çalılıktaki maymun yavaş yavaş yakalanır. Zor hedeflere acele ederek değil, sakin ve dikkatli ilerleyerek ulaşılır.",
+    "kultur_notu": "Volofça Senegal'de en yaygın konuşulan dildir; maymun da Volof atasözlerinde sık karşılaşılan hayvanlardandır.",
+    "ornek": "Gitarı bir haftada öğrenemeyince üzülen kardeşime, çalılıktaki maymun yavaş yavaş yakalanır dedim."
   },
   "bilim_kesif": {
-    "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu",
-    "ozet": "Araştırmacılar, Portekiz'deki Escoural ve İspanya'daki Covarón mağaralarının duvarlarından alınan örneklerde binlerce yıl korunmuş insan DNA'sı saptadı. DNA'nın resimleri yapanlara ait olduğu henüz gösterilemedi, ancak yöntem tarih öncesi insanların izini kemik bulunmadan da sürmeye yardımcı olabilir.",
+    "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti",
+    "ozet": "Yaklaşık 1.000 ışık yılı uzaktaki dev gezegen TOI-2535 b, yıldızının önünden düzenli geçerken 2026'da artık görünmez oldu. Araştırmacılara göre henüz doğrudan gözlenmemiş bir komşu gezegen yörüngesini eğiyor ve geçişlerin 30-50 yıl sonra yeniden görülmesi bekleniyor.",
     "kaynak": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
   },
   "haftanin_kitabi": {
-    "hafta": "2026-W51",
-    "baslik": "Kozmos",
-    "yazar": "Carl Sagan",
-    "ozet": "Astronom Carl Sagan, evrenin oluşumundan yıldızların yaşamına, yaşamın kökeninden bilimin tarihine uzanan geniş bir yolculuğa çıkarıyor. Bilimsel bilgiyi şiirsel bir anlatımla insanlığın merak ve keşif hikâyesine dönüştürüyor.",
-    "neden_okumali": "Kendimizi 'yıldız tozundan' oluşmuş bir evrenin parçası olarak görmeyi öğretip gökyüzüne bakışınızı kalıcı olarak değiştiriyor."
+    "hafta": "2026-W52",
+    "baslik": "Memleketimden İnsan Manzaraları",
+    "yazar": "Nâzım Hikmet",
+    "ozet": "Haydarpaşa Garı'ndan yola çıkan trenlerde, hapishanelerde ve hastanelerde karşılaşılan onlarca insanın hayatı, uzun bir şiirin içinde birbirine bağlanıyor. Köylüsünden işçisine, mahkûmundan zenginine uzanan bu portreler, 20. yüzyılın ilk yarısındaki Türkiye'nin geniş bir panoramasını çiziyor.",
+    "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "İlişkiler",
-    "metin": "Uzun zamandır aramadığın birinin sesi, sandığından daha yakında duruyor. Bugün özel bir neden aramadan birine \"aklıma geldin\" de. Bazı kapılar kilitli değildir, sadece iki taraf da önce ötekinin çalmasını bekler."
+    "tema": "Dinlenme",
+    "metin": "Bu gece yılın en uzun gecesi; toprak bile şu sıralar hiçbir şey yetiştirmeden bekliyor. Bugün bir işi yarım bırakıp erkenden ışığı kapatmak, geride kalmak sayılmaz. Yarından sonra günler zaten sen uyurken uzamaya başlayacak."
   },
-  "aksam_sorusu": "Bugün kimin sesi ya da gülüşü içini ısıttı, bunu ona söyledin mi?"
+  "aksam_sorusu": "Yılın bu en uzun gecesinde, neyi biraz dinlenmeye bırakmak sana iyi gelirdi?"
 }
