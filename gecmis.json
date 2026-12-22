@@ -23,7 +23,8 @@
     {"tarih": "2026-12-18", "dil": "Haiti Kreyolu", "deyim": "Dèyè mòn, gen mòn"},
     {"tarih": "2026-12-19", "dil": "Galce (Galler)", "deyim": "Dyfal donc a dyr y garreg"},
     {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"},
-    {"tarih": "2026-12-21", "dil": "Volofça (Senegal)", "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"}
+    {"tarih": "2026-12-21", "dil": "Volofça (Senegal)", "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"},
+    {"tarih": "2026-12-22", "dil": "Tamilce (Güney Hindistan, Sri Lanka)", "deyim": "யாதும் ஊரே யாவரும் கேளிர்"}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -56,6 +57,7 @@
     {"tarih": "2026-12-18", "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"},
     {"tarih": "2026-12-19", "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"},
     {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"},
-    {"tarih": "2026-12-21", "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"}
+    {"tarih": "2026-12-21", "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"},
+    {"tarih": "2026-12-22", "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu"}
   ]
 }
