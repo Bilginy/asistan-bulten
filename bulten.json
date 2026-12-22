@@ -1,107 +1,93 @@
 {
-  "tarih": "2026-12-21",
-  "olusturulma": "2026-12-21T07:35:00+03:00",
+  "tarih": "2026-12-22",
+  "olusturulma": "2026-12-22T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "Ukrayna, Kırım Köprüsü'nde ulaşımın tamamen durduğunu açıkladı",
-      "ozet": "Kiev'e göre pazar günkü yeni saldırılar köprünün demir yolu bölümünü vurdu; kara yolu bölümü geçen ayki saldırılarda yıkılmıştı.",
-      "neden_onemli": "Rusya'nın Kırım'a ikmal hattını zorluyor ve savaşta tırmanma riskini artırıyor.",
-      "kaynak": "Reuters / US News",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says"
+      "baslik": "ABD Kongresi çip ihracat denetimi yasasını oybirliğiyle geçirdi",
+      "ozet": "Senato'nun pazar sabahı onayladığı İhracat Denetimlerini Modernleştirme Yasası, Temsilciler Meclisi'nde de 331-0 oyla kabul edildi ve Trump'ın imzasına gönderildi; Beyaz Saray imzalayıp imzalamayacağını açıklamadı.",
+      "neden_onemli": "Nvidia skandalının ardından Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayarak teknoloji ticaretini yeniden şekillendirebilir.",
+      "kaynak": "ABC News",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     },
     {
-      "baslik": "Beyrut'taki dev Hizbullah mitinginin ardından silahlı saldırı",
-      "ozet": "Hizbullah'ın hükümet karşıtı bugüne kadarki en büyük gösterisi dağılırken açılan ateşte güvenlik yetkililerine göre iki kişi öldü, çok sayıda kişi yaralandı.",
-      "neden_onemli": "Örgütün silahsızlandırılması tartışması Lübnan'daki iç gerilimi büyütüyor.",
-      "kaynak": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+      "baslik": "Güney Sudan'da kıtlık kararı bugün bekleniyor",
+      "ozet": "BM destekli IPC'nin bağımsız Kıtlık İnceleme Komitesi'nin Jonglei eyaletindeki Nyirol ilçesine ilişkin bulgularını bugün açıklaması bekleniyor; ülkede rekor sayıda, 8,7 milyon kişinin 2027'de ağır gıda güvensizliği yaşayacağı öngörülüyor.",
+      "neden_onemli": "Ülkede 2017'den bu yana ilk resmî kıtlık ilanı olabilir ve uluslararası yardımın ölçeğini belirleyecek.",
+      "kaynak": "Reuters / TimesLIVE",
+      "url": "https://www.timeslive.co.za/news/africa/2026-12-10-eight-areas-in-south-sudan-face-famine-in-april-to-july-2027-hunger-monitor/"
     },
     {
-      "baslik": "Suudi Arabistan'ın Cidde kentinde gaz tesisine İHA saldırısı",
-      "ozet": "Suudi öncülüğündeki koalisyon, Husilerin fırlattığı bir insansız hava aracının sıvılaştırılmış petrol gazı tesisini vurduğunu duyurdu; saldırı, Ras Isa limanının bombalanmasının ardından geldi.",
-      "neden_onemli": "Çatışma Kızıldeniz kıyısındaki enerji altyapısına yayılıyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+      "baslik": "Kuzey Kore nükleer gücünü genişletme kararı aldı",
+      "ozet": "Devlet ajansı KCNA'ya göre Kim Jong Un, iktidardaki İşçi Partisi'nin ülkenin nükleer duruşunu güçlendiren yeni önlemler benimsediğini ve nükleer kuvvetlerin genişletileceğini söyledi.",
+      "neden_onemli": "Kore Yarımadası ve Doğu Asya'da güvenlik gerginliğini artırabilir.",
+      "kaynak": "Reuters",
+      "url": null
     },
     {
-      "baslik": "Rubio: İran'la savaşın çözümüne yaklaşmış değiliz",
-      "ozet": "ABD Dışişleri Bakanı, İran'ın gemilere saldırıları sürse de Hürmüz Boğazı'ndaki enerji akışının yüzde 80 oranında geri geldiğini öne sürdü.",
-      "neden_onemli": "Savaşın süresi ve boğazın durumu petrol fiyatlarını doğrudan etkiliyor.",
-      "kaynak": "Iran International",
-      "url": "https://www.iranintl.com/en/202612201465"
-    },
-    {
-      "baslik": "Çin gösterge kredi faizlerini 19. ayda da değiştirmedi",
-      "ozet": "Bir yıllık kredi faizi yüzde 3,00'te, konut kredilerine referans olan beş yıllık faiz yüzde 3,50'de bırakıldı; karar beklentilerle uyumlu.",
-      "neden_onemli": "Dünyanın ikinci büyük ekonomisinde yeni teşvikin aceleye getirilmediğini gösteriyor.",
-      "kaynak": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391"
+      "baslik": "Japonya'nın 31 yılın zirvesindeki faizi yürürlüğe girdi",
+      "ozet": "Japonya Merkez Bankası'nın 18 Aralık'ta 7-2 oyla yüzde 1,25'ten yüzde 1,5'e çıkardığı politika faizi 21 Aralık itibarıyla uygulanmaya başladı; bu, 1995'ten bu yana en yüksek seviye.",
+      "neden_onemli": "Küresel sermaye akışlarını ve yen üzerinden kur piyasalarını etkileyen sıkılaşma sürüyor.",
+      "kaynak": "Babypips",
+      "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
     }
   ],
   "turkiye": [
     {
-      "baslik": "2027 bütçesi Meclis'te kabul edildi",
-      "ozet": "Bütçe 224 ret oyuna karşı 327 oyla geçti; 2027 için 27 trilyon 309 milyar lira gider, 23 trilyon 441 milyar lira gelir öngörülüyor.",
-      "neden_onemli": "Gelecek yılın kamu harcamalarını, vergi hedeflerini ve bütçe açığını belirliyor.",
-      "kaynak": "NTV",
-      "url": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480"
-    },
-    {
-      "baslik": "Kabine bugün yoğun gündemle toplanıyor",
-      "ozet": "Cumhurbaşkanı Erdoğan başkanlığındaki toplantıda asgari ücret, Terörsüz Türkiye süreci, G20 Zirvesi'nin sonuçları ve ABD ile F-35/S-400 dosyasının ele alınması bekleniyor.",
-      "neden_onemli": "Ücretlerden savunmaya birçok alanda yeni adımların işareti gelebilir.",
-      "kaynak": "Sabah",
-      "url": "https://www.sabah.com.tr/gundem/2026/12/21/yilin-son-kabinesinde-yogun-gundem"
-    },
-    {
-      "baslik": "Asgari ücrette kritik hafta başladı",
-      "ozet": "Tespit Komisyonu'nun üçüncü toplantısını bu hafta yapması bekleniyor; toplantının günü ve yeni ücret henüz açıklanmadı.",
-      "neden_onemli": "Milyonlarca çalışanın geliri ile işletmelerin maliyetlerini belirleyecek.",
+      "baslik": "Erdoğan'dan AB'ye \"Made in EU\" uyarısı",
+      "ozet": "Yılın son Kabine toplantısının ardından konuşan Cumhurbaşkanı Erdoğan, Gümrük Birliği ortağı Türkiye'yi otomotiv avantajlarının dışında bırakan tasarı bu hâliyle yasalaşırsa Türkiye'nin karşılık vermek zorunda kalacağını söyledi.",
+      "neden_onemli": "AB ile yıllık yaklaşık 233 milyar dolarlık ticareti ve otomotiv ihracatını doğrudan ilgilendiriyor.",
       "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/2027-asgari-ucret-ne-kadar-olacak-kritik-haftaya-girildi-iste-yuzde-20-den-40-a-zam-hesabi-p392189"
+      "url": "https://www.sozcu.com.tr/2026-yilinin-son-kabine-toplantisi-yapildi-erdogan-in-konusuyor-p392520"
     },
     {
-      "baslik": "Emekli aylıklarına refah payı için çalışma sürüyor",
-      "ozet": "Çalışma Bakanı Vedat Işıkhan, düzenlemenin Cevdet Yılmaz'ın koordinasyonunda hazırlandığını ve en kısa sürede Meclis'e sunulacağını söyledi; oran veya kesin tarih vermedi.",
-      "neden_onemli": "Milyonlarca emeklinin yeni yıldaki gelirini ilgilendiriyor.",
-      "kaynak": "Yeniçağ",
-      "url": "https://www.yenicaggazetesi.com/bakan-isikhandan-emekliye-refah-payi-aciklamasi-en-kisa-surede-meclise-sunacagiz-1099342h.htm"
+      "baslik": "Erdoğan: Trump'ın F-35 konusundaki yaklaşımı olumlu",
+      "ozet": "Erdoğan, Kabine sonrası açıklamasında G20 zirvesindeki temaslarına değinerek ABD Başkanı Trump'la ilişkilerini ve F-35 dosyasını değerlendirdi.",
+      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren bir düğümün çözümüne dair işaret veriyor.",
+      "kaynak": "Paratic",
+      "url": "https://paratic.com/erdogandan-kabine-sonrasi-300-milyar-dolarlik-acik-mesaji/"
     },
     {
-      "baslik": "Fidan: Mekke Savunma İttifakı yeni üyelere açık",
-      "ozet": "Dışişleri Bakanı, Büyükelçiler Konferansı'nda Pakistan ve Suudi Arabistan'la kurulan ittifakın bölgesel istikrar için önemli olduğunu belirtti ve İran savaşının yeniden alevlenme riskine dikkat çekti.",
-      "neden_onemli": "Türkiye'nin bölgesel güvenlikte üstlendiği rolü ve dış politika yönünü gösteriyor.",
-      "kaynak": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-mekke-savunma-ittifaki-son-derece-onemli-967234.html"
+      "baslik": "Van'daki 5,7'lik depremin ardından hasar tespiti sürüyor",
+      "ozet": "Merkez üssü Muradiye olan ve 20 Aralık gecesi yaşanan depremin ardından Erdoğan, ilde iletişim, elektrik ve ulaşımda olumsuz bir durum olmadığını söyledi.",
+      "neden_onemli": "Deprem riskinin yüksek olduğu bölgede afet hazırlığı ve yeniden yapılanmayı gündeme taşıyor.",
+      "kaynak": "Gazete Oksijen",
+      "url": "https://gazeteoksijen.com/turkiye/vanda-5-7-buyuklugunde-deprem-cevredeki-bircok-ilde-hissedildi-300143"
+    },
+    {
+      "baslik": "Asgari ücrette üçüncü toplantı bu hafta",
+      "ozet": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının bu hafta yapılması planlanıyor; ancak gün ve saat henüz resmî olarak duyurulmadı.",
+      "neden_onemli": "2027'de milyonlarca çalışanın gelirini ve işveren maliyetlerini belirleyecek.",
+      "kaynak": "CNN Türk",
+      "url": "https://finans.cnnturk.com/finans-haberler/asgari-ucrette-3-toplanti-ne-zaman-2027-zamminda-gozler-kritik-haftaya-cevrildi-3509909"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1898,
-      "olay": "Marie ve Pierre Curie, Paris'teki çalışmalarında radyum elementini keşfetti; buluş birkaç gün sonra bilim dünyasına duyuruldu."
+      "yil": 1603,
+      "olay": "Osmanlı Padişahı III. Mehmed öldü; yerine henüz 13 yaşındaki oğlu I. Ahmed tahta çıktı."
     },
     {
-      "yil": 1963,
-      "olay": "Kıbrıs'ta \"Kanlı Noel\" olarak anılan şiddet olayları başladı; on binlerce Kıbrıslı Türk yerinden edildi."
+      "yil": 1894,
+      "olay": "Fransa'da Yüzbaşı Alfred Dreyfus, haksız yere casuslukla suçlanarak askerî mahkemede mahkûm edildi; dava ülkeyi yıllarca bölecek bir skandala dönüştü."
     },
     {
-      "yil": 1968,
-      "olay": "Apollo 8 fırlatıldı; üç kişilik mürettebatı Ay'a giden ve yörüngesine giren ilk insanlar oldu."
+      "yil": 1989,
+      "olay": "Romanya'da halk ayaklanması sonucu Nicolae Ceaușescu başkent Bükreş'ten kaçtı ve komünist rejim çöktü."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Volofça (Senegal)",
-    "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay",
-    "okunus": "Ndank-ndank ay capp golo cib nyay",
-    "anlam": "Çalılıktaki maymun yavaş yavaş yakalanır. Zor hedeflere acele ederek değil, sakin ve dikkatli ilerleyerek ulaşılır.",
-    "kultur_notu": "Volofça Senegal'de en yaygın konuşulan dildir; maymun da Volof atasözlerinde sık karşılaşılan hayvanlardandır.",
-    "ornek": "Gitarı bir haftada öğrenemeyince üzülen kardeşime, çalılıktaki maymun yavaş yavaş yakalanır dedim."
+    "dil": "Tamilce (Güney Hindistan, Sri Lanka)",
+    "deyim": "யாதும் ஊரே யாவரும் கேளிர்",
+    "okunus": "Yaadhum oore yaavarum kelir",
+    "anlam": "Her yer benim memleketim, herkes benim akrabam. İnsan, dünyanın her köşesinde kendini evinde, herkesi de yakını gibi görebilir.",
+    "kultur_notu": "Yaklaşık iki bin yıllık Tamil şiir derlemesi Purananuru'da şair Kaniyan Pungundranar'a ait bir dizedir ve bugün evrensel kardeşliğin simgesi olarak sıkça anılır.",
+    "ornek": "Taşındığı yeni şehirde kısa sürede dostlar edinen arkadaşım, her yer memleketim, herkes akrabam diyerek gülümsedi."
   },
   "bilim_kesif": {
-    "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti",
-    "ozet": "Yaklaşık 1.000 ışık yılı uzaktaki dev gezegen TOI-2535 b, yıldızının önünden düzenli geçerken 2026'da artık görünmez oldu. Araştırmacılara göre henüz doğrudan gözlenmemiş bir komşu gezegen yörüngesini eğiyor ve geçişlerin 30-50 yıl sonra yeniden görülmesi bekleniyor.",
-    "kaynak": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu",
+    "ozet": "Science dergisinde yayımlanan çalışmaya göre SLIM'in kameralarıyla incelenen ve benekli görünümü nedeniyle 'Dalmaçyalı' adı verilen olivince zengin kaya, büyük olasılıkla Ay'ın derinliklerindeki mantodan geliyor. Onlarca yıldır aranan bu tür bir örnek, Ay'ın erken dönemdeki magma okyanusunun nasıl soğuduğunu ve Ay'ın nasıl oluştuğunu anlamaya yardımcı olabilir.",
+    "kaynak": "EurekAlert! (AAAS)",
+    "url": "https://www.eurekalert.org/news-releases/1155720"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W52",
@@ -111,8 +97,8 @@
     "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Bu gece yılın en uzun gecesi; toprak bile şu sıralar hiçbir şey yetiştirmeden bekliyor. Bugün bir işi yarım bırakıp erkenden ışığı kapatmak, geride kalmak sayılmaz. Yarından sonra günler zaten sen uyurken uzamaya başlayacak."
+    "tema": "Merak",
+    "metin": "Bugün sana tanıdık gelen bir şeye ilk kez görüyormuş gibi bak: her sabah geçtiğin sokak, her gün kullandığın bir kelime, yanında yıllardır duran biri. Merak çoğu zaman uzak yerlerde değil, alıştığımız şeylerin içinde saklı. Küçük bir 'neden böyle?' sorusu, günü bambaşka bir renge boyayabilir."
   },
-  "aksam_sorusu": "Yılın bu en uzun gecesinde, neyi biraz dinlenmeye bırakmak sana iyi gelirdi?"
+  "aksam_sorusu": "Bugün alışık olduğun hangi şeyde ilk kez fark ettiğin bir ayrıntı oldu?"
 }
