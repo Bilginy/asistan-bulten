@@ -1,93 +1,99 @@
 {
-  "tarih": "2026-12-22",
-  "olusturulma": "2026-12-22T07:30:00+03:00",
+  "tarih": "2026-12-23",
+  "olusturulma": "2026-12-23T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "ABD Kongresi çip ihracat denetimi yasasını oybirliğiyle geçirdi",
-      "ozet": "Senato'nun pazar sabahı onayladığı İhracat Denetimlerini Modernleştirme Yasası, Temsilciler Meclisi'nde de 331-0 oyla kabul edildi ve Trump'ın imzasına gönderildi; Beyaz Saray imzalayıp imzalamayacağını açıklamadı.",
-      "neden_onemli": "Nvidia skandalının ardından Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayarak teknoloji ticaretini yeniden şekillendirebilir.",
-      "kaynak": "ABC News",
-      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      "baslik": "Trump: İran için \"acil bir plan yok\"",
+      "ozet": "İsrail'in yeni Başbakanı Gadi Eisenkot ile Mar-a-Lago'da ilk yüz yüze görüşmesini yapan Trump, İran'a yönelik yeni bir askerî harekât için acele etmediklerini ve bir sonraki adıma ocakta karar vereceğini ima etti.",
+      "neden_onemli": "Orta Doğu'da yeni bir ABD-İsrail saldırısı ihtimalini şimdilik azaltarak petrol ve risk piyasalarını rahatlatabilir.",
+      "kaynak": "Axios",
+      "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
     },
     {
-      "baslik": "Güney Sudan'da kıtlık kararı bugün bekleniyor",
-      "ozet": "BM destekli IPC'nin bağımsız Kıtlık İnceleme Komitesi'nin Jonglei eyaletindeki Nyirol ilçesine ilişkin bulgularını bugün açıklaması bekleniyor; ülkede rekor sayıda, 8,7 milyon kişinin 2027'de ağır gıda güvensizliği yaşayacağı öngörülüyor.",
-      "neden_onemli": "Ülkede 2017'den bu yana ilk resmî kıtlık ilanı olabilir ve uluslararası yardımın ölçeğini belirleyecek.",
-      "kaynak": "Reuters / TimesLIVE",
-      "url": "https://www.timeslive.co.za/news/africa/2026-12-10-eight-areas-in-south-sudan-face-famine-in-april-to-july-2027-hunger-monitor/"
+      "baslik": "ABD, Ukrayna'ya güvenceyi Avrupa-Rusya anlaşmasına bağladı",
+      "ozet": "ABD'nin barış elçisi Jared Kushner, Ukrayna'ya savaş sonrası güvenlik garantisi verilip verilmeyeceğine ancak Avrupa ile Rusya yeni bir güvenlik çerçevesinde uzlaştıktan sonra karar verileceğini söyledi; Litvanya ve İsveç, çatışmalar sürerken böyle bir müzakereyi reddediyor.",
+      "neden_onemli": "Barış sürecinin yükünü Avrupa'ya kaydırarak kıtanın güvenlik mimarisini yeniden tartışmaya açıyor.",
+      "kaynak": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/93637"
     },
     {
-      "baslik": "Kuzey Kore nükleer gücünü genişletme kararı aldı",
-      "ozet": "Devlet ajansı KCNA'ya göre Kim Jong Un, iktidardaki İşçi Partisi'nin ülkenin nükleer duruşunu güçlendiren yeni önlemler benimsediğini ve nükleer kuvvetlerin genişletileceğini söyledi.",
-      "neden_onemli": "Kore Yarımadası ve Doğu Asya'da güvenlik gerginliğini artırabilir.",
-      "kaynak": "Reuters",
-      "url": null
+      "baslik": "S&P, Nvidia'nın kredi notunu AA-'ya indirdi",
+      "ozet": "S&P Global Ratings, yönetim denetimindeki zaafları ve ABD ihracat kısıtlamalarına ilişkin soruşturmaları gerekçe göstererek Nvidia'nın uzun vadeli notunu bir kademe düşürdü ve görünümü negatifte tuttu; hisseler yüzde 4'ten fazla geriledi.",
+      "neden_onemli": "Yapay zekâ yatırımlarının merkezindeki şirkete dair yönetişim kaygıları teknoloji hisselerini ve çip sektörünü baskılıyor.",
+      "kaynak": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
     },
     {
-      "baslik": "Japonya'nın 31 yılın zirvesindeki faizi yürürlüğe girdi",
-      "ozet": "Japonya Merkez Bankası'nın 18 Aralık'ta 7-2 oyla yüzde 1,25'ten yüzde 1,5'e çıkardığı politika faizi 21 Aralık itibarıyla uygulanmaya başladı; bu, 1995'ten bu yana en yüksek seviye.",
-      "neden_onemli": "Küresel sermaye akışlarını ve yen üzerinden kur piyasalarını etkileyen sıkılaşma sürüyor.",
-      "kaynak": "Babypips",
-      "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      "baslik": "Güney Sudan'ın üç ilçesinde mart sonuna kadar kıtlık bekleniyor",
+      "ozet": "BM destekli Kıtlık İnceleme Komitesi, çatışmalar, El Niño kaynaklı kuraklık ve yardım kesintileri nedeniyle Jonglei eyaletindeki Nyirol, Uror ve Akobo West'te Mart 2027 sonuna kadar kıtlık yaşanacağı sonucuna vardı.",
+      "neden_onemli": "Nüfusun üçte ikisinden fazlası, yaklaşık 8,7 milyon kişi ağır açlıkla karşı karşıya ve acil uluslararası yardım gerekiyor.",
+      "kaynak": "NPR",
+      "url": "https://npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+    },
+    {
+      "baslik": "BM, 1961'den bu yana ilk kez geçici bir lidere gidiyor",
+      "ozet": "Güvenlik Konseyi, 11 oylamada Guterres'in halefini seçemeyince Guyanalı üst düzey BM yetkilisi Catherine Pollard'ın yılbaşından itibaren geçici genel sekreter olarak görev yapması üzerinde uzlaştı; son karar Genel Kurul'da.",
+      "neden_onemli": "Büyük güçler arasındaki derin bölünmenin BM'nin liderliğini bile kilitlediğini gösteriyor.",
+      "kaynak": "AP / The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Erdoğan'dan AB'ye \"Made in EU\" uyarısı",
-      "ozet": "Yılın son Kabine toplantısının ardından konuşan Cumhurbaşkanı Erdoğan, Gümrük Birliği ortağı Türkiye'yi otomotiv avantajlarının dışında bırakan tasarı bu hâliyle yasalaşırsa Türkiye'nin karşılık vermek zorunda kalacağını söyledi.",
-      "neden_onemli": "AB ile yıllık yaklaşık 233 milyar dolarlık ticareti ve otomotiv ihracatını doğrudan ilgilendiriyor.",
-      "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/2026-yilinin-son-kabine-toplantisi-yapildi-erdogan-in-konusuyor-p392520"
-    },
-    {
-      "baslik": "Erdoğan: Trump'ın F-35 konusundaki yaklaşımı olumlu",
-      "ozet": "Erdoğan, Kabine sonrası açıklamasında G20 zirvesindeki temaslarına değinerek ABD Başkanı Trump'la ilişkilerini ve F-35 dosyasını değerlendirdi.",
-      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren bir düğümün çözümüne dair işaret veriyor.",
-      "kaynak": "Paratic",
-      "url": "https://paratic.com/erdogandan-kabine-sonrasi-300-milyar-dolarlik-acik-mesaji/"
-    },
-    {
-      "baslik": "Van'daki 5,7'lik depremin ardından hasar tespiti sürüyor",
-      "ozet": "Merkez üssü Muradiye olan ve 20 Aralık gecesi yaşanan depremin ardından Erdoğan, ilde iletişim, elektrik ve ulaşımda olumsuz bir durum olmadığını söyledi.",
-      "neden_onemli": "Deprem riskinin yüksek olduğu bölgede afet hazırlığı ve yeniden yapılanmayı gündeme taşıyor.",
+      "baslik": "2027 asgari ücreti net 36 bin 521 lira oldu",
+      "ozet": "Çalışma Bakanı Vedat Işıkhan, TÜRK-İŞ'in katılmadığı üçüncü toplantının ardından net asgari ücretin yüzde 30,08 artışla 36 bin 521 liraya çıktığını, işverene asgari ücret desteğinin de aylık 2 bin 270 liraya yükseltildiğini açıkladı.",
+      "neden_onemli": "Milyonlarca çalışanın geliri, işveren maliyetleri ve 2027 enflasyon seyri doğrudan etkilenecek.",
       "kaynak": "Gazete Oksijen",
-      "url": "https://gazeteoksijen.com/turkiye/vanda-5-7-buyuklugunde-deprem-cevredeki-bircok-ilde-hissedildi-300143"
+      "url": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"
     },
     {
-      "baslik": "Asgari ücrette üçüncü toplantı bu hafta",
-      "ozet": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının bu hafta yapılması planlanıyor; ancak gün ve saat henüz resmî olarak duyurulmadı.",
-      "neden_onemli": "2027'de milyonlarca çalışanın gelirini ve işveren maliyetlerini belirleyecek.",
-      "kaynak": "CNN Türk",
-      "url": "https://finans.cnnturk.com/finans-haberler/asgari-ucrette-3-toplanti-ne-zaman-2027-zamminda-gozler-kritik-haftaya-cevrildi-3509909"
+      "baslik": "İş dünyasından AB'ye \"Made in Europe\" çağrısı",
+      "ozet": "İKV, DEİK ve Kocaeli Sanayi Odası, AB'nin Sanayi Hızlandırma Yasası'ndaki \"Made in Europe\" kapsamına özellikle otomotivde Türkiye'nin de dahil edilmesini istedi; DEİK, aksi hâlde \"Made in Türkiye\" yaklaşımının doğal olacağını vurguladı.",
+      "neden_onemli": "Gümrük Birliği kapsamındaki ihracatçıların AB kamu alımları ve teşviklerine erişimi tehlikede.",
+      "kaynak": "Paraborsa",
+      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-22-12-2026/"
+    },
+    {
+      "baslik": "Borsa İstanbul sert düştü, dolar zirvede",
+      "ozet": "BIST 100 endeksi salıyı yüzde 1,44 kayıpla 10.938 puandan kapatırken dolar/TL gün içinde 51,47 ile son 52 haftanın en yüksek seviyesini gördü.",
+      "neden_onemli": "Yıl sonuna yaklaşırken yatırımcı iştahının zayıfladığına ve kurdaki kademeli yükselişin sürdüğüne işaret ediyor.",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516"
+    },
+    {
+      "baslik": "Merkez Bankası bugün enflasyon beklentilerini açıklıyor",
+      "ozet": "TCMB, aralık ayına ilişkin hanehalkı beklenti anketini ve sektörel enflasyon beklentilerini bugün yayımlayacak.",
+      "neden_onemli": "Asgari ücret kararının hemen ardından gelen veri, 2027 dezenflasyon hedefinin inandırıcılığı için kritik.",
+      "kaynak": "Anadolu Ajansı / Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b2ae50d5623134edb2e0c14/AA/tr/gundem-ozeti-23-aralik-2026-23-12-26/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1603,
-      "olay": "Osmanlı Padişahı III. Mehmed öldü; yerine henüz 13 yaşındaki oğlu I. Ahmed tahta çıktı."
+      "yil": 1876,
+      "olay": "Osmanlı Devleti'nin ilk anayasası Kanun-i Esasi ilan edildi ve Birinci Meşrutiyet dönemi başladı."
     },
     {
-      "yil": 1894,
-      "olay": "Fransa'da Yüzbaşı Alfred Dreyfus, haksız yere casuslukla suçlanarak askerî mahkemede mahkûm edildi; dava ülkeyi yıllarca bölecek bir skandala dönüştü."
+      "yil": 1888,
+      "olay": "Ressam Vincent van Gogh, Arles'da Paul Gauguin'le yaşadığı tartışmanın ardından kendi kulağının bir parçasını kesti."
     },
     {
-      "yil": 1989,
-      "olay": "Romanya'da halk ayaklanması sonucu Nicolae Ceaușescu başkent Bükreş'ten kaçtı ve komünist rejim çöktü."
+      "yil": 1947,
+      "olay": "Bell Laboratuvarları'nda transistör ilk kez çalışır hâlde gösterildi; bu buluş modern elektroniğin temelini attı."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Tamilce (Güney Hindistan, Sri Lanka)",
-    "deyim": "யாதும் ஊரே யாவரும் கேளிர்",
-    "okunus": "Yaadhum oore yaavarum kelir",
-    "anlam": "Her yer benim memleketim, herkes benim akrabam. İnsan, dünyanın her köşesinde kendini evinde, herkesi de yakını gibi görebilir.",
-    "kultur_notu": "Yaklaşık iki bin yıllık Tamil şiir derlemesi Purananuru'da şair Kaniyan Pungundranar'a ait bir dizedir ve bugün evrensel kardeşliğin simgesi olarak sıkça anılır.",
-    "ornek": "Taşındığı yeni şehirde kısa sürede dostlar edinen arkadaşım, her yer memleketim, herkes akrabam diyerek gülümsedi."
+    "dil": "Endonezce (Malay dünyası)",
+    "deyim": "Air beriak tanda tak dalam",
+    "anlam": "Dalgalanan su, derin olmadığını gösterir. Çok gürültü yapan ve kendini öne çıkaran kişi çoğu zaman az bilir; gerçek derinlik sessizdir.",
+    "kultur_notu": "Endonezya ve Malezya'da 'peribahasa' denen atasözleri okullarda öğretilir ve doğadan alınan imgelerle ahlaki dersler vermesiyle bilinir.",
+    "ornek": "Toplantıda en çok konuşan o oldu ama soru gelince susup kaldı; dalgalanan su derin olmaz derler."
   },
   "bilim_kesif": {
-    "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu",
-    "ozet": "Science dergisinde yayımlanan çalışmaya göre SLIM'in kameralarıyla incelenen ve benekli görünümü nedeniyle 'Dalmaçyalı' adı verilen olivince zengin kaya, büyük olasılıkla Ay'ın derinliklerindeki mantodan geliyor. Onlarca yıldır aranan bu tür bir örnek, Ay'ın erken dönemdeki magma okyanusunun nasıl soğuduğunu ve Ay'ın nasıl oluştuğunu anlamaya yardımcı olabilir.",
-    "kaynak": "EurekAlert! (AAAS)",
-    "url": "https://www.eurekalert.org/news-releases/1155720"
+    "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı",
+    "ozet": "McGill Üniversitesi öncülüğündeki uluslararası bir ekip, mikroskobik kanallardan oluşan bir labirentte yüzen canlı bakterilerin her yol ayrımında farklı bir olası çözümü denediği deneysel bir biyobilgisayar geliştirdi. Bakteriler çoğaldıkça sistemin aynı anda tarayabildiği olasılık sayısı da artıyor; bu da geleneksel bilgisayarları zorlayan bazı matematik problemlerinin çok daha az kaynakla çözülebileceğini düşündürüyor.",
+    "kaynak": "HotHardware / ScienceDaily",
+    "url": "https://hothardware.com/news/scientists-build-living-computer-that-grows-its-own-processors"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W52",
@@ -97,8 +103,8 @@
     "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "Merak",
-    "metin": "Bugün sana tanıdık gelen bir şeye ilk kez görüyormuş gibi bak: her sabah geçtiğin sokak, her gün kullandığın bir kelime, yanında yıllardır duran biri. Merak çoğu zaman uzak yerlerde değil, alıştığımız şeylerin içinde saklı. Küçük bir 'neden böyle?' sorusu, günü bambaşka bir renge boyayabilir."
+    "tema": "Sessizlik",
+    "metin": "Bugün kendine küçük bir sessizlik payı ayır: telefonsuz bir çay, müziksiz bir yürüyüş, cevap vermeden önce alınan bir nefes. Sessizlik boşluk değil; içindeki sesin nihayet duyulabildiği yerdir. Bazen en net düşünceler, hiçbir şey söylemediğimiz anlarda gelir."
   },
-  "aksam_sorusu": "Bugün alışık olduğun hangi şeyde ilk kez fark ettiğin bir ayrıntı oldu?"
+  "aksam_sorusu": "Bugün sessiz kaldığın bir anda aklına ne geldi?"
 }
