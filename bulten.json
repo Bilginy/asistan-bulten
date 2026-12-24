@@ -1,99 +1,106 @@
 {
-  "tarih": "2026-12-23",
-  "olusturulma": "2026-12-23T07:30:00+03:00",
+  "tarih": "2026-12-24",
+  "olusturulma": "2026-12-24T07:40:00+03:00",
   "dunya": [
     {
-      "baslik": "Trump: İran için \"acil bir plan yok\"",
-      "ozet": "İsrail'in yeni Başbakanı Gadi Eisenkot ile Mar-a-Lago'da ilk yüz yüze görüşmesini yapan Trump, İran'a yönelik yeni bir askerî harekât için acele etmediklerini ve bir sonraki adıma ocakta karar vereceğini ima etti.",
-      "neden_onemli": "Orta Doğu'da yeni bir ABD-İsrail saldırısı ihtimalini şimdilik azaltarak petrol ve risk piyasalarını rahatlatabilir.",
-      "kaynak": "Axios",
-      "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+      "baslik": "Rusya, Noel ateşkesinden saatler önce Ukrayna'yı vurdu",
+      "ozet": "Rusya, 24-26 Aralık'ta başlaması kararlaştırılan Noel ateşkesinden saatler önce Kiev ve diğer büyük şehirlere füze ve insansız hava aracı saldırısı düzenledi; gece boyunca süren saldırılarda en az 14 kişi hayatını kaybetti.",
+      "neden_onemli": "Tatil ateşkeslerinin ve ABD aracılı barış sürecinin ne kadar kırılgan olduğunu gösteriyor.",
+      "kaynak": "Reuters / Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-23rd-060032157.html"
     },
     {
-      "baslik": "ABD, Ukrayna'ya güvenceyi Avrupa-Rusya anlaşmasına bağladı",
-      "ozet": "ABD'nin barış elçisi Jared Kushner, Ukrayna'ya savaş sonrası güvenlik garantisi verilip verilmeyeceğine ancak Avrupa ile Rusya yeni bir güvenlik çerçevesinde uzlaştıktan sonra karar verileceğini söyledi; Litvanya ve İsveç, çatışmalar sürerken böyle bir müzakereyi reddediyor.",
-      "neden_onemli": "Barış sürecinin yükünü Avrupa'ya kaydırarak kıtanın güvenlik mimarisini yeniden tartışmaya açıyor.",
-      "kaynak": "Kyiv Post",
-      "url": "https://www.kyivpost.com/post/93637"
+      "baslik": "İsrail, Suriye ile diyaloğa yeşil ışık yaktı",
+      "ozet": "İsrail Başbakanı Gadi Eisenkot, Florida'da Trump ile yaptığı ilk yüz yüze görüşmenin ardından İsrail'in Suriye ile diyaloğu kabul ettiğini açıkladı; böylece donmuş durumdaki diplomatik kanal yeniden açılabilir.",
+      "neden_onemli": "Bölgede yeni bir cephenin soğutulması ve Gazze, Lübnan dosyalarında ilerleme ihtimalini artırıyor.",
+      "kaynak": "Reuters / Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-23rd-110016332.html"
     },
     {
-      "baslik": "S&P, Nvidia'nın kredi notunu AA-'ya indirdi",
-      "ozet": "S&P Global Ratings, yönetim denetimindeki zaafları ve ABD ihracat kısıtlamalarına ilişkin soruşturmaları gerekçe göstererek Nvidia'nın uzun vadeli notunu bir kademe düşürdü ve görünümü negatifte tuttu; hisseler yüzde 4'ten fazla geriledi.",
-      "neden_onemli": "Yapay zekâ yatırımlarının merkezindeki şirkete dair yönetişim kaygıları teknoloji hisselerini ve çip sektörünü baskılıyor.",
-      "kaynak": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+      "baslik": "ABD'nin Küba'ya yönelik askerî hazırlıkları hızlandı",
+      "ozet": "New York Times'ın haberine göre Trump yönetimi, Küba'nın insansız hava araçlarını hedef alabilecek olası askerî veya gizli saldırı planlarını hızlandırırken ABD kuvvetleri adaya yakın Karayipler'de tatbikat yapıyor.",
+      "neden_onemli": "Yakıt ablukası altındaki Küba'da insani krizi derinleştirebilir ve bölgede yeni bir çatışma riskini doğuruyor.",
+      "kaynak": "Havana Times (New York Times'a atıfla)",
+      "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/"
     },
     {
-      "baslik": "Güney Sudan'ın üç ilçesinde mart sonuna kadar kıtlık bekleniyor",
-      "ozet": "BM destekli Kıtlık İnceleme Komitesi, çatışmalar, El Niño kaynaklı kuraklık ve yardım kesintileri nedeniyle Jonglei eyaletindeki Nyirol, Uror ve Akobo West'te Mart 2027 sonuna kadar kıtlık yaşanacağı sonucuna vardı.",
-      "neden_onemli": "Nüfusun üçte ikisinden fazlası, yaklaşık 8,7 milyon kişi ağır açlıkla karşı karşıya ve acil uluslararası yardım gerekiyor.",
-      "kaynak": "NPR",
-      "url": "https://npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+      "baslik": "Filipinler'de Sotto yeni devlet başkan yardımcısı oldu",
+      "ozet": "Filipinler Kongresi, azil mahkemesince görevden uzaklaştırılan Sara Duterte'nin yerine Devlet Başkanı Marcos'un aday gösterdiği kıdemli senatör Vicente Sotto'yu hızla onayladı.",
+      "neden_onemli": "Duterte ailesinin 2028 seçimlerine yönelik planlarını zayıflatarak ülkenin siyasi dengelerini yeniden şekillendiriyor.",
+      "kaynak": "AP / US News",
+      "url": "https://www.usnews.com/news/world"
     },
     {
-      "baslik": "BM, 1961'den bu yana ilk kez geçici bir lidere gidiyor",
-      "ozet": "Güvenlik Konseyi, 11 oylamada Guterres'in halefini seçemeyince Guyanalı üst düzey BM yetkilisi Catherine Pollard'ın yılbaşından itibaren geçici genel sekreter olarak görev yapması üzerinde uzlaştı; son karar Genel Kurul'da.",
-      "neden_onemli": "Büyük güçler arasındaki derin bölünmenin BM'nin liderliğini bile kilitlediğini gösteriyor.",
-      "kaynak": "AP / The Star",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"
+      "baslik": "Pakistan, Afganistan'a yeni hava saldırısı düzenledi",
+      "ozet": "Pakistan'ın Afganistan topraklarına düzenlediği son hava saldırısında çok sayıda kişinin öldüğü ve yaralandığı bildirildi; iki ülke aralık başından bu yana karşılıklı saldırılarla tırmanan bir sınır çatışması yaşıyor.",
+      "neden_onemli": "Nükleer güç Pakistan ile Taliban yönetimi arasındaki çatışma Güney ve Orta Asya'da istikrarı tehdit ediyor.",
+      "kaynak": "Morning Star",
+      "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
     }
   ],
   "turkiye": [
     {
-      "baslik": "2027 asgari ücreti net 36 bin 521 lira oldu",
-      "ozet": "Çalışma Bakanı Vedat Işıkhan, TÜRK-İŞ'in katılmadığı üçüncü toplantının ardından net asgari ücretin yüzde 30,08 artışla 36 bin 521 liraya çıktığını, işverene asgari ücret desteğinin de aylık 2 bin 270 liraya yükseltildiğini açıkladı.",
-      "neden_onemli": "Milyonlarca çalışanın geliri, işveren maliyetleri ve 2027 enflasyon seyri doğrudan etkilenecek.",
-      "kaynak": "Gazete Oksijen",
-      "url": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"
+      "baslik": "Hanehalkının enflasyon beklentisi yükseldi",
+      "ozet": "TCMB'nin aralık anketine göre hanehalkının 12 ay sonrası yıllık enflasyon beklentisi 0,13 puan artışla yüzde 43,37'ye çıktı; sektörel ankette piyasa katılımcılarının beklentisi de yükselirken reel sektörünki geriledi.",
+      "neden_onemli": "Asgari ücret artışının hemen ardından gelen veri, Merkez Bankası'nın faiz indirimlerinde ne kadar hızlı gidebileceğini etkileyecek.",
+      "kaynak": "Paraborsa / TCMB",
+      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
     },
     {
-      "baslik": "İş dünyasından AB'ye \"Made in Europe\" çağrısı",
-      "ozet": "İKV, DEİK ve Kocaeli Sanayi Odası, AB'nin Sanayi Hızlandırma Yasası'ndaki \"Made in Europe\" kapsamına özellikle otomotivde Türkiye'nin de dahil edilmesini istedi; DEİK, aksi hâlde \"Made in Türkiye\" yaklaşımının doğal olacağını vurguladı.",
-      "neden_onemli": "Gümrük Birliği kapsamındaki ihracatçıların AB kamu alımları ve teşviklerine erişimi tehlikede.",
-      "kaynak": "Paraborsa",
-      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-22-12-2026/"
-    },
-    {
-      "baslik": "Borsa İstanbul sert düştü, dolar zirvede",
-      "ozet": "BIST 100 endeksi salıyı yüzde 1,44 kayıpla 10.938 puandan kapatırken dolar/TL gün içinde 51,47 ile son 52 haftanın en yüksek seviyesini gördü.",
-      "neden_onemli": "Yıl sonuna yaklaşırken yatırımcı iştahının zayıfladığına ve kurdaki kademeli yükselişin sürdüğüne işaret ediyor.",
+      "baslik": "Şimşek: İç talep birkaç çeyrek ılımlı kalacak",
+      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, iç talebin ve büyümenin önümüzdeki birkaç çeyrek boyunca ılımlı seyredeceğini söyledi.",
+      "neden_onemli": "Hükümetin 2027'de dezenflasyonu büyümenin önünde tutacağına işaret ediyor.",
       "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516"
+      "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-23-aralik-2026-3798558"
     },
     {
-      "baslik": "Merkez Bankası bugün enflasyon beklentilerini açıklıyor",
-      "ozet": "TCMB, aralık ayına ilişkin hanehalkı beklenti anketini ve sektörel enflasyon beklentilerini bugün yayımlayacak.",
-      "neden_onemli": "Asgari ücret kararının hemen ardından gelen veri, 2027 dezenflasyon hedefinin inandırıcılığı için kritik.",
-      "kaynak": "Anadolu Ajansı / Foreks",
-      "url": "https://www.foreks.com/haber/detay/6b2ae50d5623134edb2e0c14/AA/tr/gundem-ozeti-23-aralik-2026-23-12-26/"
+      "baslik": "Perakende güveni aralıkta sert düştü",
+      "ozet": "TÜİK verilerine göre güven endeksi aralıkta inşaat ve hizmet sektörlerinde yüzde 0,5 artarken perakende ticarette yüzde 4,8 geriledi.",
+      "neden_onemli": "Tüketici harcamalarındaki zayıflamanın yıl sonunda perakendeciler üzerinde baskı yarattığını gösteriyor.",
+      "kaynak": "Paraborsa / TÜİK",
+      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
+    },
+    {
+      "baslik": "Asgari ücret sonrası fahiş fiyat denetimleri sıklaştı",
+      "ozet": "Ticaret Bakanlığı ekipleri, 2027 asgari ücretinin açıklanmasının ardından ülke genelinde fahiş fiyat ve etiket denetimlerini yoğunlaştırdı.",
+      "neden_onemli": "Ücret artışının fiyatlara hızla yansımasını, yani ikinci tur enflasyon etkisini sınırlamayı amaçlıyor.",
+      "kaynak": "Paraborsa",
+      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
+    },
+    {
+      "baslik": "Aksa Jeneratör, Suudi Gulf Power'ın çoğunluğunu alıyor",
+      "ozet": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power şirketinin yüzde 51 hissesini satın almak için anlaşma imzaladı.",
+      "neden_onemli": "Türk enerji ekipmanı üreticilerinin Körfez pazarındaki varlığını büyütüyor.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1876,
-      "olay": "Osmanlı Devleti'nin ilk anayasası Kanun-i Esasi ilan edildi ve Birinci Meşrutiyet dönemi başladı."
+      "yil": 1814,
+      "olay": "ABD ile Birleşik Krallık arasındaki 1812 Savaşı'nı sona erdiren Gent Antlaşması, bugünkü Belçika'nın Gent kentinde imzalandı."
     },
     {
-      "yil": 1888,
-      "olay": "Ressam Vincent van Gogh, Arles'da Paul Gauguin'le yaşadığı tartışmanın ardından kendi kulağının bir parçasını kesti."
+      "yil": 1818,
+      "olay": "Dünyanın en bilinen Noel şarkılarından \"Stille Nacht\" (Sessiz Gece), Avusturya'nın Oberndorf kasabasındaki bir kilisede ilk kez seslendirildi."
     },
     {
-      "yil": 1947,
-      "olay": "Bell Laboratuvarları'nda transistör ilk kez çalışır hâlde gösterildi; bu buluş modern elektroniğin temelini attı."
+      "yil": 1968,
+      "olay": "Apollo 8 astronotları Ay yörüngesine giren ilk insanlar oldu ve Dünya'nın Ay ufkundan doğuşunu gösteren ünlü \"Earthrise\" fotoğrafını çekti."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Endonezce (Malay dünyası)",
-    "deyim": "Air beriak tanda tak dalam",
-    "anlam": "Dalgalanan su, derin olmadığını gösterir. Çok gürültü yapan ve kendini öne çıkaran kişi çoğu zaman az bilir; gerçek derinlik sessizdir.",
-    "kultur_notu": "Endonezya ve Malezya'da 'peribahasa' denen atasözleri okullarda öğretilir ve doğadan alınan imgelerle ahlaki dersler vermesiyle bilinir.",
-    "ornek": "Toplantıda en çok konuşan o oldu ama soru gelince susup kaldı; dalgalanan su derin olmaz derler."
+    "dil": "Norveççe",
+    "deyim": "Det finnes ikke dårlig vær, bare dårlige klær.",
+    "anlam": "Kötü hava diye bir şey yoktur, yalnızca uygun olmayan giysi vardır. Koşulları değiştiremesek de onlara nasıl hazırlandığımızı değiştirebiliriz.",
+    "kultur_notu": "Norveç'te 'friluftsliv' (açık havada yaşam) kültürünün özeti sayılan bu söz, çocukların karda yağmurda da dışarıda oynamasını savunan anne babaların ağzından sıkça duyulur.",
+    "ornek": "Yağmur yağıyor diye yürüyüşü iptal etmeyelim; kalın montunu ve botlarını giy, kötü hava yoktur, yanlış kıyafet vardır."
   },
   "bilim_kesif": {
-    "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı",
-    "ozet": "McGill Üniversitesi öncülüğündeki uluslararası bir ekip, mikroskobik kanallardan oluşan bir labirentte yüzen canlı bakterilerin her yol ayrımında farklı bir olası çözümü denediği deneysel bir biyobilgisayar geliştirdi. Bakteriler çoğaldıkça sistemin aynı anda tarayabildiği olasılık sayısı da artıyor; bu da geleneksel bilgisayarları zorlayan bazı matematik problemlerinin çok daha az kaynakla çözülebileceğini düşündürüyor.",
-    "kaynak": "HotHardware / ScienceDaily",
-    "url": "https://hothardware.com/news/scientists-build-living-computer-that-grows-its-own-processors"
+    "baslik": "Asgard arkeleri, karmaşık hücrelerin bir sırrını önceden taşıyordu",
+    "ozet": "UC San Diego araştırmacıları, karmaşık hücrelerin (ökaryotların) en yakın tek hücreli akrabası sayılan Asgard arkelerinde, yağ moleküllerini zarlar arasında taşıyan ve ökaryotlardaki taşıyıcılara çok benzeyen bir protein ailesi buldu. Bu bulgu, hücre içi taşıma yeteneğinin karmaşık hücrelerden önce ortaya çıktığını ve Asgard'ların iki yaşam dünyası arasında bir tür kayıp halka olduğunu düşündürüyor.",
+    "kaynak": "Phys.org",
+    "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W52",
@@ -103,8 +110,8 @@
     "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "Sessizlik",
-    "metin": "Bugün kendine küçük bir sessizlik payı ayır: telefonsuz bir çay, müziksiz bir yürüyüş, cevap vermeden önce alınan bir nefes. Sessizlik boşluk değil; içindeki sesin nihayet duyulabildiği yerdir. Bazen en net düşünceler, hiçbir şey söylemediğimiz anlarda gelir."
+    "tema": "Cömertlik",
+    "metin": "Cömertlik her zaman cüzdanla ölçülmez; birine ayırdığın acelesiz bir dakika, içtenlikle söylenmiş bir teşekkür, kimsenin fark etmediği bir iyiliği fark etmek de verilen hediyelerdir. Verdiğin şey küçük görünebilir ama karşındakinin gününde açtığı aralık büyüktür. Bugün karşılığını beklemeden bir şey ver; en çok sen zenginleşeceksin."
   },
-  "aksam_sorusu": "Bugün sessiz kaldığın bir anda aklına ne geldi?"
+  "aksam_sorusu": "Bugün kimin gününe küçük bir iyilik kattın, ya da kim seninkine kattı?"
 }
