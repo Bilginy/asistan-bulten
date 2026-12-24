@@ -25,7 +25,8 @@
     {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"},
     {"tarih": "2026-12-21", "dil": "Volofça (Senegal)", "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"},
     {"tarih": "2026-12-22", "dil": "Tamilce (Güney Hindistan, Sri Lanka)", "deyim": "யாதும் ஊரே யாவரும் கேளிர்"},
-    {"tarih": "2026-12-23", "dil": "Endonezce (Malay dünyası)", "deyim": "Air beriak tanda tak dalam"}
+    {"tarih": "2026-12-23", "dil": "Endonezce (Malay dünyası)", "deyim": "Air beriak tanda tak dalam"},
+    {"tarih": "2026-12-24", "dil": "Norveççe", "deyim": "Det finnes ikke dårlig vær, bare dårlige klær."}
   ],
   "kitaplar": [
     {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
@@ -60,6 +61,7 @@
     {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"},
     {"tarih": "2026-12-21", "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"},
     {"tarih": "2026-12-22", "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu"},
-    {"tarih": "2026-12-23", "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı"}
+    {"tarih": "2026-12-23", "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı"},
+    {"tarih": "2026-12-24", "baslik": "Asgard arkeleri, karmaşık hücrelerin bir sırrını önceden taşıyordu"}
   ]
 }
