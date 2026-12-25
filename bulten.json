@@ -1,106 +1,100 @@
 {
-  "tarih": "2026-12-24",
-  "olusturulma": "2026-12-24T07:40:00+03:00",
+  "tarih": "2026-12-25",
+  "olusturulma": "2026-12-25T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "Rusya, Noel ateşkesinden saatler önce Ukrayna'yı vurdu",
-      "ozet": "Rusya, 24-26 Aralık'ta başlaması kararlaştırılan Noel ateşkesinden saatler önce Kiev ve diğer büyük şehirlere füze ve insansız hava aracı saldırısı düzenledi; gece boyunca süren saldırılarda en az 14 kişi hayatını kaybetti.",
-      "neden_onemli": "Tatil ateşkeslerinin ve ABD aracılı barış sürecinin ne kadar kırılgan olduğunu gösteriyor.",
+      "baslik": "Trump, Çin'e çip kısıtlamasını imzalayacağını söyledi",
+      "ozet": "ABD Başkanı Trump, Kongre'nin oybirliğiyle geçirdiği ve Çin'in gelişmiş yapay zekâ çiplerine erişimini daraltan ihracat denetimi yasasını imzalayacağını açıkladı; Pekin ise karşı önlem alacağı uyarısını yineledi.",
+      "neden_onemli": "Yeni uzatılan ABD-Çin ticaret ateşkesini sarsabilir ve küresel yarı iletken tedarik zincirini etkileyebilir.",
       "kaynak": "Reuters / Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-23rd-060032157.html"
+      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-24th-170026575.html"
     },
     {
-      "baslik": "İsrail, Suriye ile diyaloğa yeşil ışık yaktı",
-      "ozet": "İsrail Başbakanı Gadi Eisenkot, Florida'da Trump ile yaptığı ilk yüz yüze görüşmenin ardından İsrail'in Suriye ile diyaloğu kabul ettiğini açıkladı; böylece donmuş durumdaki diplomatik kanal yeniden açılabilir.",
-      "neden_onemli": "Bölgede yeni bir cephenin soğutulması ve Gazze, Lübnan dosyalarında ilerleme ihtimalini artırıyor.",
-      "kaynak": "Reuters / Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-23rd-110016332.html"
+      "baslik": "ABD ile Çin ticaret ateşkesini altı ay uzattı",
+      "ozet": "ABD Hazine Bakanlığı, Trump ile Şi Cinping'in iki ülke arasındaki ticaret ateşkesini 10 Temmuz 2027'ye kadar uzatma konusunda anlaştığını duyurdu ve haber Wall Street'te endeksleri yükseltti.",
+      "neden_onemli": "Dünyanın en büyük iki ekonomisi arasında gümrük vergisi tırmanmasını en azından yaz ortasına kadar erteliyor.",
+      "kaynak": "Yahoo Finance / Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
     },
     {
-      "baslik": "ABD'nin Küba'ya yönelik askerî hazırlıkları hızlandı",
-      "ozet": "New York Times'ın haberine göre Trump yönetimi, Küba'nın insansız hava araçlarını hedef alabilecek olası askerî veya gizli saldırı planlarını hızlandırırken ABD kuvvetleri adaya yakın Karayipler'de tatbikat yapıyor.",
-      "neden_onemli": "Yakıt ablukası altındaki Küba'da insani krizi derinleştirebilir ve bölgede yeni bir çatışma riskini doğuruyor.",
-      "kaynak": "Havana Times (New York Times'a atıfla)",
-      "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026/"
+      "baslik": "BM'ye 65 yıl sonra ilk kez geçici genel sekreter",
+      "ozet": "BM Genel Kurulu, büyük güçlerin Guterres'in halefinde uzlaşamaması üzerine Güvenlik Konseyi'nin önerdiği Guyanalı Catherine Pollard'ı 1 Ocak-28 Şubat arasında görev yapacak geçici genel sekreter olarak alkışla onayladı.",
+      "neden_onemli": "Örgütü ilk kez bir kadın yönetecek, ancak liderlik krizi BM'nin diplomatik ağırlığını zayıflatıyor.",
+      "kaynak": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
     },
     {
-      "baslik": "Filipinler'de Sotto yeni devlet başkan yardımcısı oldu",
-      "ozet": "Filipinler Kongresi, azil mahkemesince görevden uzaklaştırılan Sara Duterte'nin yerine Devlet Başkanı Marcos'un aday gösterdiği kıdemli senatör Vicente Sotto'yu hızla onayladı.",
-      "neden_onemli": "Duterte ailesinin 2028 seçimlerine yönelik planlarını zayıflatarak ülkenin siyasi dengelerini yeniden şekillendiriyor.",
-      "kaynak": "AP / US News",
-      "url": "https://www.usnews.com/news/world"
-    },
-    {
-      "baslik": "Pakistan, Afganistan'a yeni hava saldırısı düzenledi",
-      "ozet": "Pakistan'ın Afganistan topraklarına düzenlediği son hava saldırısında çok sayıda kişinin öldüğü ve yaralandığı bildirildi; iki ülke aralık başından bu yana karşılıklı saldırılarla tırmanan bir sınır çatışması yaşıyor.",
-      "neden_onemli": "Nükleer güç Pakistan ile Taliban yönetimi arasındaki çatışma Güney ve Orta Asya'da istikrarı tehdit ediyor.",
-      "kaynak": "Morning Star",
-      "url": "https://morningstaronline.co.uk/article/world-brief-december-23"
+      "baslik": "Hafter, Libya'nın doğusunda komutayı oğluna devretti",
+      "ozet": "Doğu Libya'daki güçlerin 83 yaşındaki lideri Halife Hafter, silahlı kuvvetlerin komutasını oğlu Saddam Hafter'e bıraktığını açıkladı.",
+      "neden_onemli": "Bölünmüş Libya'da aile yönetimini pekiştiriyor ve ülkenin birleşme ile seçim süreçlerini daha da zorlaştırabilir.",
+      "kaynak": "Al-Monitor / Reuters",
+      "url": "https://www.al-monitor.com/originals/2026/12/saddam-haftar-take-over-libyas-eastern-military-chief-cementing-family-hold-power"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Hanehalkının enflasyon beklentisi yükseldi",
-      "ozet": "TCMB'nin aralık anketine göre hanehalkının 12 ay sonrası yıllık enflasyon beklentisi 0,13 puan artışla yüzde 43,37'ye çıktı; sektörel ankette piyasa katılımcılarının beklentisi de yükselirken reel sektörünki geriledi.",
-      "neden_onemli": "Asgari ücret artışının hemen ardından gelen veri, Merkez Bankası'nın faiz indirimlerinde ne kadar hızlı gidebileceğini etkileyecek.",
-      "kaynak": "Paraborsa / TCMB",
-      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
+      "baslik": "Kalkınma Yolu'nda inşaat ve finansman mutabakatı imzalandı",
+      "ozet": "Ulaştırma Bakanı Uraloğlu, Irak ile Kalkınma Yolu Projesi'nin inşaat ve finansman ayrıntılarını içeren mutabakat zaptını imzaladıklarını, anlaşmanın iki ülkenin meclis onayına sunulacağını ve Türk müteahhitlerin projede yer alması öngörüldüğünü açıkladı.",
+      "neden_onemli": "Basra Körfezi'ni Türkiye üzerinden Avrupa'ya bağlayacak ticaret koridorunu fikir aşamasından uygulamaya yaklaştırıyor.",
+      "kaynak": "Ticaret Gazetesi",
+      "url": "https://ticaretgazetesi.com.tr/2026/12/24/kalkinma-yolunda-tarihi-imza/"
     },
     {
-      "baslik": "Şimşek: İç talep birkaç çeyrek ılımlı kalacak",
-      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, iç talebin ve büyümenin önümüzdeki birkaç çeyrek boyunca ılımlı seyredeceğini söyledi.",
-      "neden_onemli": "Hükümetin 2027'de dezenflasyonu büyümenin önünde tutacağına işaret ediyor.",
-      "kaynak": "Bloomberg HT",
-      "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-23-aralik-2026-3798558"
+      "baslik": "KAAN'ın seri üretime esas prototipi ilk kez uçtu",
+      "ozet": "Milli Muharip Uçak KAAN'ın P1 prototipi Ankara'da ilk uçuşunu yaptı; TUSAŞ'a göre uçak 15 dakika havada kalarak 10 bin feet irtifaya ve 230 knot hıza ulaştı.",
+      "neden_onemli": "Beşinci nesil savaş uçağı programını test aşamasında ileri taşıyıp 2028-2029 hedeflenen teslimatlara yaklaştırıyor.",
+      "kaynak": "Ekonomim",
+      "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-savas-ucagi-prototip-ucagi-ilk-ucusunu-yapti-haberi-939668"
     },
     {
-      "baslik": "Perakende güveni aralıkta sert düştü",
-      "ozet": "TÜİK verilerine göre güven endeksi aralıkta inşaat ve hizmet sektörlerinde yüzde 0,5 artarken perakende ticarette yüzde 4,8 geriledi.",
-      "neden_onemli": "Tüketici harcamalarındaki zayıflamanın yıl sonunda perakendeciler üzerinde baskı yarattığını gösteriyor.",
-      "kaynak": "Paraborsa / TÜİK",
-      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
+      "baslik": "MSB: S-400'lerin sahipliğinden çıkma süreci başladı",
+      "ozet": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 sistemlerinin elden çıkarılması sürecini başlattığını açıklarken Reuters, sistemlerin Endonezya'ya fiziksel transferinin başlamak üzere olduğunu bildirdi.",
+      "neden_onemli": "Türkiye'nin F-35 programına dönüşü ve ABD yaptırımlarının kaldırılması için temel engeli ortadan kaldırabilir.",
+      "kaynak": "Medyascope",
+      "url": "https://medyascope.tv/2026/12/24/24-aralik-2026-gunun-en-onemli-haberleri/"
     },
     {
-      "baslik": "Asgari ücret sonrası fahiş fiyat denetimleri sıklaştı",
-      "ozet": "Ticaret Bakanlığı ekipleri, 2027 asgari ücretinin açıklanmasının ardından ülke genelinde fahiş fiyat ve etiket denetimlerini yoğunlaştırdı.",
-      "neden_onemli": "Ücret artışının fiyatlara hızla yansımasını, yani ikinci tur enflasyon etkisini sınırlamayı amaçlıyor.",
-      "kaynak": "Paraborsa",
-      "url": "https://www.paraborsa.net/i/ekonomi-ve-finans-haberleri-23-12-2026/"
-    },
-    {
-      "baslik": "Aksa Jeneratör, Suudi Gulf Power'ın çoğunluğunu alıyor",
-      "ozet": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power şirketinin yüzde 51 hissesini satın almak için anlaşma imzaladı.",
-      "neden_onemli": "Türk enerji ekipmanı üreticilerinin Körfez pazarındaki varlığını büyütüyor.",
+      "baslik": "Karadeniz gazında ikinci faz için son aşama",
+      "ozet": "Enerji Bakanı Bayraktar, Osman Gazi Yüzer Üretim Platformu'nda ilk gazın yılbaşından önce yakılacağını ve Karadeniz'deki yıllık üretimin 3,5 milyar metreküpten 7,5 milyar metreküpe çıkarılacağını söyledi.",
+      "neden_onemli": "Yerli gazla karşılanan hane sayısını iki katına çıkararak enerji ithalat faturasını ve cari açık baskısını hafifletebilir.",
       "kaynak": "Anadolu Ajansı",
-      "url": "https://aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674"
+      "url": "https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894"
+    },
+    {
+      "baslik": "Gıda denetimlerinde 2,4 milyar liralık ceza",
+      "ozet": "Tarım ve Orman Bakanlığı, 2026 yılı gıda denetimlerinde usulsüzlük tespit edilen işletmelere toplam 2,4 milyar lira idari para cezası uygulandığını açıkladı.",
+      "neden_onemli": "Yılbaşı öncesi artan tüketimde gıda güvenliği ve tüketici güvenine yönelik denetimlerin boyutunu gösteriyor.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1814,
-      "olay": "ABD ile Birleşik Krallık arasındaki 1812 Savaşı'nı sona erdiren Gent Antlaşması, bugünkü Belçika'nın Gent kentinde imzalandı."
+      "yil": 800,
+      "olay": "Frank Kralı Şarlman, Roma'daki Aziz Petrus Bazilikası'nda Papa III. Leo tarafından imparator olarak taç giydirildi."
     },
     {
-      "yil": 1818,
-      "olay": "Dünyanın en bilinen Noel şarkılarından \"Stille Nacht\" (Sessiz Gece), Avusturya'nın Oberndorf kasabasındaki bir kilisede ilk kez seslendirildi."
+      "yil": 1642,
+      "olay": "Modern fiziğin kurucularından Isaac Newton, o dönem İngiltere'de kullanılan Jülyen takvimine göre 25 Aralık'ta Woolsthorpe'ta dünyaya geldi."
     },
     {
-      "yil": 1968,
-      "olay": "Apollo 8 astronotları Ay yörüngesine giren ilk insanlar oldu ve Dünya'nın Ay ufkundan doğuşunu gösteren ünlü \"Earthrise\" fotoğrafını çekti."
+      "yil": 1973,
+      "olay": "Kurtuluş Savaşı komutanlarından, Lozan'da Türk heyetine başkanlık eden ve ikinci cumhurbaşkanı olan İsmet İnönü Ankara'da hayatını kaybetti."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Norveççe",
-    "deyim": "Det finnes ikke dårlig vær, bare dårlige klær.",
-    "anlam": "Kötü hava diye bir şey yoktur, yalnızca uygun olmayan giysi vardır. Koşulları değiştiremesek de onlara nasıl hazırlandığımızı değiştirebiliriz.",
-    "kultur_notu": "Norveç'te 'friluftsliv' (açık havada yaşam) kültürünün özeti sayılan bu söz, çocukların karda yağmurda da dışarıda oynamasını savunan anne babaların ağzından sıkça duyulur.",
-    "ornek": "Yağmur yağıyor diye yürüyüşü iptal etmeyelim; kalın montunu ve botlarını giy, kötü hava yoktur, yanlış kıyafet vardır."
+    "dil": "İbranice",
+    "deyim": "גם זה יעבור",
+    "okunus": "Gam ze ya'avor",
+    "anlam": "Bu da geçecek. İyi ya da kötü, hiçbir durum sonsuza dek sürmez; zor anlarda umut, iyi anlarda alçakgönüllülük öğütler.",
+    "kultur_notu": "Yahudi folklorunda bu sözün Kral Süleyman'ın yüzüğüne kazındığı anlatılır; benzer bir hikâye Fars ve Doğu edebiyatında da dolaşır.",
+    "ornek": "Sınav haftası bitmek bilmiyor gibi geliyordu ama annem gülümseyip 'bu da geçecek' dedi; gerçekten de geçti."
   },
   "bilim_kesif": {
-    "baslik": "Asgard arkeleri, karmaşık hücrelerin bir sırrını önceden taşıyordu",
-    "ozet": "UC San Diego araştırmacıları, karmaşık hücrelerin (ökaryotların) en yakın tek hücreli akrabası sayılan Asgard arkelerinde, yağ moleküllerini zarlar arasında taşıyan ve ökaryotlardaki taşıyıcılara çok benzeyen bir protein ailesi buldu. Bu bulgu, hücre içi taşıma yeteneğinin karmaşık hücrelerden önce ortaya çıktığını ve Asgard'ların iki yaşam dünyası arasında bir tür kayıp halka olduğunu düşündürüyor.",
-    "kaynak": "Phys.org",
-    "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html"
+    "baslik": "Havadaki karbondioksitten geri dönüştürülebilir plastik üretildi",
+    "ozet": "Japonya'daki RIKEN ve Tokyo Üniversitesi araştırmacıları, oda sıcaklığında ve katalizör kullanmadan havadaki seyreltik CO₂'yi yakalayıp darbe aldıkça sertleşen, geri dönüştürülebilir bir plastiğe dönüştüren bir yöntem geliştirdi. Science dergisinde yayımlanan çalışma, kimyacıların yarım asırlık hedefine ulaşarak fosil yakıt kökenli plastiklere iklim dostu bir alternatif sunuyor; ancak yöntemin sanayi ölçeğinde işe yarayıp yaramayacağı henüz belli değil.",
+    "kaynak": "EurekAlert! / RIKEN",
+    "url": "https://www.eurekalert.org/news-releases/1155575"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W52",
@@ -110,8 +104,8 @@
     "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "Cömertlik",
-    "metin": "Cömertlik her zaman cüzdanla ölçülmez; birine ayırdığın acelesiz bir dakika, içtenlikle söylenmiş bir teşekkür, kimsenin fark etmediği bir iyiliği fark etmek de verilen hediyelerdir. Verdiğin şey küçük görünebilir ama karşındakinin gününde açtığı aralık büyüktür. Bugün karşılığını beklemeden bir şey ver; en çok sen zenginleşeceksin."
+    "tema": "Dinlenme",
+    "metin": "Toprak da kışın nadasa bırakılır; dışarıdan bakınca hiçbir şey olmuyor gibidir ama bahar o sessizlikte hazırlanır. Dinlenmek, yoldan çıkmak değil, yola devam edebilmenin bir parçasıdır. Bugün kendine suçluluk duymadan biraz boşluk bırak; yeniden filizlenecek olan sensin."
   },
-  "aksam_sorusu": "Bugün kimin gününe küçük bir iyilik kattın, ya da kim seninkine kattı?"
+  "aksam_sorusu": "Bugün seni gerçekten dinlendiren, içini hafifleten küçük an hangisiydi?"
 }
