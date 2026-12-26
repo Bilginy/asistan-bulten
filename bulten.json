@@ -1,100 +1,99 @@
 {
-  "tarih": "2026-12-25",
-  "olusturulma": "2026-12-25T07:30:00+03:00",
+  "tarih": "2026-12-26",
+  "olusturulma": "2026-12-26T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "Trump, Çin'e çip kısıtlamasını imzalayacağını söyledi",
-      "ozet": "ABD Başkanı Trump, Kongre'nin oybirliğiyle geçirdiği ve Çin'in gelişmiş yapay zekâ çiplerine erişimini daraltan ihracat denetimi yasasını imzalayacağını açıkladı; Pekin ise karşı önlem alacağı uyarısını yineledi.",
-      "neden_onemli": "Yeni uzatılan ABD-Çin ticaret ateşkesini sarsabilir ve küresel yarı iletken tedarik zincirini etkileyebilir.",
-      "kaynak": "Reuters / Yahoo News",
-      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-24th-170026575.html"
+      "baslik": "Finlandiya: Düşürülen cisim büyük olasılıkla Rus seyir füzesi",
+      "ozet": "Cumhurbaşkanı Stubb, Finlandiya hava kuvvetlerinin 23 Aralık'ta orta Finlandiya üzerinde düşürdüğü cismin patlayıcı taşıyan bir Rus Kh-101 seyir füzesi olduğunun çok yüksek ihtimal taşıdığını açıkladı; Helsinki Rus büyükelçiyi bakanlığa çağırdı, NATO ve AB olayı kınadı.",
+      "neden_onemli": "Ukrayna savaşının NATO topraklarına taşma riskini somutlaştırıyor ve Rusya-Avrupa gerilimini tırmandırıyor.",
+      "kaynak": "The Washington Post / AP",
+      "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
     },
     {
-      "baslik": "ABD ile Çin ticaret ateşkesini altı ay uzattı",
-      "ozet": "ABD Hazine Bakanlığı, Trump ile Şi Cinping'in iki ülke arasındaki ticaret ateşkesini 10 Temmuz 2027'ye kadar uzatma konusunda anlaştığını duyurdu ve haber Wall Street'te endeksleri yükseltti.",
-      "neden_onemli": "Dünyanın en büyük iki ekonomisi arasında gümrük vergisi tırmanmasını en azından yaz ortasına kadar erteliyor.",
-      "kaynak": "Yahoo Finance / Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+      "baslik": "Noel ateşkesi biter bitmez Kiev'e füze saldırısı",
+      "ozet": "ABD arabuluculuğuyla başlayan 48 saatlik Noel ateşkesi süresince taraflar birbirini ihlalle suçlarken, Kiev Belediye Başkanı Kliçko ateşkesin 26 Aralık gece yarısı sona ermesinin hemen ardından kente füzelerin düştüğünü bildirdi; Moskova Kiev'in ateşkesi uzatma çağrısını reddetti.",
+      "neden_onemli": "Yılbaşı ve Ortodoks Noeli için planlanan diğer iki ateşkesin ve barış görüşmelerinin akıbetini belirsizleştiriyor.",
+      "kaynak": "Reuters (Devdiscourse)",
+      "url": "https://www.devdiscourse.com/article/international/4025928-reuters-world-news-summary"
     },
     {
-      "baslik": "BM'ye 65 yıl sonra ilk kez geçici genel sekreter",
-      "ozet": "BM Genel Kurulu, büyük güçlerin Guterres'in halefinde uzlaşamaması üzerine Güvenlik Konseyi'nin önerdiği Guyanalı Catherine Pollard'ı 1 Ocak-28 Şubat arasında görev yapacak geçici genel sekreter olarak alkışla onayladı.",
-      "neden_onemli": "Örgütü ilk kez bir kadın yönetecek, ancak liderlik krizi BM'nin diplomatik ağırlığını zayıflatıyor.",
-      "kaynak": "Al Jazeera",
-      "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+      "baslik": "İran, Avustralya Donanması'nı terör örgütü ilan etti",
+      "ozet": "İran Dışişleri Bakanlığı, Avustralya'nın Devrim Muhafızları'nı terörün devlet destekçisi olarak listelemesine misilleme olarak Avustralya Kraliyet Donanması'nı terör örgütü saydığını duyurdu.",
+      "neden_onemli": "Batılı ülkelerle karşılıklı terör listeleme döngüsünü genişletiyor ve Körfez'deki deniz güvenliği diplomasisini zorlaştırıyor.",
+      "kaynak": "Arab News / Reuters",
+      "url": "https://www.arabnews.com/middle-east/iran-designates-the-australian-navy-as-a-terrorist-organization-3017753"
     },
     {
-      "baslik": "Hafter, Libya'nın doğusunda komutayı oğluna devretti",
-      "ozet": "Doğu Libya'daki güçlerin 83 yaşındaki lideri Halife Hafter, silahlı kuvvetlerin komutasını oğlu Saddam Hafter'e bıraktığını açıkladı.",
-      "neden_onemli": "Bölünmüş Libya'da aile yönetimini pekiştiriyor ve ülkenin birleşme ile seçim süreçlerini daha da zorlaştırabilir.",
-      "kaynak": "Al-Monitor / Reuters",
-      "url": "https://www.al-monitor.com/originals/2026/12/saddam-haftar-take-over-libyas-eastern-military-chief-cementing-family-hold-power"
+      "baslik": "Kataib Hizbullah, Kuveyt'teki ABD üssünü vurduğunu öne sürdü",
+      "ozet": "İran destekli Iraklı milis grup Kataib Hizbullah, Perşembe günü Kuveyt'teki bir ABD üssüne saldırı düzenlediğini açıkladı; iddia, son haftalarda Kuveyt'teki ABD mevzilerine yönelik İran kaynaklı saldırıların ardından geldi.",
+      "neden_onemli": "ABD-İran cephesindeki gerilimin Körfez'e yayıldığını gösteriyor; petrol ve bölgesel güvenlik risklerini artırıyor.",
+      "kaynak": "Reuters (Devdiscourse) / Anadolu Ajansı",
+      "url": "https://aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+    },
+    {
+      "baslik": "Sudan ordusu ile HDK, Etiyopya sınırında çatıştı",
+      "ozet": "Sudan ordusu ile Hızlı Destek Kuvvetleri, Etiyopya sınırındaki Gallabat (El-Kallabat) geçişi yakınında çatıştı; Hartum'un Etiyopya'yı HDK'yı desteklemekle suçladığı ve sınırın bir bölümünü kapattığı bir dönemde iki taraf da üstünlük iddia etti.",
+      "neden_onemli": "Sudan iç savaşının Sudan-Etiyopya arasında bölgesel bir krize dönüşme riskini büyütüyor.",
+      "kaynak": "Reuters (Devdiscourse) / Ahram Online",
+      "url": "https://english.ahram.org.eg/News/586567.aspx"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Kalkınma Yolu'nda inşaat ve finansman mutabakatı imzalandı",
-      "ozet": "Ulaştırma Bakanı Uraloğlu, Irak ile Kalkınma Yolu Projesi'nin inşaat ve finansman ayrıntılarını içeren mutabakat zaptını imzaladıklarını, anlaşmanın iki ülkenin meclis onayına sunulacağını ve Türk müteahhitlerin projede yer alması öngörüldüğünü açıkladı.",
-      "neden_onemli": "Basra Körfezi'ni Türkiye üzerinden Avrupa'ya bağlayacak ticaret koridorunu fikir aşamasından uygulamaya yaklaştırıyor.",
-      "kaynak": "Ticaret Gazetesi",
-      "url": "https://ticaretgazetesi.com.tr/2026/12/24/kalkinma-yolunda-tarihi-imza/"
+      "baslik": "BDDK, kullanılmayan kart limitlerinin düşürülmesinden vazgeçti",
+      "ozet": "BDDK, Ocak 2026 kararındaki mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri kaldırdı; bunun yerine Basel III kapsamında bu limitlere yüzde 10 kredi dönüşüm oranı uygulanacak, bankalara gelir teyidi altyapısı için 1 Temmuz 2027'ye kadar süre verildi.",
+      "neden_onemli": "Milyonlarca kart kullanıcısını ve bankaların sermaye planlamasını doğrudan etkiliyor.",
+      "kaynak": "Karar",
+      "url": "https://www.karar.com/ekonomi-haberleri/bddkdan-kredi-karti-limitlerine-iliskin-yeni-karar-limit-dusurme-2092380"
     },
     {
-      "baslik": "KAAN'ın seri üretime esas prototipi ilk kez uçtu",
-      "ozet": "Milli Muharip Uçak KAAN'ın P1 prototipi Ankara'da ilk uçuşunu yaptı; TUSAŞ'a göre uçak 15 dakika havada kalarak 10 bin feet irtifaya ve 230 knot hıza ulaştı.",
-      "neden_onemli": "Beşinci nesil savaş uçağı programını test aşamasında ileri taşıyıp 2028-2029 hedeflenen teslimatlara yaklaştırıyor.",
-      "kaynak": "Ekonomim",
-      "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-savas-ucagi-prototip-ucagi-ilk-ucusunu-yapti-haberi-939668"
+      "baslik": "2027 asgari ücret kararı Resmi Gazete'de",
+      "ozet": "Asgari Ücret Tespit Komisyonu kararı 25 Aralık tarihli Resmi Gazete'de yayımlandı; 1 Ocak 2027'den itibaren net asgari ücret yaklaşık yüzde 30 artışla 36.521,10 TL, brüt ücret 42.966 TL olacak.",
+      "neden_onemli": "Milyonlarca çalışanın geliri, işveren maliyetleri ve 2027 enflasyon görünümü açısından belirleyici.",
+      "kaynak": "Telgraf / Resmi Gazete",
+      "url": "https://telgraf.net/haber/29394250/25-aralik-2026-tarihli-devletin-yeni-kararlari-resmi-gazetede"
     },
     {
-      "baslik": "MSB: S-400'lerin sahipliğinden çıkma süreci başladı",
-      "ozet": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 sistemlerinin elden çıkarılması sürecini başlattığını açıklarken Reuters, sistemlerin Endonezya'ya fiziksel transferinin başlamak üzere olduğunu bildirdi.",
-      "neden_onemli": "Türkiye'nin F-35 programına dönüşü ve ABD yaptırımlarının kaldırılması için temel engeli ortadan kaldırabilir.",
-      "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/24/24-aralik-2026-gunun-en-onemli-haberleri/"
+      "baslik": "Yabancı ziyaretçi sayısı kasımda yüzde 3,5 geriledi",
+      "ozet": "Kültür ve Turizm Bakanlığı verilerine göre Türkiye'ye kasımda gelen yabancı ziyaretçi sayısı yıllık yüzde 3,52 azalarak 2,7 milyona indi ve ocak-kasım dönemindeki toplam yüzde 2,05 düşüşle 49 milyon civarında kaldı.",
+      "neden_onemli": "Turizm gelirlerinin cari dengeye katkısına dair yavaşlama sinyali veriyor.",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/yabanci-ziyaretci-sayisi-kasim-da-yuzde-3-5-azaldi-3798823"
     },
     {
-      "baslik": "Karadeniz gazında ikinci faz için son aşama",
-      "ozet": "Enerji Bakanı Bayraktar, Osman Gazi Yüzer Üretim Platformu'nda ilk gazın yılbaşından önce yakılacağını ve Karadeniz'deki yıllık üretimin 3,5 milyar metreküpten 7,5 milyar metreküpe çıkarılacağını söyledi.",
-      "neden_onemli": "Yerli gazla karşılanan hane sayısını iki katına çıkararak enerji ithalat faturasını ve cari açık baskısını hafifletebilir.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894"
-    },
-    {
-      "baslik": "Gıda denetimlerinde 2,4 milyar liralık ceza",
-      "ozet": "Tarım ve Orman Bakanlığı, 2026 yılı gıda denetimlerinde usulsüzlük tespit edilen işletmelere toplam 2,4 milyar lira idari para cezası uygulandığını açıkladı.",
-      "neden_onemli": "Yılbaşı öncesi artan tüketimde gıda güvenliği ve tüketici güvenine yönelik denetimlerin boyutunu gösteriyor.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016"
+      "baslik": "YASED: 'Made in EU'dan dışlanmak AB'ye de pahalıya patlar",
+      "ozet": "Uluslararası Yatırımcılar Derneği Başkanı Orhonoğlu, AB'nin Sanayi Hızlandırma Tüzüğü'nde Türkiye'nin kapsam dışı bırakılmasının AB otomotiv sektöründe 250 bin kişilik istihdamı ve 21 milyar euroluk ihracatı riske atabileceğini söyledi.",
+      "neden_onemli": "Gümrük Birliği'ne dayalı Türkiye-AB üretim entegrasyonunun geleceğine ilişkin tartışmayı keskinleştiriyor.",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 800,
-      "olay": "Frank Kralı Şarlman, Roma'daki Aziz Petrus Bazilikası'nda Papa III. Leo tarafından imparator olarak taç giydirildi."
+      "yil": 1805,
+      "olay": "Austerlitz zaferinin ardından Avusturya ile Napolyon Fransası arasında Pressburg Barışı imzalandı; Avusturya geniş topraklarını yitirdi."
     },
     {
-      "yil": 1642,
-      "olay": "Modern fiziğin kurucularından Isaac Newton, o dönem İngiltere'de kullanılan Jülyen takvimine göre 25 Aralık'ta Woolsthorpe'ta dünyaya geldi."
+      "yil": 1991,
+      "olay": "SSCB Yüksek Sovyeti, Sovyetler Birliği'nin varlığına resmen son veren bildiriyi kabul etti; böylece Soğuk Savaş dönemi fiilen kapandı."
     },
     {
-      "yil": 1973,
-      "olay": "Kurtuluş Savaşı komutanlarından, Lozan'da Türk heyetine başkanlık eden ve ikinci cumhurbaşkanı olan İsmet İnönü Ankara'da hayatını kaybetti."
+      "yil": 2004,
+      "olay": "Sumatra açıklarındaki 9,1 büyüklüğündeki deprem Hint Okyanusu'nda dev tsunamiye yol açtı; 14 ülkede yaklaşık 230 bin kişi hayatını kaybetti."
     }
   ],
   "gunun_deyimi": {
-    "dil": "İbranice",
-    "deyim": "גם זה יעבור",
-    "okunus": "Gam ze ya'avor",
-    "anlam": "Bu da geçecek. İyi ya da kötü, hiçbir durum sonsuza dek sürmez; zor anlarda umut, iyi anlarda alçakgönüllülük öğütler.",
-    "kultur_notu": "Yahudi folklorunda bu sözün Kral Süleyman'ın yüzüğüne kazındığı anlatılır; benzer bir hikâye Fars ve Doğu edebiyatında da dolaşır.",
-    "ornek": "Sınav haftası bitmek bilmiyor gibi geliyordu ama annem gülümseyip 'bu da geçecek' dedi; gerçekten de geçti."
+    "dil": "Macarca",
+    "deyim": "Lassan járj, tovább érsz.",
+    "anlam": "Yavaş yürü, daha uzağa varırsın. Acele etmeden, temkinli ve istikrarlı ilerleyen kişi hedefine daha emin ulaşır.",
+    "kultur_notu": "Macarlar bu sözü hem trafikte hem de hayatın telaşlı anlarında birbirlerine sıkça hatırlatır; Türkçedeki 'Acele işe şeytan karışır' sözünün akrabası sayılabilir.",
+    "ornek": "Yeni işe başladığı ilk hafta her şeyi bir anda öğrenmeye çalışan kardeşime 'Lassan járj, tovább érsz' dedim; adım adım gitmesini önerdim."
   },
   "bilim_kesif": {
-    "baslik": "Havadaki karbondioksitten geri dönüştürülebilir plastik üretildi",
-    "ozet": "Japonya'daki RIKEN ve Tokyo Üniversitesi araştırmacıları, oda sıcaklığında ve katalizör kullanmadan havadaki seyreltik CO₂'yi yakalayıp darbe aldıkça sertleşen, geri dönüştürülebilir bir plastiğe dönüştüren bir yöntem geliştirdi. Science dergisinde yayımlanan çalışma, kimyacıların yarım asırlık hedefine ulaşarak fosil yakıt kökenli plastiklere iklim dostu bir alternatif sunuyor; ancak yöntemin sanayi ölçeğinde işe yarayıp yaramayacağı henüz belli değil.",
-    "kaynak": "EurekAlert! / RIKEN",
-    "url": "https://www.eurekalert.org/news-releases/1155575"
+    "baslik": "Balsa ağacından alüminyum kadar güçlü, şeffaf bir malzeme üretildi",
+    "ozet": "İsveç'teki Linköping Üniversitesi araştırmacıları, balsa ağacından lignin ve hemiselülozu kimyasal banyolarla uzaklaştırıp kalan selülozu işleyerek, mekanik sıkıştırma gerektirmeden şeffaf, esnek ve yoğunluğuna oranla alüminyuma denk çekme dayanımına sahip bir film elde etti. Advanced Functional Materials'ta yayımlanan çalışma, bazı plastiklere ve yapı malzemelerine sürdürülebilir bir alternatif vaat ediyor; ancak yöntemin sadeleştirilip sanayi ölçeğine taşınması gerekiyor.",
+    "kaynak": "ScienceDaily / Linköping Üniversitesi",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W52",
@@ -104,8 +103,8 @@
     "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Toprak da kışın nadasa bırakılır; dışarıdan bakınca hiçbir şey olmuyor gibidir ama bahar o sessizlikte hazırlanır. Dinlenmek, yoldan çıkmak değil, yola devam edebilmenin bir parçasıdır. Bugün kendine suçluluk duymadan biraz boşluk bırak; yeniden filizlenecek olan sensin."
+    "tema": "Şükran",
+    "metin": "Yıl biterken insan çoğu zaman yapamadıklarını sayar; oysa seni bugüne taşıyan sayısız küçük iyilik de bir defter tutmayı hak ediyor. Bir dostun zamanında gelen mesajı, sıcak bir çorba, sabahları pencereden süzülen ışık... Bugün bunlardan üçünü hatırla; eksiklerin listesi kısalmaz belki ama kalbin genişler."
   },
-  "aksam_sorusu": "Bugün seni gerçekten dinlendiren, içini hafifleten küçük an hangisiydi?"
+  "aksam_sorusu": "Bu yıl sana, belki farkında bile olmadan, iyilik eden biri kimdi ve ona ne söylemek isterdin?"
 }
