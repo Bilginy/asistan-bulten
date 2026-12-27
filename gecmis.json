@@ -1,71 +1,303 @@
 {
   "deyimler": [
-    {"tarih": "2026-11-28", "dil": "Svahili", "deyim": "Haba na haba hujaza kibaba"},
-    {"tarih": "2026-11-29", "dil": "Japonca", "deyim": "七転び八起き"},
-    {"tarih": "2026-11-30", "dil": "Fince", "deyim": "Ei oppi ojaan kaada"},
-    {"tarih": "2026-12-01", "dil": "Maorice", "deyim": "He aha te mea nui o te ao? He tangata, he tangata, he tangata."},
-    {"tarih": "2026-12-02", "dil": "İspanyolca (Latin Amerika)", "deyim": "Camarón que se duerme se lo lleva la corriente."},
-    {"tarih": "2026-12-03", "dil": "Korece", "deyim": "가는 말이 고와야 오는 말이 곱다"},
-    {"tarih": "2026-12-04", "dil": "Arapça", "deyim": "الصبر مفتاح الفرج"},
-    {"tarih": "2026-12-05", "dil": "Zuluca", "deyim": "Umuntu ngumuntu ngabantu"},
-    {"tarih": "2026-12-06", "dil": "Vietnamca", "deyim": "Uống nước nhớ nguồn"},
-    {"tarih": "2026-12-07", "dil": "Hintçe", "deyim": "जैसा देश वैसा भेष"},
-    {"tarih": "2026-12-08", "dil": "Farsça", "deyim": "هر که بامش بیش، برفش بیشتر"},
-    {"tarih": "2026-12-09", "dil": "İzlandaca", "deyim": "Sjaldan er ein báran stök"},
-    {"tarih": "2026-12-10", "dil": "Amharca", "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"},
-    {"tarih": "2026-12-11", "dil": "Havaiice", "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."},
-    {"tarih": "2026-12-12", "dil": "Tayca", "deyim": "น้ำขึ้นให้รีบตัก"},
-    {"tarih": "2026-12-13", "dil": "Keçuva (Quechua)", "deyim": "Ama suwa, ama llulla, ama qhilla"},
-    {"tarih": "2026-12-14", "dil": "Tagalogca (Filipinler)", "deyim": "Kapag may tiyaga, may nilaga."},
-    {"tarih": "2026-12-15", "dil": "Yorubaca (Nijerya)", "deyim": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀-ọ́ bá sọnù, òwe la fi ńwá a."},
-    {"tarih": "2026-12-16", "dil": "Gürcüce", "deyim": "თაგვმა თხარა, თხარა, კატა გამოთხარაო"},
-    {"tarih": "2026-12-17", "dil": "Moğolca", "deyim": "Дусал дуслыг хураавал далай"},
-    {"tarih": "2026-12-18", "dil": "Haiti Kreyolu", "deyim": "Dèyè mòn, gen mòn"},
-    {"tarih": "2026-12-19", "dil": "Galce (Galler)", "deyim": "Dyfal donc a dyr y garreg"},
-    {"tarih": "2026-12-20", "dil": "Kazakça", "deyim": "Құтты қонақ келсе, қой егіз табады"},
-    {"tarih": "2026-12-21", "dil": "Volofça (Senegal)", "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"},
-    {"tarih": "2026-12-22", "dil": "Tamilce (Güney Hindistan, Sri Lanka)", "deyim": "யாதும் ஊரே யாவரும் கேளிர்"},
-    {"tarih": "2026-12-23", "dil": "Endonezce (Malay dünyası)", "deyim": "Air beriak tanda tak dalam"},
-    {"tarih": "2026-12-24", "dil": "Norveççe", "deyim": "Det finnes ikke dårlig vær, bare dårlige klær."},
-    {"tarih": "2026-12-25", "dil": "İbranice", "deyim": "גם זה יעבור"},
-    {"tarih": "2026-12-26", "dil": "Macarca", "deyim": "Lassan járj, tovább érsz."}
+    {
+      "tarih": "2026-11-28",
+      "dil": "Svahili",
+      "deyim": "Haba na haba hujaza kibaba"
+    },
+    {
+      "tarih": "2026-11-29",
+      "dil": "Japonca",
+      "deyim": "七転び八起き"
+    },
+    {
+      "tarih": "2026-11-30",
+      "dil": "Fince",
+      "deyim": "Ei oppi ojaan kaada"
+    },
+    {
+      "tarih": "2026-12-01",
+      "dil": "Maorice",
+      "deyim": "He aha te mea nui o te ao? He tangata, he tangata, he tangata."
+    },
+    {
+      "tarih": "2026-12-02",
+      "dil": "İspanyolca (Latin Amerika)",
+      "deyim": "Camarón que se duerme se lo lleva la corriente."
+    },
+    {
+      "tarih": "2026-12-03",
+      "dil": "Korece",
+      "deyim": "가는 말이 고와야 오는 말이 곱다"
+    },
+    {
+      "tarih": "2026-12-04",
+      "dil": "Arapça",
+      "deyim": "الصبر مفتاح الفرج"
+    },
+    {
+      "tarih": "2026-12-05",
+      "dil": "Zuluca",
+      "deyim": "Umuntu ngumuntu ngabantu"
+    },
+    {
+      "tarih": "2026-12-06",
+      "dil": "Vietnamca",
+      "deyim": "Uống nước nhớ nguồn"
+    },
+    {
+      "tarih": "2026-12-07",
+      "dil": "Hintçe",
+      "deyim": "जैसा देश वैसा भेष"
+    },
+    {
+      "tarih": "2026-12-08",
+      "dil": "Farsça",
+      "deyim": "هر که بامش بیش، برفش بیشتر"
+    },
+    {
+      "tarih": "2026-12-09",
+      "dil": "İzlandaca",
+      "deyim": "Sjaldan er ein báran stök"
+    },
+    {
+      "tarih": "2026-12-10",
+      "dil": "Amharca",
+      "deyim": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል"
+    },
+    {
+      "tarih": "2026-12-11",
+      "dil": "Havaiice",
+      "deyim": "ʻAʻohe pau ka ʻike i ka hālau hoʻokahi."
+    },
+    {
+      "tarih": "2026-12-12",
+      "dil": "Tayca",
+      "deyim": "น้ำขึ้นให้รีบตัก"
+    },
+    {
+      "tarih": "2026-12-13",
+      "dil": "Keçuva (Quechua)",
+      "deyim": "Ama suwa, ama llulla, ama qhilla"
+    },
+    {
+      "tarih": "2026-12-14",
+      "dil": "Tagalogca (Filipinler)",
+      "deyim": "Kapag may tiyaga, may nilaga."
+    },
+    {
+      "tarih": "2026-12-15",
+      "dil": "Yorubaca (Nijerya)",
+      "deyim": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀-ọ́ bá sọnù, òwe la fi ńwá a."
+    },
+    {
+      "tarih": "2026-12-16",
+      "dil": "Gürcüce",
+      "deyim": "თაგვმა თხარა, თხარა, კატა გამოთხარაო"
+    },
+    {
+      "tarih": "2026-12-17",
+      "dil": "Moğolca",
+      "deyim": "Дусал дуслыг хураавал далай"
+    },
+    {
+      "tarih": "2026-12-18",
+      "dil": "Haiti Kreyolu",
+      "deyim": "Dèyè mòn, gen mòn"
+    },
+    {
+      "tarih": "2026-12-19",
+      "dil": "Galce (Galler)",
+      "deyim": "Dyfal donc a dyr y garreg"
+    },
+    {
+      "tarih": "2026-12-20",
+      "dil": "Kazakça",
+      "deyim": "Құтты қонақ келсе, қой егіз табады"
+    },
+    {
+      "tarih": "2026-12-21",
+      "dil": "Volofça (Senegal)",
+      "deyim": "Ndànk-ndànk ay jàpp golo cib ñaay"
+    },
+    {
+      "tarih": "2026-12-22",
+      "dil": "Tamilce (Güney Hindistan, Sri Lanka)",
+      "deyim": "யாதும் ஊரே யாவரும் கேளிர்"
+    },
+    {
+      "tarih": "2026-12-23",
+      "dil": "Endonezce (Malay dünyası)",
+      "deyim": "Air beriak tanda tak dalam"
+    },
+    {
+      "tarih": "2026-12-24",
+      "dil": "Norveççe",
+      "deyim": "Det finnes ikke dårlig vær, bare dårlige klær."
+    },
+    {
+      "tarih": "2026-12-25",
+      "dil": "İbranice",
+      "deyim": "גם זה יעבור"
+    },
+    {
+      "tarih": "2026-12-26",
+      "dil": "Macarca",
+      "deyim": "Lassan járj, tovább érsz."
+    },
+    {
+      "tarih": "2026-12-27",
+      "dil": "Portekizce (Brezilya)",
+      "deyim": "Quem não tem cão, caça com gato."
+    }
   ],
   "kitaplar": [
-    {"hafta": "2026-W48", "baslik": "Kürk Mantolu Madonna", "yazar": "Sabahattin Ali"},
-    {"hafta": "2026-W49", "baslik": "Denemeler", "yazar": "Michel de Montaigne"},
-    {"hafta": "2026-W50", "baslik": "Dünün Dünyası", "yazar": "Stefan Zweig"},
-    {"hafta": "2026-W51", "baslik": "Kozmos", "yazar": "Carl Sagan"},
-    {"hafta": "2026-W52", "baslik": "Memleketimden İnsan Manzaraları", "yazar": "Nâzım Hikmet"}
+    {
+      "hafta": "2026-W48",
+      "baslik": "Kürk Mantolu Madonna",
+      "yazar": "Sabahattin Ali"
+    },
+    {
+      "hafta": "2026-W49",
+      "baslik": "Denemeler",
+      "yazar": "Michel de Montaigne"
+    },
+    {
+      "hafta": "2026-W50",
+      "baslik": "Dünün Dünyası",
+      "yazar": "Stefan Zweig"
+    },
+    {
+      "hafta": "2026-W51",
+      "baslik": "Kozmos",
+      "yazar": "Carl Sagan"
+    },
+    {
+      "hafta": "2026-W52",
+      "baslik": "Memleketimden İnsan Manzaraları",
+      "yazar": "Nâzım Hikmet"
+    }
   ],
   "bilim": [
-    {"tarih": "2026-11-28", "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"},
-    {"tarih": "2026-11-29", "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı"},
-    {"tarih": "2026-11-30", "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu"},
-    {"tarih": "2026-12-01", "baslik": "Yapay zekâ, otonom laboratuvarla yeni bir kimyasal tepkime keşfetti"},
-    {"tarih": "2026-12-02", "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler"},
-    {"tarih": "2026-12-03", "baslik": "Ay toprağı benzerinde patates yetiştirildi"},
-    {"tarih": "2026-12-04", "baslik": "Ameliyatsız beyin-bilgisayar arayüzüyle düşünceyle oyun oynandı"},
-    {"tarih": "2026-12-05", "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü"},
-    {"tarih": "2026-12-06", "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu"},
-    {"tarih": "2026-12-07", "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu"},
-    {"tarih": "2026-12-08", "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı"},
-    {"tarih": "2026-12-09", "baslik": "'Sonsuz kimyasallar' PFAS'ı parçalayan yeni arıtma teknolojisi"},
-    {"tarih": "2026-12-10", "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"},
-    {"tarih": "2026-12-11", "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"},
-    {"tarih": "2026-12-12", "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"},
-    {"tarih": "2026-12-13", "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"},
-    {"tarih": "2026-12-14", "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"},
-    {"tarih": "2026-12-15", "baslik": "BepiColombo, Merkür'ün yörüngesinde iki uzay aracına ayrıldı"},
-    {"tarih": "2026-12-16", "baslik": "Colorado dağlarında yeni bir memeli türü keşfedildi"},
-    {"tarih": "2026-12-17", "baslik": "Doku kadar yumuşak elektronik devreler üretildi"},
-    {"tarih": "2026-12-18", "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"},
-    {"tarih": "2026-12-19", "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"},
-    {"tarih": "2026-12-20", "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"},
-    {"tarih": "2026-12-21", "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"},
-    {"tarih": "2026-12-22", "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu"},
-    {"tarih": "2026-12-23", "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı"},
-    {"tarih": "2026-12-24", "baslik": "Asgard arkeleri, karmaşık hücrelerin bir sırrını önceden taşıyordu"},
-    {"tarih": "2026-12-25", "baslik": "Havadaki karbondioksitten geri dönüştürülebilir plastik üretildi"},
-    {"tarih": "2026-12-26", "baslik": "Balsa ağacından alüminyum kadar güçlü, şeffaf bir malzeme üretildi"}
+    {
+      "tarih": "2026-11-28",
+      "baslik": "James Webb, 13 milyar yıllık neredeyse 'saf' bir galaksi buldu"
+    },
+    {
+      "tarih": "2026-11-29",
+      "baslik": "Uganda'da Afrika'nın ilk mRNA Ebola aşısı denemesi başladı"
+    },
+    {
+      "tarih": "2026-11-30",
+      "baslik": "Yeni keşfedilen virüsler evrimde kayıp bir halkayı ortaya koydu"
+    },
+    {
+      "tarih": "2026-12-01",
+      "baslik": "Yapay zekâ, otonom laboratuvarla yeni bir kimyasal tepkime keşfetti"
+    },
+    {
+      "tarih": "2026-12-02",
+      "baslik": "1181'de patlayan yıldızın kalıntısında 'inci dizisi' düğümler"
+    },
+    {
+      "tarih": "2026-12-03",
+      "baslik": "Ay toprağı benzerinde patates yetiştirildi"
+    },
+    {
+      "tarih": "2026-12-04",
+      "baslik": "Ameliyatsız beyin-bilgisayar arayüzüyle düşünceyle oyun oynandı"
+    },
+    {
+      "tarih": "2026-12-05",
+      "baslik": "Dünyanın en büyük böceklerinden wētāpunga yok olmanın eşiğinden döndü"
+    },
+    {
+      "tarih": "2026-12-06",
+      "baslik": "Almanya'da 40 bin yıllık fildişi kuş heykelcikleri bulundu"
+    },
+    {
+      "tarih": "2026-12-07",
+      "baslik": "Güneş enerjisinin temel bir kuralını esneten malzeme bulundu"
+    },
+    {
+      "tarih": "2026-12-08",
+      "baslik": "Giyilebilir cihaz, tedavi edilebilir bir yüksek tansiyon nedenini yakaladı"
+    },
+    {
+      "tarih": "2026-12-09",
+      "baslik": "'Sonsuz kimyasallar' PFAS'ı parçalayan yeni arıtma teknolojisi"
+    },
+    {
+      "tarih": "2026-12-10",
+      "baslik": "Enceladus'un buz taneleri yaşam izlerini bulmayı kolaylaştırabilir"
+    },
+    {
+      "tarih": "2026-12-11",
+      "baslik": "Mariana Çukuru'nda bilinen en derin patlamalı volkan izleri bulundu"
+    },
+    {
+      "tarih": "2026-12-12",
+      "baslik": "Işıkla oynanan spirulina, sığır eti kadar B12 vitamini üretti"
+    },
+    {
+      "tarih": "2026-12-13",
+      "baslik": "CERN'de Higgs bozonunun 5.000'de bir görülen bozunması en hassas biçimde ölçüldü"
+    },
+    {
+      "tarih": "2026-12-14",
+      "baslik": "Kanser ilacı taksolün tarifi çözüldü, tütün bitkisine ürettirildi"
+    },
+    {
+      "tarih": "2026-12-15",
+      "baslik": "BepiColombo, Merkür'ün yörüngesinde iki uzay aracına ayrıldı"
+    },
+    {
+      "tarih": "2026-12-16",
+      "baslik": "Colorado dağlarında yeni bir memeli türü keşfedildi"
+    },
+    {
+      "tarih": "2026-12-17",
+      "baslik": "Doku kadar yumuşak elektronik devreler üretildi"
+    },
+    {
+      "tarih": "2026-12-18",
+      "baslik": "Uzaydaki atom saatleri yıldız çarpışmalarını haftalar önce haber verebilir"
+    },
+    {
+      "tarih": "2026-12-19",
+      "baslik": "Güneş rüzgârı ilk kez üç boyutlu görüntülendi"
+    },
+    {
+      "tarih": "2026-12-20",
+      "baslik": "Mağara duvarlarında binlerce yıllık insan DNA'sı bulundu"
+    },
+    {
+      "tarih": "2026-12-21",
+      "baslik": "Gökbilimciler ilk 'kaybolan gezegeni' keşfetti"
+    },
+    {
+      "tarih": "2026-12-22",
+      "baslik": "Japonya'nın Ay aracı SLIM, ilk kez bir Ay mantosu kayası buldu"
+    },
+    {
+      "tarih": "2026-12-23",
+      "baslik": "Büyüdükçe güçlenen, bakterilerle çalışan bir bilgisayar yapıldı"
+    },
+    {
+      "tarih": "2026-12-24",
+      "baslik": "Asgard arkeleri, karmaşık hücrelerin bir sırrını önceden taşıyordu"
+    },
+    {
+      "tarih": "2026-12-25",
+      "baslik": "Havadaki karbondioksitten geri dönüştürülebilir plastik üretildi"
+    },
+    {
+      "tarih": "2026-12-26",
+      "baslik": "Balsa ağacından alüminyum kadar güçlü, şeffaf bir malzeme üretildi"
+    },
+    {
+      "tarih": "2026-12-27",
+      "baslik": "Arktik buzundaki yaşamın çoğu buz sırtlarında saklanıyor olabilir"
+    }
   ]
 }
