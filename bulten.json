@@ -1,110 +1,111 @@
 {
-  "tarih": "2026-12-27",
-  "olusturulma": "2026-12-27T07:40:00+03:00",
+  "tarih": "2026-12-28",
+  "olusturulma": "2026-12-28T07:40:00+03:00",
   "dunya": [
     {
-      "baslik": "Küba gerilimi: ABD, Miami uçuşlarını 'özel operasyonlar' gerekçesiyle yönlendirdi",
-      "ozet": "ABD Federal Havacılık İdaresi, Miami ve Fort Lauderdale'e gelen uluslararası uçuşları açıklanmayan 'özel operasyonlar' nedeniyle alternatif rotalara yönlendirip uygulamayı cumartesi gecesine kadar uzattı; aynı günlerde helikopter taşıyan bir ABD savaş gemisi Küba'nın kuzey kıyısı açıklarında görüntülendi ve Trump olası bir askeri adım için kararını önümüzdeki haftalarda vereceğini söyledi.",
-      "neden_onemli": "Karayipler'de yeni bir askeri krize yol açabilecek bir tırmanma işareti.",
-      "kaynak": "Dawn / Reuters / Anadolu Ajansı",
-      "url": "https://www.dawn.com/news/2053899/citing-unspecified-special-operations-us-reroutes-south-florida-bound-flights-in-area-near-cuba"
+      "baslik": "Sırbistan'da öğrenci destekli aday Saičić cumhurbaşkanı seçildi",
+      "ozet": "Öğrenci hareketinin desteklediği kimya profesörü Radomir Saičić, ana muhalefet partisi SNS'nin boykot ettiği ve katılımın düşük kaldığı 27 Aralık seçiminde ön sonuçlara göre oyların yüzde 80'den fazlasını alarak ikinci tura gerek kalmadan zafer ilan etti.",
+      "neden_onemli": "Vučić döneminin kapanışını tamamlayan bu sonuç, Sırbistan'ın AB ve Rusya arasındaki yönelimini yeniden şekillendirebilir.",
+      "kaynak": "Al Jazeera / Reuters",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
     },
     {
-      "baslik": "Sudan, Etiyopya'yı BM Güvenlik Konseyi'ne taşıdı",
-      "ozet": "Sudan, 'Etiyopya askeri müdahalesi' olarak nitelendirdiği gelişmeler nedeniyle BM Güvenlik Konseyi'ni acil toplantıya çağırdı ve Etiyopya topraklarının saldırılar için kullanılmasının engellenmesini istedi; Addis Ababa ise sınırdaki çatışmaları kaygı verici bulduğunu söyleyip saldırıların kendi topraklarından yapıldığını reddetti.",
-      "neden_onemli": "Sudan iç savaşının iki ülke arasında açık bir bölgesel çatışmaya dönüşme riskini artırıyor.",
-      "kaynak": "Anadolu Ajansı / Reuters",
-      "url": "https://aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
-    },
-    {
-      "baslik": "Boko Haram saldırısında 56 Çad askeri öldü",
-      "ozet": "Çad ordusu, Boko Haram militanlarının düzenlediği saldırıda 56 askerin hayatını kaybettiğini, 145 askerin yaralandığını ve yaklaşık 200 militanın öldürüldüğünü açıkladı.",
-      "neden_onemli": "Çad Gölü havzasında cihatçı tehdidin yeniden güç kazandığını ve bölge güvenliğinin kırılganlığını gösteriyor.",
-      "kaynak": "AP / Reuters",
-      "url": null
-    },
-    {
-      "baslik": "Hizbullah, Beyrut Havalimanı'nda en uzun oturma eylemini yaptı",
-      "ozet": "Hizbullah destekçileri Lübnan'ın ana havalimanı önünde saatlerce süren oturma eylemiyle yolculuların erişimini engelledi ve 30'dan fazla sefer iptal edildi; grup, Noel için verdiği iki günlük aranın ardından hükümet karşıtı protestolarını yeniden başlatmış oldu.",
-      "neden_onemli": "Lübnan hükümeti ile Hizbullah arasındaki silahsızlandırma gerginliğinin ekonomiyi ve ulaşımı felç etme riskini büyütüyor.",
+      "baslik": "Trump, Çin'e çip kısıtlaması getiren yasayı imzasız yürürlüğe bırakıyor",
+      "ozet": "ABD Başkanı Trump, Kongre'den oybirliğiyle geçen ve Çin'in gelişmiş yapay zekâ çiplerine erişimini sınırlayan yasayı imzalayacağını söylediği açıklamasından geri dönerek imzasız yasalaşmasına izin vereceğini ve bunun Pekin'le ilişkilere zarar vereceğini söyledi.",
+      "neden_onemli": "Yarı iletken piyasalarını ve kısa süre önce uzatılan ABD-Çin ticaret ateşkesini doğrudan etkiliyor.",
       "kaynak": "Reuters (Yahoo News)",
-      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-26th-170026717.html"
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-170026946.html"
     },
     {
-      "baslik": "Şeyh Hasina, idam kararına rağmen pazartesi Bangladeş'e döneceğini açıkladı",
-      "ozet": "Hindistan'da sürgünde bulunan ve gıyabında idama mahkûm edilen eski Bangladeş Başbakanı Şeyh Hasina, ülkesine pazartesi günü dönmekten vazgeçmeyeceğini söyledi; hükümet ise ancak iade yoluyla dönebileceğini ve tutuklanacağını belirtiyor.",
-      "neden_onemli": "Bangladeş'te rakip siyasi kamplar arasında yeni bir çatışma ve Hindistan-Bangladeş ilişkilerinde gerginlik riski taşıyor.",
+      "baslik": "İsrail, Hizbullah'ın askeri komutanını öldürdü, Bekaa'yı vurdu",
+      "ozet": "Hizbullah, askeri komutanı Ebu İsa'nın Beyrut'un güneyinde düzenlenen İsrail saldırısında öldürüldüğünü doğrularken İsrail ertesi gün grubun kalesi sayılan doğu Lübnan'daki Bekaa bölgesine bir dizi hava saldırısı gerçekleştirdi.",
+      "neden_onemli": "Lübnan'daki kırılgan ateşkesi ve hükümetin Hizbullah'ı silahsızlandırma çabasını yeni bir tırmanma riskine sokuyor.",
       "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-26th-170026069.html"
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html"
+    },
+    {
+      "baslik": "Çin, ABD ticaret engelleri soruşturmalarını tamamladı ama sonucu açıklamadı",
+      "ozet": "Çin, ABD'nin ticaret engellerine yönelik iki soruşturmayı bitirdiğini duyurdu ancak bulguları paylaşmayarak, iki ülkenin ticaret ateşkesini uzatmasından yalnızca günler sonra bir sonraki adımını belirsiz bıraktı.",
+      "neden_onemli": "Çip yasasıyla birlikte değerlendirildiğinde Pekin'in olası misilleme seçeneklerini masada tuttuğunu gösteriyor.",
+      "kaynak": "Reuters (Yahoo News)",
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html"
+    },
+    {
+      "baslik": "Yemen'de Taiz'deki bir pazara saldırıda en az 18 kişi öldü",
+      "ozet": "Husilere ait Al Masirah televizyonu, Taiz vilayetindeki bir pazarda en az 18 kişinin öldüğü saldırıyı Suudi Arabistan'a atfederken Suudi destekli taraf bu iddiaya itiraz etti.",
+      "neden_onemli": "Yemen'de hükümet güçleri ile Husiler arasındaki çatışmaların yeniden şiddetlendiğine ve bölgesel gerginliğin sürdüğüne işaret ediyor.",
+      "kaynak": "Reuters (Yahoo News)",
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-170026946.html"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Erdoğan İzmir'de yeni projeleri açıkladı",
-      "ozet": "Cumhurbaşkanı Erdoğan, Konak Saat Kulesi önündeki toplu açılış töreninde İzmir'e son 24 yılda yaklaşık 1,985 trilyon liralık kamu yatırımı yapıldığını söyleyerek ulaşım, sağlık, eğitim ve kentsel dönüşüm projelerini duyurdu, Buca Şehir Hastanesi'nin inşa edileceğini açıkladı; ardından AK Parti'ye geçen Büyükşehir Belediye Başkanı Cemil Tugay'ı makamında ziyaret etti.",
-      "neden_onemli": "Türkiye'nin üçüncü büyük kentine yönelik kamu yatırımlarının ve yerel siyasetteki dengelerin yönünü gösteriyor.",
-      "kaynak": "Habertürk",
-      "url": "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005"
+      "baslik": "Van Muradiye 'genel hayata etkili afet bölgesi' ilan edildi",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerin ardından Muradiye'nin tüm merkez ve kırsal mahallelerinin afet bölgesi kapsamına alındığını, 1.617 bağımsız bölümde ağır hasar tespit edildiğini ve yeni konut ile ahırların en geç eylül sonunda teslim edileceğini açıkladı.",
+      "neden_onemli": "Bölge halkının kalıcı konut, hibe ve kredi desteklerinden yararlanmasının yolunu açıyor.",
+      "kaynak": "Sabah / AA",
+      "url": "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi"
     },
     {
-      "baslik": "Şimşek: 2027'de enflasyon yüzde 20-23 bandına inebilir",
-      "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, yeni bir küresel ya da bölgesel şok yaşanmazsa 2027'de enflasyonun yüzde 20-23 aralığına gerileyebileceğini, baz senaryoda yüzde 21 beklediklerini söyledi; emeklilere ilave artış yapılacağını ve KOBİ finansman desteklerinin artırılacağını açıkladı.",
-      "neden_onemli": "Ücret, faiz ve fiyatlama kararlarına yön verecek 2027 ekonomi politikası çerçevesini çiziyor.",
-      "kaynak": "Karar",
-      "url": "https://www.karar.com/ekonomi-haberleri/simsekten-2027-ekonomisinin-yol-haritasi-emekliye-ilave-zam-2091922"
+      "baslik": "Hal Yasası bugün Erdoğan'ın masasında",
+      "ozet": "Ticaret Bakan Yardımcısı Mahmut Gürcan, Ticaret Bakanı Ömer Bolat'ın bugünkü AK Parti MYK toplantısında üretici örgütlerini güçlendirmeyi ve tarladan rafa fiyat farkını azaltmayı amaçlayan Hal Yasası taslağı hakkında Cumhurbaşkanı Erdoğan'a sunum yapacağını açıkladı.",
+      "neden_onemli": "Gıda enflasyonuyla mücadelede yıllardır beklenen düzenlemenin Meclis takvimini belirleyebilir.",
+      "kaynak": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1188623/hal-yasasi-nda-kritik-toplanti-ticaret-bakani-erdogan-a-sunum-yapacak.html"
     },
     {
-      "baslik": "Rekabet Kurulu, yeme-içme sektöründe 27 şirkete soruşturma açtı",
-      "ozet": "Rekabet Kurulu, aralarında yedi markası ve 2 binden fazla restoranıyla TAB Gıda'nın da bulunduğu yiyecek-içecek hizmetleri sektöründeki 27 şirket hakkında rekabeti kısıtlayıcı anlaşma iddiasıyla soruşturma başlattı; ihlal saptanırsa yıllık gelirin yüzde 10'una kadar ceza verilebiliyor.",
-      "neden_onemli": "Restoran ve hızlı servis fiyatlarını doğrudan etkileyen geniş bir sektörde rekabet denetimini sıkılaştırıyor.",
-      "kaynak": "Endeks24 / KAP",
-      "url": "https://www.endeks24.com/rekabet-kurulu-ndan-tab-gida-dahil-27-yeme-icme-sirketine-sorusturma"
+      "baslik": "Ekonomi Koordinasyon Kurulu toplanıyor, güven endeksi açıklanacak",
+      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz bugün Ekonomi Koordinasyon Kurulu'na başkanlık edecek; TÜİK de aralık ayı ekonomik güven endeksini saat 10.00'da açıklayacak.",
+      "neden_onemli": "Yıl sonu ve 2027 programı öncesinde ekonomi yönetiminin önceliklerine ve piyasa beklentilerine dair ipucu verecek.",
+      "kaynak": "Anadolu Ajansı (Foreks)",
+      "url": "https://www.foreks.com/haber/detay/6b317c7f02cc4f6e734a8fb3/AA/tr/gundem-ozeti-28-aralik-2026-28-12-26/"
     },
     {
-      "baslik": "Borsa İstanbul haftayı yükselişle kapattı",
-      "ozet": "BIST 100 endeksi haftayı yüzde 0,58 artışla 11.073,51 puandan tamamlarken mali endeks yüzde 2,92 yükseldi; gram altın yüzde 0,47 artışla 6.028 liraya çıktı ve borsa, altın ile döviz haftayı değer kazanarak geçirdi.",
-      "neden_onemli": "Yıl sonuna girerken yatırımcı iştahının ve bankacılık hisselerine yönelik beklentilerin göstergesi.",
-      "kaynak": "Anadolu Ajansı (En Son Dakika)",
-      "url": "https://www.ensondakika.com.tr/yatirimci-rehberi-1-26-aralik-2026/770264/"
+      "baslik": "Yeni İş Sağlığı ve Güvenliği Politika Belgesi genelgesi yayımlandı",
+      "ozet": "Bugünkü Resmi Gazete'de IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ne ilişkin Cumhurbaşkanlığı Genelgesi yayımlanarak kamu kurumlarının önümüzdeki dönemde iş güvenliği alanında izleyeceği çerçeve belirlendi.",
+      "neden_onemli": "İş kazalarının önlenmesine yönelik ulusal hedef ve eylemler milyonlarca çalışanı ilgilendiriyor.",
+      "kaynak": "Resmi Gazete / Hürriyet",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.htm"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1831,
-      "olay": "Genç doğa bilimci Charles Darwin, HMS Beagle gemisiyle Plymouth'tan yola çıktı; beş yıl sürecek bu yolculuk, evrim kuramının temellerini atacak gözlemlerin kaynağı oldu."
+      "yil": 1065,
+      "olay": "Londra'daki Westminster Manastırı, Kral Edward the Confessor döneminde kutsanarak açıldı; yapı daha sonra İngiliz hükümdarlarının taç giyme mekânı oldu."
     },
     {
-      "yil": 1919,
-      "olay": "Mustafa Kemal ve Heyet-i Temsiliye üyeleri Ankara'ya ulaştı; kent, Millî Mücadele'nin merkezi hâline geldi."
+      "yil": 1895,
+      "olay": "Lumière kardeşler, Paris'teki Grand Café'de ücretli ilk halka açık film gösterimini yaparak sinemanın doğuşu sayılan anı yaşattı."
     },
     {
-      "yil": 1945,
-      "olay": "Bretton Woods anlaşmalarının yürürlüğe girmesiyle Uluslararası Para Fonu (IMF) ve Dünya Bankası resmen kuruldu."
+      "yil": 1908,
+      "olay": "İtalya'da Messina ve Reggio Calabria'yı yıkan deprem ve ardından gelen tsunami on binlerce kişinin ölümüne yol açtı; Avrupa'nın kayıtlı en ölümcül depremlerinden biri oldu."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Portekizce (Brezilya)",
-    "deyim": "Quem não tem cão, caça com gato.",
-    "anlam": "Köpeği olmayan kediyle avlanır. Elinde istediğin araç yoksa, eldekiyle yaratıcı bir yol bulursun.",
-    "kultur_notu": "Brezilya'da 'jeitinho' denen, zor durumda pratik ve yaratıcı çözüm bulma kültürünün en sevilen ifadelerinden biridir.",
-    "ornek": "Kampta tencereyi unutunca çorbayı eski bir konserve kutusunda pişirdik; quem não tem cão, caça com gato."
+    "dil": "Çince (Mandarin)",
+    "deyim": "塞翁失马，焉知非福",
+    "okunus": "Sài wēng shī mǎ, yān zhī fēi fú",
+    "anlam": "Sınırdaki yaşlı adam atını kaybetti; bunun bir nimet olmadığını kim bilebilir? Başa gelen bir kötülük ileride iyiliğe dönüşebilir.",
+    "kultur_notu": "Huainanzi'deki, kaçan atı yanında başka bir atla geri dönen yaşlı bir adamın öyküsüne dayanır; Çin'de talihsizlik karşısında teselli için sıkça söylenir.",
+    "ornek": "Kaçırdığım otobüs yüzünden yürümek zorunda kaldım ama yolda yıllardır görmediğim bir arkadaşıma rastladım; sài wēng shī mǎ, yān zhī fēi fú."
   },
   "bilim_kesif": {
-    "baslik": "Arktik buzundaki yaşamın çoğu buz sırtlarında saklanıyor olabilir",
-    "ozet": "Bergen Üniversitesi araştırmacıları, MOSAiC kutup sürüklenme seferinin verilerine dayanarak, buz kütlelerinin çarpışmasıyla oluşan düzensiz buz sırtlarının Arktik deniz buzundaki alg biyokütlesinin yüzde 80'ine kadarını barındırabileceğini gösterdi. Bu alglerin kutup besin zincirinin temeli olması, Arktik ekosistemine ve iklim değişikliğinin etkilerine bakışı yeniden şekillendirebilir.",
-    "kaynak": "Bergen Üniversitesi / ScienceDaily",
-    "url": "https://www4.uib.no/en/research/featured/80-percent-of-arctic-sea-ice-life-may-be-hidden-in-ice-ridges"
+    "baslik": "Babunlar da öğrenmenin keyfini çıkarıyor olabilir",
+    "ozet": "Fransa'daki CNRS Primatoloji İstasyonu'nda 22 babunla yapılan ve PLOS One'da yayımlanan bir çalışmada, iki babunun kolay ödül veren görevler yerine tekrar tekrar daha zorlayıcı görevleri seçtiği görüldü. Araştırmacılara göre bu, bazı maymunların öğrenmeyi kendi başına ödüllendirici bulduğunu ve hayvanlardaki merakın sanılandan derin olabileceğini gösteriyor.",
+    "kaynak": "PLOS One / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
   },
   "haftanin_kitabi": {
-    "hafta": "2026-W52",
-    "baslik": "Memleketimden İnsan Manzaraları",
-    "yazar": "Nâzım Hikmet",
-    "ozet": "Haydarpaşa Garı'ndan yola çıkan trenlerde, hapishanelerde ve hastanelerde karşılaşılan onlarca insanın hayatı, uzun bir şiirin içinde birbirine bağlanıyor. Köylüsünden işçisine, mahkûmundan zenginine uzanan bu portreler, 20. yüzyılın ilk yarısındaki Türkiye'nin geniş bir panoramasını çiziyor.",
-    "neden_okumali": "Şiirin bir roman kadar sürükleyici, bir film kadar canlı olabileceğini gösteriyor."
+    "hafta": "2026-W53",
+    "baslik": "Osmanlı İmparatorluğu: Klasik Çağ (1300-1600)",
+    "yazar": "Halil İnalcık",
+    "ozet": "Osmanlı Devleti'nin bir uç beyliğinden üç kıtaya yayılan bir imparatorluğa dönüşümünü siyaset, toprak düzeni, ekonomi, din ve kültür başlıkları altında bütüncül biçimde anlatıyor. Arşiv belgelerine dayanan bu klasik eser, imparatorluğun nasıl işlediğini mitlerden arındırarak gösteriyor.",
+    "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Toprak da her mevsim ürün vermez; kış, onun görünmeyen hazırlık zamanıdır. Bugün hiçbir şey üretmesen de kendini eksik sayma: Uzun bir yürüyüş, yarım kalmış bir uyku ya da sessizce izlenen bir gökyüzü, yarının gücünü sessizce biriktirir."
+    "tema": "Merak",
+    "metin": "Bir şeyi neden merak ettiğini her zaman açıklaman gerekmez; merak, kendi başına bir yol arkadaşıdır. Bugün cevabını bilmediğin küçük bir soruyu yanında taşı ve gün boyunca ona ara ara bak: Dünyanın sana göstermek istediği yeni bir köşe bazen tam o sorunun arkasında saklıdır."
   },
-  "aksam_sorusu": "Bugün seni gerçekten dinlendiren o küçük an neydi ve ona yarın da nasıl yer açabilirsin?"
+  "aksam_sorusu": "Bugün seni şaşırtan ya da merakını uyandıran şey neydi ve ona biraz daha yakından bakmak sana neyi gösterebilir?"
 }
