@@ -149,6 +149,11 @@
       "tarih": "2026-12-27",
       "dil": "Portekizce (Brezilya)",
       "deyim": "Quem não tem cão, caça com gato."
+    },
+    {
+      "tarih": "2026-12-28",
+      "dil": "Çince (Mandarin)",
+      "deyim": "塞翁失马，焉知非福"
     }
   ],
   "kitaplar": [
@@ -176,6 +181,11 @@
       "hafta": "2026-W52",
       "baslik": "Memleketimden İnsan Manzaraları",
       "yazar": "Nâzım Hikmet"
+    },
+    {
+      "hafta": "2026-W53",
+      "baslik": "Osmanlı İmparatorluğu: Klasik Çağ (1300-1600)",
+      "yazar": "Halil İnalcık"
     }
   ],
   "bilim": [
@@ -298,6 +308,10 @@
     {
       "tarih": "2026-12-27",
       "baslik": "Arktik buzundaki yaşamın çoğu buz sırtlarında saklanıyor olabilir"
+    },
+    {
+      "tarih": "2026-12-28",
+      "baslik": "Babunlar da öğrenmenin keyfini çıkarıyor olabilir"
     }
   ]
 }
