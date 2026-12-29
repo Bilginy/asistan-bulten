@@ -1,100 +1,99 @@
 {
-  "tarih": "2026-12-28",
-  "olusturulma": "2026-12-28T07:40:00+03:00",
+  "tarih": "2026-12-29",
+  "olusturulma": "2026-12-29T07:40:00+03:00",
   "dunya": [
     {
-      "baslik": "Sırbistan'da öğrenci destekli aday Saičić cumhurbaşkanı seçildi",
-      "ozet": "Öğrenci hareketinin desteklediği kimya profesörü Radomir Saičić, ana muhalefet partisi SNS'nin boykot ettiği ve katılımın düşük kaldığı 27 Aralık seçiminde ön sonuçlara göre oyların yüzde 80'den fazlasını alarak ikinci tura gerek kalmadan zafer ilan etti.",
-      "neden_onemli": "Vučić döneminin kapanışını tamamlayan bu sonuç, Sırbistan'ın AB ve Rusya arasındaki yönelimini yeniden şekillendirebilir.",
-      "kaynak": "Al Jazeera / Reuters",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      "baslik": "ABD, Küba'daki askeri hedefleri vurdu",
+      "ozet": "ABD savaş uçakları Pazartesi sabahı Havana'daki askeri tesisleri ve bir tersaneyi bombaladı; Başkan Trump saldırının Küba'nın saldırı amaçlı insansız hava araçlarını yok ettiğini açıkladı.",
+      "neden_onemli": "Aylardır süren petrol ablukası ve baskının ardından Batı Yarımküre'de doğrudan askeri çatışma dönemini açıyor.",
+      "kaynak": "Reuters (Yahoo News)",
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-060033426.html"
     },
     {
-      "baslik": "Trump, Çin'e çip kısıtlaması getiren yasayı imzasız yürürlüğe bırakıyor",
-      "ozet": "ABD Başkanı Trump, Kongre'den oybirliğiyle geçen ve Çin'in gelişmiş yapay zekâ çiplerine erişimini sınırlayan yasayı imzalayacağını söylediği açıklamasından geri dönerek imzasız yasalaşmasına izin vereceğini ve bunun Pekin'le ilişkilere zarar vereceğini söyledi.",
-      "neden_onemli": "Yarı iletken piyasalarını ve kısa süre önce uzatılan ABD-Çin ticaret ateşkesini doğrudan etkiliyor.",
-      "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-170026946.html"
+      "baslik": "Rusya, Çin ve AB'den Küba saldırısına tepki",
+      "ozet": "Çin saldırıyı sert biçimde kınayıp operasyonların durdurulmasını isterken Kremlin bunun ABD-Rusya ilişkilerine zarar verebileceğini söyledi, AB ise Washington'a itidal çağrısı yaptı; Küba Devlet Başkanı Díaz-Canel ABD'yi ülkesini yok etmeye çalışmakla suçladı.",
+      "neden_onemli": "Büyük güçler arasındaki gerilimi ve Ukrayna ile ticaret görüşmelerini olumsuz etkileyebilir.",
+      "kaynak": "Reuters / Euronews (Yahoo News)",
+      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
     },
     {
-      "baslik": "İsrail, Hizbullah'ın askeri komutanını öldürdü, Bekaa'yı vurdu",
-      "ozet": "Hizbullah, askeri komutanı Ebu İsa'nın Beyrut'un güneyinde düzenlenen İsrail saldırısında öldürüldüğünü doğrularken İsrail ertesi gün grubun kalesi sayılan doğu Lübnan'daki Bekaa bölgesine bir dizi hava saldırısı gerçekleştirdi.",
-      "neden_onemli": "Lübnan'daki kırılgan ateşkesi ve hükümetin Hizbullah'ı silahsızlandırma çabasını yeni bir tırmanma riskine sokuyor.",
+      "baslik": "İran, yaptırımlar kalkmadan ABD ile müzakereyi reddetti",
+      "ozet": "İran Dışişleri Bakanlığı, Washington'un doğrudan görüşme teklifine yanıt olarak yaptırımlar kaldırılmadıkça ve ABD deniz ablukası sona ermedikçe masaya oturmayacaklarını açıkladı.",
+      "neden_onemli": "Petrol fiyatlarını ve tanker saldırılarıyla gerilen Körfez'deki enerji güvenliğini doğrudan etkiliyor.",
       "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html"
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
     },
     {
-      "baslik": "Çin, ABD ticaret engelleri soruşturmalarını tamamladı ama sonucu açıklamadı",
-      "ozet": "Çin, ABD'nin ticaret engellerine yönelik iki soruşturmayı bitirdiğini duyurdu ancak bulguları paylaşmayarak, iki ülkenin ticaret ateşkesini uzatmasından yalnızca günler sonra bir sonraki adımını belirsiz bıraktı.",
-      "neden_onemli": "Çip yasasıyla birlikte değerlendirildiğinde Pekin'in olası misilleme seçeneklerini masada tuttuğunu gösteriyor.",
+      "baslik": "Şeyh Hasina'nın Bangladeş'e dönüşü sınırda engellendi",
+      "ozet": "Görevden uzaklaştırılan eski Başbakan Şeyh Hasina, Hindistan'dan Benapole sınır kapısı üzerinden ülkesine dönmeye çalışırken girişinin engellendiğini söyledi; ülkede çıkan çatışmalarda yedi kişi hayatını kaybetti.",
+      "neden_onemli": "Seçim sürecindeki Bangladeş'te siyasi istikrarı ve Hindistan ile ilişkileri sarsabilir.",
       "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html"
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
     },
     {
-      "baslik": "Yemen'de Taiz'deki bir pazara saldırıda en az 18 kişi öldü",
-      "ozet": "Husilere ait Al Masirah televizyonu, Taiz vilayetindeki bir pazarda en az 18 kişinin öldüğü saldırıyı Suudi Arabistan'a atfederken Suudi destekli taraf bu iddiaya itiraz etti.",
-      "neden_onemli": "Yemen'de hükümet güçleri ile Husiler arasındaki çatışmaların yeniden şiddetlendiğine ve bölgesel gerginliğin sürdüğüne işaret ediyor.",
-      "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-170026946.html"
+      "baslik": "Lavrov: Ukrayna ile kalıcı ateşkes yok",
+      "ozet": "Rusya Dışişleri Bakanı Lavrov, Kiev'in güçlerini yeniden toparlamak için kullanacağı gerekçesiyle kalıcı ateşkese yanaşmayacaklarını söylerken, gece boyunca düzenlenen Rus saldırıları en az dört kişiyi öldürüp Kiev'de elektrik kesintisine yol açtı.",
+      "neden_onemli": "Tarafların hazırlandığı ikinci kış tatili ateşkesinin kalıcı barışa dönüşme ihtimalini zayıflatıyor.",
+      "kaynak": "Reuters / Euronews (Yahoo News)",
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-060033081.html"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Van Muradiye 'genel hayata etkili afet bölgesi' ilan edildi",
-      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerin ardından Muradiye'nin tüm merkez ve kırsal mahallelerinin afet bölgesi kapsamına alındığını, 1.617 bağımsız bölümde ağır hasar tespit edildiğini ve yeni konut ile ahırların en geç eylül sonunda teslim edileceğini açıkladı.",
-      "neden_onemli": "Bölge halkının kalıcı konut, hibe ve kredi desteklerinden yararlanmasının yolunu açıyor.",
-      "kaynak": "Sabah / AA",
-      "url": "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi"
+      "baslik": "Ekonomik güven endeksi 27 ayın en düşüğünde",
+      "ozet": "TÜİK verilerine göre ekonomik güven endeksi aralıkta yüzde 2,6 düşüşle 95,9'a geriledi; tüketici, reel kesim ve perakende güveni azalırken hizmet ve inşaat güveni sınırlı arttı.",
+      "neden_onemli": "Ekonomide kötümserliğin derinleştiğine ve 2027'ye zayıf bir talep görünümüyle girildiğine işaret ediyor.",
+      "kaynak": "Forbes Türkiye / AA",
+      "url": "https://www.forbes.com.tr/ekonomi/ekonomik-guven-endeksi-yili-95-9-ile-dususle-kapatti"
     },
     {
-      "baslik": "Hal Yasası bugün Erdoğan'ın masasında",
-      "ozet": "Ticaret Bakan Yardımcısı Mahmut Gürcan, Ticaret Bakanı Ömer Bolat'ın bugünkü AK Parti MYK toplantısında üretici örgütlerini güçlendirmeyi ve tarladan rafa fiyat farkını azaltmayı amaçlayan Hal Yasası taslağı hakkında Cumhurbaşkanı Erdoğan'a sunum yapacağını açıkladı.",
-      "neden_onemli": "Gıda enflasyonuyla mücadelede yıllardır beklenen düzenlemenin Meclis takvimini belirleyebilir.",
-      "kaynak": "Memurlar.net",
-      "url": "https://www.memurlar.net/haber/1188623/hal-yasasi-nda-kritik-toplanti-ticaret-bakani-erdogan-a-sunum-yapacak.html"
+      "baslik": "EKK, AB'nin 'Made in EU' düzenlemesinin etkilerini ele aldı",
+      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanan Ekonomi Koordinasyon Kurulu, AB'nin değişen sanayi politikalarının Türkiye'nin dış ticaretine etkilerini ve devlet yardımlarının etkinliğini artırma çalışmalarını görüştü.",
+      "neden_onemli": "Başta otomotiv olmak üzere AB'ye ihracat yapan sektörlerin rekabet gücünü belirleyecek bir süreç.",
+      "kaynak": "Yeni Ankara / AA",
+      "url": "https://www.yeniankara.com.tr/guncel/28-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-195448"
     },
     {
-      "baslik": "Ekonomi Koordinasyon Kurulu toplanıyor, güven endeksi açıklanacak",
-      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz bugün Ekonomi Koordinasyon Kurulu'na başkanlık edecek; TÜİK de aralık ayı ekonomik güven endeksini saat 10.00'da açıklayacak.",
-      "neden_onemli": "Yıl sonu ve 2027 programı öncesinde ekonomi yönetiminin önceliklerine ve piyasa beklentilerine dair ipucu verecek.",
-      "kaynak": "Anadolu Ajansı (Foreks)",
-      "url": "https://www.foreks.com/haber/detay/6b317c7f02cc4f6e734a8fb3/AA/tr/gundem-ozeti-28-aralik-2026-28-12-26/"
+      "baslik": "Ankara'dan ABD'nin Küba saldırısına tepki",
+      "ozet": "Erdoğan başkanlığındaki yılın son MYK toplantısının ardından konuşan AK Parti Sözcüsü Ömer Çelik, Küba'nın egemenliğine ve toprak bütünlüğüne yönelik saldırıların kabul edilemez olduğunu söylerken Dışişleri Bakanlığı sorunların uluslararası hukuk temelinde diyalogla çözülmesi çağrısı yaptı.",
+      "neden_onemli": "Türkiye'nin NATO müttefiki ABD'nin askeri adımına mesafeli duruşunu ortaya koyuyor.",
+      "kaynak": "Yeni Ankara / AA",
+      "url": "https://www.yeniankara.com.tr/guncel/28-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-195448"
     },
     {
-      "baslik": "Yeni İş Sağlığı ve Güvenliği Politika Belgesi genelgesi yayımlandı",
-      "ozet": "Bugünkü Resmi Gazete'de IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ne ilişkin Cumhurbaşkanlığı Genelgesi yayımlanarak kamu kurumlarının önümüzdeki dönemde iş güvenliği alanında izleyeceği çerçeve belirlendi.",
-      "neden_onemli": "İş kazalarının önlenmesine yönelik ulusal hedef ve eylemler milyonlarca çalışanı ilgilendiriyor.",
-      "kaynak": "Resmi Gazete / Hürriyet",
-      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.htm"
+      "baslik": "Resmi Gazete'de 2027 arabuluculuk tarifesi ve sağlık denetimi yönetmeliği",
+      "ozet": "Bugünkü Resmi Gazete'de 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ile Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik ve elektronik icra satışlarına dair değişiklik yayımlandı.",
+      "neden_onemli": "Zorunlu arabuluculuğa başvuran işçi, işveren ve tacirlerin maliyetlerini ve sağlık kuruluşlarının denetimini belirliyor.",
+      "kaynak": "Manşet Haber / Resmi Gazete",
+      "url": "https://mansethaber.com/haber/gundem/29-aralik-resmi-gazete-kararlari-yayimlandi/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1065,
-      "olay": "Londra'daki Westminster Manastırı, Kral Edward the Confessor döneminde kutsanarak açıldı; yapı daha sonra İngiliz hükümdarlarının taç giyme mekânı oldu."
+      "yil": 1170,
+      "olay": "Canterbury Başpiskoposu Thomas Becket, Kral II. Henry ile yaşadığı çatışmanın ardından katedralinde dört şövalye tarafından öldürüldü; olay kilise ile taç arasındaki güç mücadelesinin simgesi oldu."
     },
     {
-      "yil": 1895,
-      "olay": "Lumière kardeşler, Paris'teki Grand Café'de ücretli ilk halka açık film gösterimini yaparak sinemanın doğuşu sayılan anı yaşattı."
+      "yil": 1911,
+      "olay": "Sun Yat-sen, Nankin'de toplanan il temsilcileri tarafından yeni kurulan Çin Cumhuriyeti'nin geçici cumhurbaşkanı seçildi; iki bin yılı aşkın imparatorluk düzeninin sonu yaklaştı."
     },
     {
-      "yil": 1908,
-      "olay": "İtalya'da Messina ve Reggio Calabria'yı yıkan deprem ve ardından gelen tsunami on binlerce kişinin ölümüne yol açtı; Avrupa'nın kayıtlı en ölümcül depremlerinden biri oldu."
+      "yil": 1989,
+      "olay": "Oyun yazarı ve muhalif aydın Václav Havel, Kadife Devrim'in ardından Çekoslovakya Federal Meclisi tarafından cumhurbaşkanı seçildi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Çince (Mandarin)",
-    "deyim": "塞翁失马，焉知非福",
-    "okunus": "Sài wēng shī mǎ, yān zhī fēi fú",
-    "anlam": "Sınırdaki yaşlı adam atını kaybetti; bunun bir nimet olmadığını kim bilebilir? Başa gelen bir kötülük ileride iyiliğe dönüşebilir.",
-    "kultur_notu": "Huainanzi'deki, kaçan atı yanında başka bir atla geri dönen yaşlı bir adamın öyküsüne dayanır; Çin'de talihsizlik karşısında teselli için sıkça söylenir.",
-    "ornek": "Kaçırdığım otobüs yüzünden yürümek zorunda kaldım ama yolda yıllardır görmediğim bir arkadaşıma rastladım; sài wēng shī mǎ, yān zhī fēi fú."
+    "dil": "Akan (Twi, Gana)",
+    "deyim": "Se wo were fi na wosankofa a yenkyi.",
+    "anlam": "Unuttuğun bir şeyi almak için geri dönmek yanlış değildir; geçmişten öğrenip ileriye taşımak bilgeliktir.",
+    "kultur_notu": "Gana'nın Akan halkının 'Sankofa' kavramı, başını geriye çevirmiş bir kuşla simgelenir ve Adinkra sembolleri arasında geçmişe saygıyı temsil eder.",
+    "ornek": "Yeni yıl planlarını yapmadan önce bu yılın defterlerine bir göz attım; se wo were fi na wosankofa a yenkyi."
   },
   "bilim_kesif": {
-    "baslik": "Babunlar da öğrenmenin keyfini çıkarıyor olabilir",
-    "ozet": "Fransa'daki CNRS Primatoloji İstasyonu'nda 22 babunla yapılan ve PLOS One'da yayımlanan bir çalışmada, iki babunun kolay ödül veren görevler yerine tekrar tekrar daha zorlayıcı görevleri seçtiği görüldü. Araştırmacılara göre bu, bazı maymunların öğrenmeyi kendi başına ödüllendirici bulduğunu ve hayvanlardaki merakın sanılandan derin olabileceğini gösteriyor.",
-    "kaynak": "PLOS One / ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+    "baslik": "Dışkı testi, kolon kanserini kolonoskopiye yakın doğrulukla yakaladı",
+    "ozet": "Cenevre Üniversitesi araştırmacıları, bağırsak bakterilerindeki ince farkları makine öğrenmesiyle çözümleyen bir yöntemle basit dışkı örneklerinden kolorektal kanser vakalarının yüzde 90'ını tespit etti. Kolonoskopinin yaklaşık yüzde 94'lük başarısına yaklaşan bu yöntem, daha kolay, ucuz ve erken taramanın yolunu açabilir.",
+    "kaynak": "Université de Genève / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W53",
@@ -104,8 +103,8 @@
     "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Merak",
-    "metin": "Bir şeyi neden merak ettiğini her zaman açıklaman gerekmez; merak, kendi başına bir yol arkadaşıdır. Bugün cevabını bilmediğin küçük bir soruyu yanında taşı ve gün boyunca ona ara ara bak: Dünyanın sana göstermek istediği yeni bir köşe bazen tam o sorunun arkasında saklıdır."
+    "tema": "Dinlenme",
+    "metin": "Yılın son günlerinde bir şeyleri yetiştirme telaşı yerine biraz durmayı dene; toprak da kışın nadasa bırakılır ve bu, verimin bir parçasıdır. Bugün kendine hiçbir şey üretmek zorunda olmadığın kısa bir an ayır ve o sessizliğin seni nasıl tazelediğini fark et."
   },
-  "aksam_sorusu": "Bugün seni şaşırtan ya da merakını uyandıran şey neydi ve ona biraz daha yakından bakmak sana neyi gösterebilir?"
+  "aksam_sorusu": "Bugün kendine gerçekten dinlenmek için ne kadar alan tanıdın ve yarın bunu biraz daha büyütmek için neyi bırakabilirsin?"
 }
