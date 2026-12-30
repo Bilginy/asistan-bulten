@@ -159,6 +159,11 @@
       "tarih": "2026-12-29",
       "dil": "Akan (Twi, Gana)",
       "deyim": "Se wo were fi na wosankofa a yenkyi."
+    },
+    {
+      "tarih": "2026-12-30",
+      "dil": "Bengalce (Bangladeş, Batı Bengal)",
+      "deyim": "যত গর্জে তত বর্ষে না"
     }
   ],
   "kitaplar": [
@@ -321,6 +326,10 @@
     {
       "tarih": "2026-12-29",
       "baslik": "Dışkı testi, kolon kanserini kolonoskopiye yakın doğrulukla yakaladı"
+    },
+    {
+      "tarih": "2026-12-30",
+      "baslik": "Yalıtkan nanoparçacıklar 'moleküler antenlerle' elektrikle ışık saçtı"
     }
   ]
 }
