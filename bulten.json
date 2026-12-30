@@ -1,99 +1,100 @@
 {
-  "tarih": "2026-12-29",
-  "olusturulma": "2026-12-29T07:40:00+03:00",
+  "tarih": "2026-12-30",
+  "olusturulma": "2026-12-30T07:45:00+03:00",
   "dunya": [
     {
-      "baslik": "ABD, Küba'daki askeri hedefleri vurdu",
-      "ozet": "ABD savaş uçakları Pazartesi sabahı Havana'daki askeri tesisleri ve bir tersaneyi bombaladı; Başkan Trump saldırının Küba'nın saldırı amaçlı insansız hava araçlarını yok ettiğini açıkladı.",
-      "neden_onemli": "Aylardır süren petrol ablukası ve baskının ardından Batı Yarımküre'de doğrudan askeri çatışma dönemini açıyor.",
-      "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-060033426.html"
+      "baslik": "BM Güvenlik Konseyi'nde Küba gerginliği",
+      "ozet": "ABD'nin Küba'daki askeri hedefleri vurmasının ardından toplanan acil oturumda Rusya ve Çin saldırıyı sert dille kınadı, Küba saldırıyı yasadışı bir işgal girişimi olarak nitelendirirken ABD kararın doğru olduğunu savundu.",
+      "neden_onemli": "Büyük güçler arasındaki kutuplaşmayı derinleştirip Karayipler'de yeni bir kriz cephesi açıyor.",
+      "kaynak": "The Standard / SBS News",
+      "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
     },
     {
-      "baslik": "Rusya, Çin ve AB'den Küba saldırısına tepki",
-      "ozet": "Çin saldırıyı sert biçimde kınayıp operasyonların durdurulmasını isterken Kremlin bunun ABD-Rusya ilişkilerine zarar verebileceğini söyledi, AB ise Washington'a itidal çağrısı yaptı; Küba Devlet Başkanı Díaz-Canel ABD'yi ülkesini yok etmeye çalışmakla suçladı.",
-      "neden_onemli": "Büyük güçler arasındaki gerilimi ve Ukrayna ile ticaret görüşmelerini olumsuz etkileyebilir.",
-      "kaynak": "Reuters / Euronews (Yahoo News)",
-      "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
+      "baslik": "BM Genel Sekreteri Guterres'ten itidal çağrısı",
+      "ozet": "Guterres, Güvenlik Konseyi'nde taraflara itidal, diyalog ve BM Şartı'na saygı çağrısı yaparken WSJ analizine göre Küba'ya yönelik operasyon emirden tamamlanmaya 32 dakika sürdü.",
+      "neden_onemli": "Uluslararası hukukun ve çok taraflı düzenin sınandığı bir dönemi işaret ediyor.",
+      "kaynak": "The Standard",
+      "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
     },
     {
-      "baslik": "İran, yaptırımlar kalkmadan ABD ile müzakereyi reddetti",
-      "ozet": "İran Dışişleri Bakanlığı, Washington'un doğrudan görüşme teklifine yanıt olarak yaptırımlar kaldırılmadıkça ve ABD deniz ablukası sona ermedikçe masaya oturmayacaklarını açıkladı.",
-      "neden_onemli": "Petrol fiyatlarını ve tanker saldırılarıyla gerilen Körfez'deki enerji güvenliğini doğrudan etkiliyor.",
-      "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
+      "baslik": "Rusya-Ukrayna: Yılbaşı ateşkesi bu akşam başlıyor",
+      "ozet": "ABD arabuluculuğundaki 48 saatlik Yılbaşı ateşkesi Çarşamba gecesi yürürlüğe girecek; Zelenskiy Rusya'nın öncesinde büyük bir füze saldırısı hazırladığı uyarısında bulunurken iki taraf 700'er savaş esirini takas etmeye hazırlanıyor.",
+      "neden_onemli": "Kısa ateşkeslerin kalıcı bir barış sürecine dönüşüp dönüşmeyeceğine dair kritik bir test.",
+      "kaynak": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
     },
     {
-      "baslik": "Şeyh Hasina'nın Bangladeş'e dönüşü sınırda engellendi",
-      "ozet": "Görevden uzaklaştırılan eski Başbakan Şeyh Hasina, Hindistan'dan Benapole sınır kapısı üzerinden ülkesine dönmeye çalışırken girişinin engellendiğini söyledi; ülkede çıkan çatışmalarda yedi kişi hayatını kaybetti.",
-      "neden_onemli": "Seçim sürecindeki Bangladeş'te siyasi istikrarı ve Hindistan ile ilişkileri sarsabilir.",
-      "kaynak": "Reuters (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
+      "baslik": "Hürmüz'de tanker saldırıları sürerken petrol yatay",
+      "ozet": "Brent petrol, Hürmüz Boğazı'ndaki yeni gemi saldırılarına ve İran'ın şartları karşılanmadan ABD ile müzakereyi reddetmesine rağmen ince işlemlerde varil başına 90 dolar civarında dengelendi; Brent yılbaşından bu yana yaklaşık yüzde 50 yükseldi.",
+      "neden_onemli": "Enerji fiyatları küresel enflasyonun ve merkez bankası kararlarının ana belirleyicilerinden biri olmayı sürdürüyor.",
+      "kaynak": "Reuters (MarineLink)",
+      "url": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391"
     },
     {
-      "baslik": "Lavrov: Ukrayna ile kalıcı ateşkes yok",
-      "ozet": "Rusya Dışişleri Bakanı Lavrov, Kiev'in güçlerini yeniden toparlamak için kullanacağı gerekçesiyle kalıcı ateşkese yanaşmayacaklarını söylerken, gece boyunca düzenlenen Rus saldırıları en az dört kişiyi öldürüp Kiev'de elektrik kesintisine yol açtı.",
-      "neden_onemli": "Tarafların hazırlandığı ikinci kış tatili ateşkesinin kalıcı barışa dönüşme ihtimalini zayıflatıyor.",
-      "kaynak": "Reuters / Euronews (Yahoo News)",
-      "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-060033081.html"
+      "baslik": "İspanya Kralı hükümeti kurma görevini Feijóo'ya verdi",
+      "ozet": "Kral VI. Felipe, 29 Kasım erken seçimlerinden birinci parti çıkan Halk Partisi'nin lideri Alberto Núñez Feijóo'yu yeni hükümeti kurmakla görevlendirdi.",
+      "neden_onemli": "Avro Bölgesi'nin dördüncü büyük ekonomisinde iktidar değişimi ve AB bütçe müzakereleri açısından belirleyici.",
+      "kaynak": "Morning Star",
+      "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Ekonomik güven endeksi 27 ayın en düşüğünde",
-      "ozet": "TÜİK verilerine göre ekonomik güven endeksi aralıkta yüzde 2,6 düşüşle 95,9'a geriledi; tüketici, reel kesim ve perakende güveni azalırken hizmet ve inşaat güveni sınırlı arttı.",
-      "neden_onemli": "Ekonomide kötümserliğin derinleştiğine ve 2027'ye zayıf bir talep görünümüyle girildiğine işaret ediyor.",
-      "kaynak": "Forbes Türkiye / AA",
-      "url": "https://www.forbes.com.tr/ekonomi/ekonomik-guven-endeksi-yili-95-9-ile-dususle-kapatti"
+      "baslik": "Göreli yoksulluk oranı yüzde 13,3'e yükseldi",
+      "ozet": "TÜİK'in 2026 Yoksulluk ve Yaşam Koşulları İstatistikleri'ne göre göreli yoksulluk oranı 0,3 puan artarak yüzde 13,3 olurken maddi ve sosyal yoksunluk oranı yüzde 10,6'ya geriledi; en yüksek oran yüzde 13,8 ile İzmir bölgesinde ölçüldü.",
+      "neden_onemli": "Yüksek enflasyon ortamında gelir dağılımının ve sosyal politikaların etkinliğine dair önemli bir gösterge.",
+      "kaynak": "Haber3 / TÜİK",
+      "url": "https://www.haber3.com/ekonomi/tuik-2026-yoksulluk-ve-yasam-kosullari-istatistikleri-aciklandi-aci-gercegimiz-belgelendi-haberi-6271974"
     },
     {
-      "baslik": "EKK, AB'nin 'Made in EU' düzenlemesinin etkilerini ele aldı",
-      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanan Ekonomi Koordinasyon Kurulu, AB'nin değişen sanayi politikalarının Türkiye'nin dış ticaretine etkilerini ve devlet yardımlarının etkinliğini artırma çalışmalarını görüştü.",
-      "neden_onemli": "Başta otomotiv olmak üzere AB'ye ihracat yapan sektörlerin rekabet gücünü belirleyecek bir süreç.",
-      "kaynak": "Yeni Ankara / AA",
-      "url": "https://www.yeniankara.com.tr/guncel/28-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-195448"
+      "baslik": "Kavcıoğlu hakkındaki soruşturma izni kesinleşti",
+      "ozet": "Danıştay ilgili dairesi, Hazine ve Maliye Bakanı Şimşek'in fon soruşturması kapsamında eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında verdiği soruşturma iznine yapılan itirazları oybirliğiyle reddetti.",
+      "neden_onemli": "Finansal düzenleyiciye güven ve bankacılık sektörünü sarsan fon skandalının yargı süreci açısından kritik bir adım.",
+      "kaynak": "Medyascope",
+      "url": "https://medyascope.tv/2026/12/29/bugun-bilmeniz-gerekenler-29-aralik-2026/"
     },
     {
-      "baslik": "Ankara'dan ABD'nin Küba saldırısına tepki",
-      "ozet": "Erdoğan başkanlığındaki yılın son MYK toplantısının ardından konuşan AK Parti Sözcüsü Ömer Çelik, Küba'nın egemenliğine ve toprak bütünlüğüne yönelik saldırıların kabul edilemez olduğunu söylerken Dışişleri Bakanlığı sorunların uluslararası hukuk temelinde diyalogla çözülmesi çağrısı yaptı.",
-      "neden_onemli": "Türkiye'nin NATO müttefiki ABD'nin askeri adımına mesafeli duruşunu ortaya koyuyor.",
-      "kaynak": "Yeni Ankara / AA",
-      "url": "https://www.yeniankara.com.tr/guncel/28-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-195448"
+      "baslik": "KKTC'de BM helikopteri ihlali, Türk F-16'ları havalandı",
+      "ozet": "Ara bölgede devriye yapan bir BM helikopterinin telsiz çağrılarına yanıt vermeden Ercan Havalimanı pistine yaklaşması üzerine iki Türk F-16'sı havalandı; KKTC Dışişleri Bakanlığı ihlali protesto ederek BM'den açıklama isteyeceğini duyurdu.",
+      "neden_onemli": "Doğu Akdeniz'de zaten yüksek olan askeri gerginliği ve Kıbrıs meselesindeki diplomatik dengeleri etkileyebilir.",
+      "kaynak": "Sözcü",
+      "url": "https://www.sozcu.com.tr/kktc-de-hava-sahasi-ihlali-turk-f-16-savas-ucaklari-havalandi-p394343"
     },
     {
-      "baslik": "Resmi Gazete'de 2027 arabuluculuk tarifesi ve sağlık denetimi yönetmeliği",
-      "ozet": "Bugünkü Resmi Gazete'de 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ile Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik ve elektronik icra satışlarına dair değişiklik yayımlandı.",
-      "neden_onemli": "Zorunlu arabuluculuğa başvuran işçi, işveren ve tacirlerin maliyetlerini ve sağlık kuruluşlarının denetimini belirliyor.",
-      "kaynak": "Manşet Haber / Resmi Gazete",
-      "url": "https://mansethaber.com/haber/gundem/29-aralik-resmi-gazete-kararlari-yayimlandi/"
+      "baslik": "TÜİK bugün kasım ayı işgücü istatistiklerini açıklıyor",
+      "ozet": "Ekimde yüzde 8,3 olan işsizlik oranının kasım verisi ile hizmet üretici fiyat endeksi saat 10.00'da yayımlanacak; Ticaret Bakanı Bolat da İstanbul'da 2027 ekonomi vizyonu konferansına katılacak.",
+      "neden_onemli": "Sıkı para politikasının istihdama etkisini ve 2027'ye girerken iş gücü piyasasının durumunu gösterecek.",
+      "kaynak": "Memurlar.net / AA",
+      "url": "https://www.memurlar.net/haber/1188846/30-aralik-2026-dan-onemli-gundem-basliklari.html"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1170,
-      "olay": "Canterbury Başpiskoposu Thomas Becket, Kral II. Henry ile yaşadığı çatışmanın ardından katedralinde dört şövalye tarafından öldürüldü; olay kilise ile taç arasındaki güç mücadelesinin simgesi oldu."
+      "yil": 1853,
+      "olay": "ABD ile Meksika arasında Gadsden Satın Alması anlaşması imzalandı; ABD bugünkü Arizona ve New Mexico'nun güneyindeki toprakları satın alarak kıta sınırlarını büyük ölçüde son şekline kavuşturdu."
     },
     {
-      "yil": 1911,
-      "olay": "Sun Yat-sen, Nankin'de toplanan il temsilcileri tarafından yeni kurulan Çin Cumhuriyeti'nin geçici cumhurbaşkanı seçildi; iki bin yılı aşkın imparatorluk düzeninin sonu yaklaştı."
+      "yil": 1922,
+      "olay": "Rusya, Ukrayna, Beyaz Rusya ve Transkafkasya'nın birleşmesiyle Sovyet Sosyalist Cumhuriyetler Birliği (SSCB) resmen kuruldu."
     },
     {
-      "yil": 1989,
-      "olay": "Oyun yazarı ve muhalif aydın Václav Havel, Kadife Devrim'in ardından Çekoslovakya Federal Meclisi tarafından cumhurbaşkanı seçildi."
+      "yil": 1947,
+      "olay": "Romanya Kralı I. Mihai komünist hükümetin baskısıyla tahttan çekilmeye zorlandı ve aynı gün Romanya Halk Cumhuriyeti ilan edildi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Akan (Twi, Gana)",
-    "deyim": "Se wo were fi na wosankofa a yenkyi.",
-    "anlam": "Unuttuğun bir şeyi almak için geri dönmek yanlış değildir; geçmişten öğrenip ileriye taşımak bilgeliktir.",
-    "kultur_notu": "Gana'nın Akan halkının 'Sankofa' kavramı, başını geriye çevirmiş bir kuşla simgelenir ve Adinkra sembolleri arasında geçmişe saygıyı temsil eder.",
-    "ornek": "Yeni yıl planlarını yapmadan önce bu yılın defterlerine bir göz attım; se wo were fi na wosankofa a yenkyi."
+    "dil": "Bengalce (Bangladeş, Batı Bengal)",
+    "deyim": "যত গর্জে তত বর্ষে না",
+    "okunus": "Joto gorje, toto borşe na",
+    "anlam": "Ne kadar gürlerse o kadar yağmaz; en çok gürültü yapan çoğu zaman en az iş çıkarandır.",
+    "kultur_notu": "Muson yağmurlarıyla yaşamı şekillenen Bengal'de gökgürültüsü ile gerçek yağmur arasındaki farkı herkes bilir; deyim bu gündelik gözlemi insan davranışına uyarlar.",
+    "ornek": "Yeni yıl için yüksek sesle yüz hedef sayan arkadaşıma gülümseyip 'Joto gorje, toto borşe na; ben bir tanesine sessizce başlayacağım' dedim."
   },
   "bilim_kesif": {
-    "baslik": "Dışkı testi, kolon kanserini kolonoskopiye yakın doğrulukla yakaladı",
-    "ozet": "Cenevre Üniversitesi araştırmacıları, bağırsak bakterilerindeki ince farkları makine öğrenmesiyle çözümleyen bir yöntemle basit dışkı örneklerinden kolorektal kanser vakalarının yüzde 90'ını tespit etti. Kolonoskopinin yaklaşık yüzde 94'lük başarısına yaklaşan bu yöntem, daha kolay, ucuz ve erken taramanın yolunu açabilir.",
-    "kaynak": "Université de Genève / ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+    "baslik": "Yalıtkan nanoparçacıklar 'moleküler antenlerle' elektrikle ışık saçtı",
+    "ozet": "Cambridge Üniversitesi araştırmacıları, elektriği iletmeyen ve bu yüzden LED'lerde kullanılamayan nanoparçacıklara enerjiyi minik moleküler antenler aracılığıyla aktararak son derece saf ışık yaymalarını sağladı. Bu buluş, kanser teşhisi, derin doku görüntüleme ve yüksek hızlı veri iletimi için yeni ışık kaynaklarının önünü açabilir.",
+    "kaynak": "University of Cambridge / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W53",
@@ -103,8 +104,8 @@
     "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Dinlenme",
-    "metin": "Yılın son günlerinde bir şeyleri yetiştirme telaşı yerine biraz durmayı dene; toprak da kışın nadasa bırakılır ve bu, verimin bir parçasıdır. Bugün kendine hiçbir şey üretmek zorunda olmadığın kısa bir an ayır ve o sessizliğin seni nasıl tazelediğini fark et."
+    "tema": "Yarım kalanlarla barışmak",
+    "metin": "Yıl biterken listende hâlâ işaretlenmemiş maddeler olabilir; onları bir başarısızlık kanıtı değil, seni bir sonraki adıma çağıran açık kapılar olarak görmeyi dene. Hiçbir bahçe tek mevsimde tamamlanmaz, ama her mevsim toprağı biraz daha zenginleştirir."
   },
-  "aksam_sorusu": "Bugün kendine gerçekten dinlenmek için ne kadar alan tanıdın ve yarın bunu biraz daha büyütmek için neyi bırakabilirsin?"
+  "aksam_sorusu": "Bu yıl yarım bıraktığın şeylerden hangisi, bitmemiş olsa bile sana bir şey öğretti?"
 }
