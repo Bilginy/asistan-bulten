@@ -1,100 +1,99 @@
 {
-  "tarih": "2026-12-30",
-  "olusturulma": "2026-12-30T07:45:00+03:00",
+  "tarih": "2026-12-31",
+  "olusturulma": "2026-12-31T07:40:00+03:00",
   "dunya": [
     {
-      "baslik": "BM Güvenlik Konseyi'nde Küba gerginliği",
-      "ozet": "ABD'nin Küba'daki askeri hedefleri vurmasının ardından toplanan acil oturumda Rusya ve Çin saldırıyı sert dille kınadı, Küba saldırıyı yasadışı bir işgal girişimi olarak nitelendirirken ABD kararın doğru olduğunu savundu.",
-      "neden_onemli": "Büyük güçler arasındaki kutuplaşmayı derinleştirip Karayipler'de yeni bir kriz cephesi açıyor.",
-      "kaynak": "The Standard / SBS News",
-      "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
+      "baslik": "Rusya-Ukrayna Yılbaşı ateşkesi başladı",
+      "ozet": "ABD ve BAE'nin aracılığıyla iki taraf Belarus'ta 350'şer savaş esirini takas etti ve 48 saatlik ateşkes yürürlüğe girdi; ancak Rusya ateşkesten saatler önce 15 balistik füze, 40 seyir füzesi ve yaklaşık 350 insansız hava aracıyla büyük bir saldırı düzenledi.",
+      "neden_onemli": "Kısa süreli ateşkeslerin kalıcı bir barış sürecine evrilip evrilemeyeceğinin sınandığı kritik bir an.",
+      "kaynak": "Reuters / Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/us-pressed-cuba-ports-oil-095128200.html"
     },
     {
-      "baslik": "BM Genel Sekreteri Guterres'ten itidal çağrısı",
-      "ozet": "Guterres, Güvenlik Konseyi'nde taraflara itidal, diyalog ve BM Şartı'na saygı çağrısı yaparken WSJ analizine göre Küba'ya yönelik operasyon emirden tamamlanmaya 32 dakika sürdü.",
-      "neden_onemli": "Uluslararası hukukun ve çok taraflı düzenin sınandığı bir dönemi işaret ediyor.",
-      "kaynak": "The Standard",
-      "url": "https://www.thestandard.com.hk/news/article/352649/Morning-Recap-December-30-2026"
+      "baslik": "Küba saldırısı BM'de Batılı müttefikleri de ayırdı",
+      "ozet": "Trump, Havana limanının bombalanmasında bölgedeki komünizmi sona erdirme amacının da bulunduğunu söylerken İngiltere saldırı için yeterli hukuki gerekçe görmediğini, Fransa ise saldırının yasadışı olduğunu Güvenlik Konseyi'nde dile getirdi.",
+      "neden_onemli": "ABD'nin en yakın müttefikleriyle uluslararası hukuk konusunda açık bir ayrışmaya düştüğünü gösteriyor.",
+      "kaynak": "The Tech Pencil (Reuters derlemesi)",
+      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
     },
     {
-      "baslik": "Rusya-Ukrayna: Yılbaşı ateşkesi bu akşam başlıyor",
-      "ozet": "ABD arabuluculuğundaki 48 saatlik Yılbaşı ateşkesi Çarşamba gecesi yürürlüğe girecek; Zelenskiy Rusya'nın öncesinde büyük bir füze saldırısı hazırladığı uyarısında bulunurken iki taraf 700'er savaş esirini takas etmeye hazırlanıyor.",
-      "neden_onemli": "Kısa ateşkeslerin kalıcı bir barış sürecine dönüşüp dönüşmeyeceğine dair kritik bir test.",
-      "kaynak": "Euronews",
-      "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+      "baslik": "ABD stoklarındaki sürpriz artış petrolü düşürdü",
+      "ozet": "API verilerinin ABD ham petrol stoklarında beklenmedik biçimde 8,5 milyon varillik artışa işaret etmesiyle Brent yüzde 2'den fazla gerileyerek varil başına 87 dolar civarına indi; Husi saldırıları ve Küba gerginliği fiyatlara kalıcı bir risk primi ekleyemedi.",
+      "neden_onemli": "Yıl boyunca Hürmüz krizinden beslenen enerji fiyatlarının yön arayışı, küresel enflasyon görünümünü doğrudan etkiliyor.",
+      "kaynak": "Political.org / Reuters",
+      "url": "https://political.org/2026/12/29/oil-falls-more-than-1-as-traders-shrug-off-houthi-strikes-and-us-attack-on-cuba/"
     },
     {
-      "baslik": "Hürmüz'de tanker saldırıları sürerken petrol yatay",
-      "ozet": "Brent petrol, Hürmüz Boğazı'ndaki yeni gemi saldırılarına ve İran'ın şartları karşılanmadan ABD ile müzakereyi reddetmesine rağmen ince işlemlerde varil başına 90 dolar civarında dengelendi; Brent yılbaşından bu yana yaklaşık yüzde 50 yükseldi.",
-      "neden_onemli": "Enerji fiyatları küresel enflasyonun ve merkez bankası kararlarının ana belirleyicilerinden biri olmayı sürdürüyor.",
-      "kaynak": "Reuters (MarineLink)",
-      "url": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391"
+      "baslik": "Dolar 22 ayın zirvesine yakın, Fed'den ocakta artış bekleniyor",
+      "ozet": "Dolar endeksi Fed tutanakları öncesinde 106,9 seviyesine yükselerek yılı yaklaşık yüzde 9 kazançla kapatmaya hazırlanırken piyasalar ocak ayında yeni bir faiz artırımına yaklaşık yüzde 84 olasılık biçiyor.",
+      "neden_onemli": "Güçlü dolar ve sıkılaşan Fed, gelişmekte olan ülke para birimleri ve borçlanma maliyetleri üzerinde baskı yaratıyor.",
+      "kaynak": "The Tech Pencil (Reuters derlemesi)",
+      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
     },
     {
-      "baslik": "İspanya Kralı hükümeti kurma görevini Feijóo'ya verdi",
-      "ozet": "Kral VI. Felipe, 29 Kasım erken seçimlerinden birinci parti çıkan Halk Partisi'nin lideri Alberto Núñez Feijóo'yu yeni hükümeti kurmakla görevlendirdi.",
-      "neden_onemli": "Avro Bölgesi'nin dördüncü büyük ekonomisinde iktidar değişimi ve AB bütçe müzakereleri açısından belirleyici.",
-      "kaynak": "Morning Star",
-      "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
+      "baslik": "Google: Gemini modellerinin kodları kopyalandı",
+      "ozet": "Google, bir çalışanın ele geçirilmiş kimlik bilgilerini kullanan bir saldırganın 24-25 Aralık'ta iki Gemini model sürümüne ait kodları kopyaladığını açıkladı; şirket müşteri verilerinin veya modellerin değiştirildiğine dair iz bulmadığını belirterek durumu SEC'e bildirdi.",
+      "neden_onemli": "Yapay zekâ yarışında model güvenliğinin ulusal ve ticari bir öncelik hâline geldiğini gösteriyor.",
+      "kaynak": "The Tech Pencil (Reuters derlemesi)",
+      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
     }
   ],
   "turkiye": [
     {
-      "baslik": "Göreli yoksulluk oranı yüzde 13,3'e yükseldi",
-      "ozet": "TÜİK'in 2026 Yoksulluk ve Yaşam Koşulları İstatistikleri'ne göre göreli yoksulluk oranı 0,3 puan artarak yüzde 13,3 olurken maddi ve sosyal yoksunluk oranı yüzde 10,6'ya geriledi; en yüksek oran yüzde 13,8 ile İzmir bölgesinde ölçüldü.",
-      "neden_onemli": "Yüksek enflasyon ortamında gelir dağılımının ve sosyal politikaların etkinliğine dair önemli bir gösterge.",
-      "kaynak": "Haber3 / TÜİK",
-      "url": "https://www.haber3.com/ekonomi/tuik-2026-yoksulluk-ve-yasam-kosullari-istatistikleri-aciklandi-aci-gercegimiz-belgelendi-haberi-6271974"
-    },
-    {
-      "baslik": "Kavcıoğlu hakkındaki soruşturma izni kesinleşti",
-      "ozet": "Danıştay ilgili dairesi, Hazine ve Maliye Bakanı Şimşek'in fon soruşturması kapsamında eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında verdiği soruşturma iznine yapılan itirazları oybirliğiyle reddetti.",
-      "neden_onemli": "Finansal düzenleyiciye güven ve bankacılık sektörünü sarsan fon skandalının yargı süreci açısından kritik bir adım.",
+      "baslik": "MSB: S-400'ler Türkiye'den ayrıldı",
+      "ozet": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurdu ve bu konudaki mektubun Bakan Yaşar Güler tarafından ABD Savaş Bakanı Pete Hegseth'e iletildiğini bildirdi.",
+      "neden_onemli": "Yıllardır Türkiye-ABD ilişkilerini ve F-35 meselesini kilitleyen başlıca sorunun çözülmesinin önünü açabilir.",
       "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/29/bugun-bilmeniz-gerekenler-29-aralik-2026/"
+      "url": "https://medyascope.tv/2026/12/30/bugun-bilmeniz-gerekenler-30-aralik-2026/"
     },
     {
-      "baslik": "KKTC'de BM helikopteri ihlali, Türk F-16'ları havalandı",
-      "ozet": "Ara bölgede devriye yapan bir BM helikopterinin telsiz çağrılarına yanıt vermeden Ercan Havalimanı pistine yaklaşması üzerine iki Türk F-16'sı havalandı; KKTC Dışişleri Bakanlığı ihlali protesto ederek BM'den açıklama isteyeceğini duyurdu.",
-      "neden_onemli": "Doğu Akdeniz'de zaten yüksek olan askeri gerginliği ve Kıbrıs meselesindeki diplomatik dengeleri etkileyebilir.",
-      "kaynak": "Sözcü",
-      "url": "https://www.sozcu.com.tr/kktc-de-hava-sahasi-ihlali-turk-f-16-savas-ucaklari-havalandi-p394343"
+      "baslik": "İşsizlik kasımda yüzde 9,3'e yükseldi",
+      "ozet": "TÜİK verilerine göre mevsimsellikten arındırılmış işsizlik oranı kasımda 0,9 puan artarak yüzde 9,3 ile yılın en yüksek seviyesine çıkarken işsiz sayısı 361 bin kişi artıp 3 milyon 352 bine, genç işsizliği de yüzde 18,1'e yükseldi.",
+      "neden_onemli": "Sıkı para politikasının iş gücü piyasasına yansımalarının belirginleştiğine işaret ediyor.",
+      "kaynak": "Forbes Türkiye / TÜİK",
+      "url": "https://www.forbes.com.tr/ekonomi/turkiye-de-issizlik-orani-kasimda-yuzde-9-3-e-yukseldi"
     },
     {
-      "baslik": "TÜİK bugün kasım ayı işgücü istatistiklerini açıklıyor",
-      "ozet": "Ekimde yüzde 8,3 olan işsizlik oranının kasım verisi ile hizmet üretici fiyat endeksi saat 10.00'da yayımlanacak; Ticaret Bakanı Bolat da İstanbul'da 2027 ekonomi vizyonu konferansına katılacak.",
-      "neden_onemli": "Sıkı para politikasının istihdama etkisini ve 2027'ye girerken iş gücü piyasasının durumunu gösterecek.",
-      "kaynak": "Memurlar.net / AA",
-      "url": "https://www.memurlar.net/haber/1188846/30-aralik-2026-dan-onemli-gundem-basliklari.html"
+      "baslik": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11",
+      "ozet": "Hizmet Üretici Fiyat Endeksi kasımda aylık bazda yüzde 0,18 gerilerken yıllık bazda yüzde 35,11 arttı; en yüksek yıllık artış yüzde 43,95 ile ulaştırma ve depolama hizmetlerinde görüldü.",
+      "neden_onemli": "Hizmet fiyatlarındaki katılık, dezenflasyon sürecinin en zorlu halkasını oluşturuyor.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340"
+    },
+    {
+      "baslik": "İBB davasında aylık tutukluluk incelemesi yapıldı",
+      "ozet": "İstanbul 33. Ağır Ceza Mahkemesi, İBB davasındaki aylık tutukluluk incelemesinde bir sanığın tahliyesine karar verirken 36 kişinin tutukluluk hâlinin devamına hükmetti.",
+      "neden_onemli": "Siyasi gündemi ve yerel yönetimlere ilişkin tartışmaları belirleyen en kritik davalardan biri olmayı sürdürüyor.",
+      "kaynak": "Medyascope",
+      "url": "https://medyascope.tv/2026/12/30/bugun-bilmeniz-gerekenler-30-aralik-2026/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1853,
-      "olay": "ABD ile Meksika arasında Gadsden Satın Alması anlaşması imzalandı; ABD bugünkü Arizona ve New Mexico'nun güneyindeki toprakları satın alarak kıta sınırlarını büyük ölçüde son şekline kavuşturdu."
+      "yil": 1600,
+      "olay": "İngiltere Kraliçesi I. Elizabeth, Doğu Hint Ticaret Şirketi'ne kraliyet fermanı vererek dünya tarihinin en etkili ticari şirketlerinden birinin kuruluşunu resmîleştirdi."
     },
     {
-      "yil": 1922,
-      "olay": "Rusya, Ukrayna, Beyaz Rusya ve Transkafkasya'nın birleşmesiyle Sovyet Sosyalist Cumhuriyetler Birliği (SSCB) resmen kuruldu."
+      "yil": 1879,
+      "olay": "Thomas Edison, Menlo Park'taki laboratuvarında akkor ampulünü ilk kez halka açık bir gösteriyle tanıttı."
     },
     {
-      "yil": 1947,
-      "olay": "Romanya Kralı I. Mihai komünist hükümetin baskısıyla tahttan çekilmeye zorlandı ve aynı gün Romanya Halk Cumhuriyeti ilan edildi."
+      "yil": 1999,
+      "olay": "ABD, 1977 Torrijos-Carter Antlaşmaları uyarınca Panama Kanalı'nın denetimini tamamen Panama'ya devretti."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Bengalce (Bangladeş, Batı Bengal)",
-    "deyim": "যত গর্জে তত বর্ষে না",
-    "okunus": "Joto gorje, toto borşe na",
-    "anlam": "Ne kadar gürlerse o kadar yağmaz; en çok gürültü yapan çoğu zaman en az iş çıkarandır.",
-    "kultur_notu": "Muson yağmurlarıyla yaşamı şekillenen Bengal'de gökgürültüsü ile gerçek yağmur arasındaki farkı herkes bilir; deyim bu gündelik gözlemi insan davranışına uyarlar.",
-    "ornek": "Yeni yıl için yüksek sesle yüz hedef sayan arkadaşıma gülümseyip 'Joto gorje, toto borşe na; ben bir tanesine sessizce başlayacağım' dedim."
+    "dil": "Hausaca (Nijerya, Nijer)",
+    "deyim": "Sannu sannu bā ta hana zuwa",
+    "anlam": "Yavaş yavaş gitmek varmaya engel değildir; sabırla atılan küçük adımlar insanı mutlaka hedefe ulaştırır.",
+    "kultur_notu": "Batı Afrika'nın en yaygın dillerinden Hausaca'da bu atasözü, uzun kervan yolculuklarının ve pazar ticaretinin öğrettiği sabır kültürünü yansıtır.",
+    "ornek": "Yeni yıl hedeflerimin hepsine ilk ayda ulaşamayacağımı biliyorum ama 'Sannu sannu bā ta hana zuwa' deyip her gün biraz ilerlemeye kararlıyım."
   },
   "bilim_kesif": {
-    "baslik": "Yalıtkan nanoparçacıklar 'moleküler antenlerle' elektrikle ışık saçtı",
-    "ozet": "Cambridge Üniversitesi araştırmacıları, elektriği iletmeyen ve bu yüzden LED'lerde kullanılamayan nanoparçacıklara enerjiyi minik moleküler antenler aracılığıyla aktararak son derece saf ışık yaymalarını sağladı. Bu buluş, kanser teşhisi, derin doku görüntüleme ve yüksek hızlı veri iletimi için yeni ışık kaynaklarının önünü açabilir.",
-    "kaynak": "University of Cambridge / ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
+    "baslik": "Kan testi, Alzheimer'daki yanlış teşhislerin çoğunu düzeltti",
+    "ozet": "WashU Medicine ve Lund Üniversitesi araştırmacıları, İsveç'te 1.194 hastada beyindeki amiloid plaklarını kandaki protein oranlarından tahmin eden bir testi denedi; doktorların ilk değerlendirmede yanıldığı vakaların yaklaşık dörtte üçünde test doğru teşhise işaret etti. JAMA Neurology'de yayımlanan çalışma, net pozitif ve negatif sonuçların yüzde 90'ın üzerinde isabetli olduğunu gösterdi.",
+    "kaynak": "WashU Medicine / ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W53",
@@ -104,8 +103,8 @@
     "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Yarım kalanlarla barışmak",
-    "metin": "Yıl biterken listende hâlâ işaretlenmemiş maddeler olabilir; onları bir başarısızlık kanıtı değil, seni bir sonraki adıma çağıran açık kapılar olarak görmeyi dene. Hiçbir bahçe tek mevsimde tamamlanmaz, ama her mevsim toprağı biraz daha zenginleştirir."
+    "tema": "Eşikte durmak",
+    "metin": "Bir yılın son günü, ne tamamen geçmişe ne de tamamen geleceğe ait olan nadir bir eşiktir. Bugün kendine yeni sözler vermek için acele etme; önce bu yıl seni taşıyan şeyleri, en sessiz olanlar da dahil, bir kez daha hatırla. Yarına en sağlam adım, nereden geldiğini bilen ayakla atılır."
   },
-  "aksam_sorusu": "Bu yıl yarım bıraktığın şeylerden hangisi, bitmemiş olsa bile sana bir şey öğretti?"
+  "aksam_sorusu": "Bu yıl sana en çok iyi gelen küçük alışkanlık neydi ve onu yeni yıla nasıl taşımak istersin?"
 }
