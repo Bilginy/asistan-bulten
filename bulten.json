@@ -1,99 +1,92 @@
 {
-  "tarih": "2026-12-31",
-  "olusturulma": "2026-12-31T07:40:00+03:00",
+  "tarih": "2027-01-01",
+  "olusturulma": "2027-01-01T07:30:00+03:00",
   "dunya": [
     {
-      "baslik": "Rusya-Ukrayna Yılbaşı ateşkesi başladı",
-      "ozet": "ABD ve BAE'nin aracılığıyla iki taraf Belarus'ta 350'şer savaş esirini takas etti ve 48 saatlik ateşkes yürürlüğe girdi; ancak Rusya ateşkesten saatler önce 15 balistik füze, 40 seyir füzesi ve yaklaşık 350 insansız hava aracıyla büyük bir saldırı düzenledi.",
-      "neden_onemli": "Kısa süreli ateşkeslerin kalıcı bir barış sürecine evrilip evrilemeyeceğinin sınandığı kritik bir an.",
-      "kaynak": "Reuters / Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/articles/us-pressed-cuba-ports-oil-095128200.html"
+      "baslik": "İran: 'Savaşa her zamankinden hazırız'",
+      "ozet": "Trump'ın güvenlik ekibinin Mar-a-Lago'da İran'a yönelik saldırıların yeniden başlatılması seçeneğini görüşmesinin ardından Dışişleri Bakanı Arakçi, ülkesinin topyekûn savaşa dönmeye hazır olduğunu açıkladı ve bu haberlerle petrol fiyatları yüzde 5'in üzerinde yükseldi.",
+      "neden_onemli": "Hürmüz Boğazı'ndaki kriz yeniden tırmanırsa küresel enerji fiyatları ve enflasyon doğrudan etkilenir.",
+      "kaynak": "Reuters / Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-ready-renewed-war-trump-weighs-resuming-strikes"
     },
     {
-      "baslik": "Küba saldırısı BM'de Batılı müttefikleri de ayırdı",
-      "ozet": "Trump, Havana limanının bombalanmasında bölgedeki komünizmi sona erdirme amacının da bulunduğunu söylerken İngiltere saldırı için yeterli hukuki gerekçe görmediğini, Fransa ise saldırının yasadışı olduğunu Güvenlik Konseyi'nde dile getirdi.",
-      "neden_onemli": "ABD'nin en yakın müttefikleriyle uluslararası hukuk konusunda açık bir ayrışmaya düştüğünü gösteriyor.",
-      "kaynak": "The Tech Pencil (Reuters derlemesi)",
-      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
+      "baslik": "ABD, rafine bakıra yüzde 15 gümrük vergisi getirdi",
+      "ozet": "Trump, bugünden itibaren geçerli olmak üzere rafine bakır ithalatına yüzde 15, 2028'den itibaren yüzde 30 vergi uygulanmasına karar verdi; Londra Metal Borsası'nda bakır fiyatı gün içinde yüzde 8'e varan sıçrama yaptı.",
+      "neden_onemli": "Elektrifikasyonun temel metalinde arz sıkışması, küresel üretim maliyetlerini artırabilir.",
+      "kaynak": "Reuters / RTÉ",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604403-trump-hits-refined-copper-imports-with-15-tariff/"
     },
     {
-      "baslik": "ABD stoklarındaki sürpriz artış petrolü düşürdü",
-      "ozet": "API verilerinin ABD ham petrol stoklarında beklenmedik biçimde 8,5 milyon varillik artışa işaret etmesiyle Brent yüzde 2'den fazla gerileyerek varil başına 87 dolar civarına indi; Husi saldırıları ve Küba gerginliği fiyatlara kalıcı bir risk primi ekleyemedi.",
-      "neden_onemli": "Yıl boyunca Hürmüz krizinden beslenen enerji fiyatlarının yön arayışı, küresel enflasyon görünümünü doğrudan etkiliyor.",
-      "kaynak": "Political.org / Reuters",
-      "url": "https://political.org/2026/12/29/oil-falls-more-than-1-as-traders-shrug-off-houthi-strikes-and-us-attack-on-cuba/"
+      "baslik": "Ukrayna, tam ölçekli savaşın en başarılı yılını kapattı",
+      "ozet": "Ukrayna Genelkurmay Başkanı Drapatiy'e göre Ukrayna 2026'da yaklaşık 1.200 kilometrekare toprağı geri alırken Rusya yalnızca 1.700 kilometrekare ilerleyebildi; bu, Kiev'in 2022'den bu yana en büyük toprak kazanımı oldu.",
+      "neden_onemli": "Cephedeki dengenin değişmesi, barış müzakerelerindeki pazarlık güçlerini doğrudan etkiliyor.",
+      "kaynak": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/"
     },
     {
-      "baslik": "Dolar 22 ayın zirvesine yakın, Fed'den ocakta artış bekleniyor",
-      "ozet": "Dolar endeksi Fed tutanakları öncesinde 106,9 seviyesine yükselerek yılı yaklaşık yüzde 9 kazançla kapatmaya hazırlanırken piyasalar ocak ayında yeni bir faiz artırımına yaklaşık yüzde 84 olasılık biçiyor.",
-      "neden_onemli": "Güçlü dolar ve sıkılaşan Fed, gelişmekte olan ülke para birimleri ve borçlanma maliyetleri üzerinde baskı yaratıyor.",
-      "kaynak": "The Tech Pencil (Reuters derlemesi)",
-      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
-    },
-    {
-      "baslik": "Google: Gemini modellerinin kodları kopyalandı",
-      "ozet": "Google, bir çalışanın ele geçirilmiş kimlik bilgilerini kullanan bir saldırganın 24-25 Aralık'ta iki Gemini model sürümüne ait kodları kopyaladığını açıkladı; şirket müşteri verilerinin veya modellerin değiştirildiğine dair iz bulmadığını belirterek durumu SEC'e bildirdi.",
-      "neden_onemli": "Yapay zekâ yarışında model güvenliğinin ulusal ve ticari bir öncelik hâline geldiğini gösteriyor.",
-      "kaynak": "The Tech Pencil (Reuters derlemesi)",
-      "url": "https://thetechpencil.com/article/world-report-2026-12-30"
+      "baslik": "Fed tutanakları sıkılaşma beklentisini güçlendirdi",
+      "ozet": "Fed'in aralık toplantısı tutanakları faiz artırımlarının süreceği yönündeki mesajı pekiştirirken ABD'nin 10 yıllık tahvil faizi yüzde 5'in üzerine çıktı, dolar endeksi 107'ye yaklaştı ve piyasalar ocakta yeni bir artışı büyük ölçüde fiyatladı.",
+      "neden_onemli": "Yüksek ABD faizleri ve güçlü dolar, gelişmekte olan ülkelerin borçlanma maliyetini artırıyor.",
+      "kaynak": "BS Finans",
+      "url": "https://bsfinans.com/borsa-istanbul-sabah-baskisi-31-aralik-2026/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "MSB: S-400'ler Türkiye'den ayrıldı",
-      "ozet": "Milli Savunma Bakanlığı, Rusya'dan alınan S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurdu ve bu konudaki mektubun Bakan Yaşar Güler tarafından ABD Savaş Bakanı Pete Hegseth'e iletildiğini bildirdi.",
-      "neden_onemli": "Yıllardır Türkiye-ABD ilişkilerini ve F-35 meselesini kilitleyen başlıca sorunun çözülmesinin önünü açabilir.",
-      "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/30/bugun-bilmeniz-gerekenler-30-aralik-2026/"
+      "baslik": "MSB: S-400'ler devredildi, ABD'den somut adım bekliyoruz",
+      "ozet": "Milli Savunma Bakanlığı, S-400 sistemlerinin Türkiye'den gönderildiğini ve devredildiği ülkenin güvenlik nedeniyle şimdilik açıklanmayacağını bildirerek ABD'den CAATSA yaptırımlarının kaldırılması ve F-35 programına dönüş için hukuki süreçleri hızla tamamlamasını istedi.",
+      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren kilitlenmenin çözülmesinin önünü açabilir.",
+      "kaynak": "NTV",
+      "url": "https://www.ntv.com.tr/gundem/msbden-abdye-s-400-mesaji-1758134"
     },
     {
-      "baslik": "İşsizlik kasımda yüzde 9,3'e yükseldi",
-      "ozet": "TÜİK verilerine göre mevsimsellikten arındırılmış işsizlik oranı kasımda 0,9 puan artarak yüzde 9,3 ile yılın en yüksek seviyesine çıkarken işsiz sayısı 361 bin kişi artıp 3 milyon 352 bine, genç işsizliği de yüzde 18,1'e yükseldi.",
-      "neden_onemli": "Sıkı para politikasının iş gücü piyasasına yansımalarının belirginleştiğine işaret ediyor.",
-      "kaynak": "Forbes Türkiye / TÜİK",
-      "url": "https://www.forbes.com.tr/ekonomi/turkiye-de-issizlik-orani-kasimda-yuzde-9-3-e-yukseldi"
+      "baslik": "Borsa İstanbul 2026'yı yükselişle kapattı",
+      "ozet": "BIST 100 endeksi yılın son işlem gününü yüzde 2,13 artışla 11.762 puandan tamamlarken yıllık getirisi yaklaşık yüzde 4,5'te kaldı; aynı dönemde dolar/TL yaklaşık yüzde 20 yükselerek 51,8 seviyesine çıktı.",
+      "neden_onemli": "Endeksin dolar bazında ciddi kayıpla kapanması, yatırımcı açısından reel getirinin zayıf kaldığını gösteriyor.",
+      "kaynak": "Ekotürk",
+      "url": "https://www.ekoturk.com/borsa/borsa-istanbul-yili-yukselisle-tamamladi"
     },
     {
-      "baslik": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11",
-      "ozet": "Hizmet Üretici Fiyat Endeksi kasımda aylık bazda yüzde 0,18 gerilerken yıllık bazda yüzde 35,11 arttı; en yüksek yıllık artış yüzde 43,95 ile ulaştırma ve depolama hizmetlerinde görüldü.",
-      "neden_onemli": "Hizmet fiyatlarındaki katılık, dezenflasyon sürecinin en zorlu halkasını oluşturuyor.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340"
+      "baslik": "Yeni asgari ücret ve vergi düzenlemeleri yürürlükte",
+      "ozet": "Bugünden itibaren net asgari ücret 36.521 lira, brüt asgari ücret 42.966 lira olarak uygulanmaya başlarken dijital hizmet vergisi oranı da yüzde 5'ten yüzde 2,5'e indi.",
+      "neden_onemli": "Milyonlarca çalışanın geliri ve işverenlerin maliyetleri yeni yılın enflasyon seyrini etkileyecek.",
+      "kaynak": "Ekonomi Gazetesi",
+      "url": "https://www.ekonomigazetesi.com/ekonomi/2027-yilinda-86-milyonu-etkileyecek-duzenlemeler-95354"
     },
     {
-      "baslik": "İBB davasında aylık tutukluluk incelemesi yapıldı",
-      "ozet": "İstanbul 33. Ağır Ceza Mahkemesi, İBB davasındaki aylık tutukluluk incelemesinde bir sanığın tahliyesine karar verirken 36 kişinin tutukluluk hâlinin devamına hükmetti.",
-      "neden_onemli": "Siyasi gündemi ve yerel yönetimlere ilişkin tartışmaları belirleyen en kritik davalardan biri olmayı sürdürüyor.",
-      "kaynak": "Medyascope",
-      "url": "https://medyascope.tv/2026/12/30/bugun-bilmeniz-gerekenler-30-aralik-2026/"
+      "baslik": "Mevduat güvencesi yükseldi, elektrikte tarife sınırı düştü",
+      "ozet": "TMSF kararıyla sigortalı mevduat ve katılım fonlarının güvence limiti 1,2 milyon liradan 1,6 milyon liraya çıkarken EPDK düzenlemesiyle konut aboneleri için yıllık düşük tarifeli tüketim sınırı 4 bin kilovatsaatten 3 bin kilovatsaate indirildi.",
+      "neden_onemli": "Tasarruf sahiplerinin korunmasını ve yüksek tüketimli hanelerin elektrik faturalarını doğrudan ilgilendiriyor.",
+      "kaynak": "Milli Gazete",
+      "url": "https://www.milligazete.com.tr/1-ocakta-her-sey-degisiyor-milyonlari-ilgilendiren-yeni-duzenlemeler-belli-oldu"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1600,
-      "olay": "İngiltere Kraliçesi I. Elizabeth, Doğu Hint Ticaret Şirketi'ne kraliyet fermanı vererek dünya tarihinin en etkili ticari şirketlerinden birinin kuruluşunu resmîleştirdi."
+      "yil": 1863,
+      "olay": "ABD Başkanı Abraham Lincoln'ün imzaladığı Özgürlük Bildirgesi yürürlüğe girdi; isyancı Konfedere eyaletlerdeki köleler özgür ilan edildi."
     },
     {
-      "yil": 1879,
-      "olay": "Thomas Edison, Menlo Park'taki laboratuvarında akkor ampulünü ilk kez halka açık bir gösteriyle tanıttı."
+      "yil": 1926,
+      "olay": "Türkiye'de Rumi ve Hicri takvimlerin yerine uluslararası Miladi takvim ile 24 saatlik uluslararası saat sistemi resmen kullanılmaya başlandı."
     },
     {
       "yil": 1999,
-      "olay": "ABD, 1977 Torrijos-Carter Antlaşmaları uyarınca Panama Kanalı'nın denetimini tamamen Panama'ya devretti."
+      "olay": "Avro, 11 Avrupa Birliği ülkesinde ortak para birimi olarak bankacılık ve finans işlemlerinde kullanılmaya başladı; banknot ve madeni paralar ise 2002'de tedavüle girdi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Hausaca (Nijerya, Nijer)",
-    "deyim": "Sannu sannu bā ta hana zuwa",
-    "anlam": "Yavaş yavaş gitmek varmaya engel değildir; sabırla atılan küçük adımlar insanı mutlaka hedefe ulaştırır.",
-    "kultur_notu": "Batı Afrika'nın en yaygın dillerinden Hausaca'da bu atasözü, uzun kervan yolculuklarının ve pazar ticaretinin öğrettiği sabır kültürünü yansıtır.",
-    "ornek": "Yeni yıl hedeflerimin hepsine ilk ayda ulaşamayacağımı biliyorum ama 'Sannu sannu bā ta hana zuwa' deyip her gün biraz ilerlemeye kararlıyım."
+    "dil": "Somalice (Somali, Afrika Boynuzu)",
+    "deyim": "Nin aan dhul marin dhaayo ma leh.",
+    "anlam": "Dünyayı dolaşmamış kişinin gözü yoktur; yeni yerler görmeyen, gerçekten görmeyi de öğrenemez.",
+    "kultur_notu": "Göçebe hayvancılığın ve uzun kervan yollarının şekillendirdiği Somali kültüründe yolculuk, bilgeliğin ve sağduyunun en önemli kaynağı sayılır.",
+    "ornek": "Bu yıl hiç gitmediğim bir şehre gitmeyi kendime söz verdim; Somalilerin dediği gibi, 'Nin aan dhul marin dhaayo ma leh.'"
   },
   "bilim_kesif": {
-    "baslik": "Kan testi, Alzheimer'daki yanlış teşhislerin çoğunu düzeltti",
-    "ozet": "WashU Medicine ve Lund Üniversitesi araştırmacıları, İsveç'te 1.194 hastada beyindeki amiloid plaklarını kandaki protein oranlarından tahmin eden bir testi denedi; doktorların ilk değerlendirmede yanıldığı vakaların yaklaşık dörtte üçünde test doğru teşhise işaret etti. JAMA Neurology'de yayımlanan çalışma, net pozitif ve negatif sonuçların yüzde 90'ın üzerinde isabetli olduğunu gösterdi.",
-    "kaynak": "WashU Medicine / ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+    "baslik": "Antarktika'nın bir parçası bir zamanlar Teksas kıyısındaymış",
+    "ozet": "Texas Üniversitesi araştırmacıları, Batı Antarktika'daki Ellsworth Dağları'nın kayalarının yaş, kimya ve fosil içeriği bakımından Orta ve Batı Teksas'taki kayalarla birebir örtüştüğünü göstererek bu bölgenin yaklaşık 500 milyon yıl önce Kuzey Amerika'nın çekirdeğine bağlı olduğunu ortaya koydu. Geosphere dergisinde yayımlanan bulgular, Pangea'dan önce kısa ömürlü bir süper kıta olan Pannotia'nın varlığını destekliyor ve bu kıtanın dağılmasının Kambriyen patlamasına katkı sağlamış olabileceğini düşündürüyor.",
+    "kaynak": "University of Texas at Austin / SciTechDaily",
+    "url": "https://scitechdaily.com/scientists-discover-part-of-antarctica-was-once-attached-to-ancient-north-america/"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W53",
@@ -103,8 +96,8 @@
     "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Eşikte durmak",
-    "metin": "Bir yılın son günü, ne tamamen geçmişe ne de tamamen geleceğe ait olan nadir bir eşiktir. Bugün kendine yeni sözler vermek için acele etme; önce bu yıl seni taşıyan şeyleri, en sessiz olanlar da dahil, bir kez daha hatırla. Yarına en sağlam adım, nereden geldiğini bilen ayakla atılır."
+    "tema": "Yumuşak başlangıç",
+    "metin": "Yeni bir yılın ilk sabahı, kusursuz bir plan değil, nazik bir başlangıç ister. Bugün kendinden büyük değişimler talep etmek yerine sadece bir pencere aç, bir bardak suyu yavaş iç, sevdiğin birine iyi ki varsın de. Bir yıl, çoğu zaman sessizce atılan bu ilk küçük adımların üzerine kurulur."
   },
-  "aksam_sorusu": "Bu yıl sana en çok iyi gelen küçük alışkanlık neydi ve onu yeni yıla nasıl taşımak istersin?"
+  "aksam_sorusu": "Yeni yılın ilk gününde seni en çok ne gülümsetti ve bu yıl hayatında daha fazla yer açmak istediğin şey ne?"
 }
