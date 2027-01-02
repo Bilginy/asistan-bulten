@@ -174,6 +174,11 @@
       "tarih": "2027-01-01",
       "dil": "Somalice (Somali, Afrika Boynuzu)",
       "deyim": "Nin aan dhul marin dhaayo ma leh."
+    },
+    {
+      "tarih": "2027-01-02",
+      "dil": "Lakotaca (Kuzey Amerika yerlileri, Büyük Ovalar)",
+      "deyim": "Mitákuye Oyás'iŋ"
     }
   ],
   "kitaplar": [
@@ -348,6 +353,10 @@
     {
       "tarih": "2027-01-01",
       "baslik": "Antarktika'nın bir parçası bir zamanlar Teksas kıyısındaymış"
+    },
+    {
+      "tarih": "2027-01-02",
+      "baslik": "Webb, bir yıldızın patlamadan saatler önce geçirdiği dönüşümü yakaladı"
     }
   ]
 }
