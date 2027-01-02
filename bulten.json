@@ -1,92 +1,99 @@
 {
-  "tarih": "2027-01-01",
-  "olusturulma": "2027-01-01T07:30:00+03:00",
+  "tarih": "2027-01-02",
+  "olusturulma": "2027-01-02T07:25:00+03:00",
   "dunya": [
     {
-      "baslik": "İran: 'Savaşa her zamankinden hazırız'",
-      "ozet": "Trump'ın güvenlik ekibinin Mar-a-Lago'da İran'a yönelik saldırıların yeniden başlatılması seçeneğini görüşmesinin ardından Dışişleri Bakanı Arakçi, ülkesinin topyekûn savaşa dönmeye hazır olduğunu açıkladı ve bu haberlerle petrol fiyatları yüzde 5'in üzerinde yükseldi.",
-      "neden_onemli": "Hürmüz Boğazı'ndaki kriz yeniden tırmanırsa küresel enerji fiyatları ve enflasyon doğrudan etkilenir.",
-      "kaynak": "Reuters / Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-ready-renewed-war-trump-weighs-resuming-strikes"
+      "baslik": "ABD ve İsrail, İran'a yeni büyük saldırı dalgası başlattı",
+      "ozet": "ABD ve İsrail'in İran genelinde yeniden başlattığı ortak saldırılarda Fordo nükleer tesisi bir kez daha vurulurken, İran devlet medyası eski baş nükleer müzakereci ve dini liderin danışmanı Said Celili'nin ailesiyle birlikte hayatını kaybettiğini doğruladı.",
+      "neden_onemli": "Aylardır süren görece sükûnetin bozulması, bölgesel savaşı ve enerji arzı risklerini yeniden alevlendiriyor.",
+      "kaynak": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
     },
     {
-      "baslik": "ABD, rafine bakıra yüzde 15 gümrük vergisi getirdi",
-      "ozet": "Trump, bugünden itibaren geçerli olmak üzere rafine bakır ithalatına yüzde 15, 2028'den itibaren yüzde 30 vergi uygulanmasına karar verdi; Londra Metal Borsası'nda bakır fiyatı gün içinde yüzde 8'e varan sıçrama yaptı.",
-      "neden_onemli": "Elektrifikasyonun temel metalinde arz sıkışması, küresel üretim maliyetlerini artırabilir.",
-      "kaynak": "Reuters / RTÉ",
-      "url": "https://www.rte.ie/news/business/2026/1231/1604403-trump-hits-refined-copper-imports-with-15-tariff/"
+      "baslik": "İran'dan İsrail ve Körfez'e füze ve İHA misillemesi",
+      "ozet": "Tahran'ın misilleme amacıyla füze ve insansız hava aracı saldırıları başlatmasının ardından Tel Aviv, Kudüs ve Dubai'de patlama sesleri duyuldu; Suudi Arabistan ve Birleşik Arap Emirlikleri hava savunma sistemlerini devreye soktu.",
+      "neden_onemli": "Çatışmanın Körfez ülkelerine yayılması, Hürmüz çevresindeki petrol ve gaz akışını doğrudan tehdit ediyor.",
+      "kaynak": "Kuwait Times / AFP",
+      "url": "https://kuwaittimes.com/article/56544/world/us-israel-launch-major-new-strikes-on-iran/"
     },
     {
-      "baslik": "Ukrayna, tam ölçekli savaşın en başarılı yılını kapattı",
-      "ozet": "Ukrayna Genelkurmay Başkanı Drapatiy'e göre Ukrayna 2026'da yaklaşık 1.200 kilometrekare toprağı geri alırken Rusya yalnızca 1.700 kilometrekare ilerleyebildi; bu, Kiev'in 2022'den bu yana en büyük toprak kazanımı oldu.",
-      "neden_onemli": "Cephedeki dengenin değişmesi, barış müzakerelerindeki pazarlık güçlerini doğrudan etkiliyor.",
-      "kaynak": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/"
+      "baslik": "Trump: 'Anlaşma değil, zafer istiyorum'",
+      "ozet": "ABD Başkanı Trump, saldırıların İran'ın dini lideri Mücteba Hamaney dahil üst düzey yönetimi hedef aldığını ve Hamaney'in öldürülmüş olma ihtimalini yarı yarıya gördüğünü söylerken, İsrail de sivil hava sahasını kapatıp Lübnan sınırına takviye asker gönderdi.",
+      "neden_onemli": "Diplomatik çözüm yerine askeri zafer hedefinin öne çıkması, çatışmanın uzun sürebileceğine işaret ediyor.",
+      "kaynak": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
     },
     {
-      "baslik": "Fed tutanakları sıkılaşma beklentisini güçlendirdi",
-      "ozet": "Fed'in aralık toplantısı tutanakları faiz artırımlarının süreceği yönündeki mesajı pekiştirirken ABD'nin 10 yıllık tahvil faizi yüzde 5'in üzerine çıktı, dolar endeksi 107'ye yaklaştı ve piyasalar ocakta yeni bir artışı büyük ölçüde fiyatladı.",
-      "neden_onemli": "Yüksek ABD faizleri ve güçlü dolar, gelişmekte olan ülkelerin borçlanma maliyetini artırıyor.",
-      "kaynak": "BS Finans",
-      "url": "https://bsfinans.com/borsa-istanbul-sabah-baskisi-31-aralik-2026/"
+      "baslik": "Rusya-Ukrayna barış görüşmelerinde ocakta yeni tur hedefi",
+      "ozet": "Kremlin, Putin ile Trump arasındaki telefon görüşmesinin ardından ABD'li arabulucuların ocak ayı içinde Abu Dabi'de Rusya ile Ukrayna arasında yeni bir müzakere turu düzenlemek için çalıştığını açıkladı.",
+      "neden_onemli": "Avrupa'nın güvenlik dengesi ve enerji piyasaları açısından savaşın seyrini belirleyecek kritik bir diplomatik adım.",
+      "kaynak": "Reuters / The Star",
+      "url": "https://www.thestar.com.my/news/world/2026/12/31/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+    },
+    {
+      "baslik": "BM uzmanları: Ruanda, Kongo'nun Güney Kivu bölgesine takviye gönderdi",
+      "ozet": "BM uzman grubunun raporuna göre temmuzdan bu yana yaklaşık 2.700 askerlik bir Ruanda tümeni Kamanyola sınır kapısından geçerek Demokratik Kongo Cumhuriyeti'nin Güney Kivu bölgesindeki operasyonlara destek verdi.",
+      "neden_onemli": "ABD arabuluculuğundaki barış anlaşmasının sahada aşındığını ve mineral zengini bölgede istikrarsızlığın sürdüğünü gösteriyor.",
+      "kaynak": "Benin Web TV / Actualite.cd",
+      "url": "https://beninwebtv.bj/en/dr-congo-un-experts-report-rwandan-reinforcements-in-south-kivu/"
     }
   ],
   "turkiye": [
     {
-      "baslik": "MSB: S-400'ler devredildi, ABD'den somut adım bekliyoruz",
-      "ozet": "Milli Savunma Bakanlığı, S-400 sistemlerinin Türkiye'den gönderildiğini ve devredildiği ülkenin güvenlik nedeniyle şimdilik açıklanmayacağını bildirerek ABD'den CAATSA yaptırımlarının kaldırılması ve F-35 programına dönüş için hukuki süreçleri hızla tamamlamasını istedi.",
-      "neden_onemli": "Türkiye-ABD savunma ilişkilerinde yıllardır süren kilitlenmenin çözülmesinin önünü açabilir.",
-      "kaynak": "NTV",
-      "url": "https://www.ntv.com.tr/gundem/msbden-abdye-s-400-mesaji-1758134"
+      "baslik": "Gözler 4 Ocak'taki aralık enflasyonunda",
+      "ozet": "AA Finans anketine katılan ekonomistler, TÜİK'in pazartesi açıklayacağı aralık verisinde aylık enflasyonun yüzde 0,75, yıllık enflasyonun ise yüzde 29,89 olmasını, 2027 yıl sonunda da yüzde 23,74'e gerilemesini bekliyor.",
+      "neden_onemli": "Veri, milyonlarca memur ve emeklinin ocak zammını ve kira artış sınırlarını doğrudan belirleyecek.",
+      "kaynak": "Dünya",
+      "url": "https://www.dunya.com/ekonomi/memur-ve-emeklinin-gozu-4-ocakta-aralik-ayi-enflasyon-beklentisi-belli-oldu-haberi-852552"
     },
     {
-      "baslik": "Borsa İstanbul 2026'yı yükselişle kapattı",
-      "ozet": "BIST 100 endeksi yılın son işlem gününü yüzde 2,13 artışla 11.762 puandan tamamlarken yıllık getirisi yaklaşık yüzde 4,5'te kaldı; aynı dönemde dolar/TL yaklaşık yüzde 20 yükselerek 51,8 seviyesine çıktı.",
-      "neden_onemli": "Endeksin dolar bazında ciddi kayıpla kapanması, yatırımcı açısından reel getirinin zayıf kaldığını gösteriyor.",
-      "kaynak": "Ekotürk",
-      "url": "https://www.ekoturk.com/borsa/borsa-istanbul-yili-yukselisle-tamamladi"
+      "baslik": "Akaryakıtta ÖTV kaynaklı zam beklentisi",
+      "ozet": "Sektör kaynaklarına göre 4 Ocak'taki enflasyon verisinin ardından yapılacak maktu ÖTV güncellemesiyle benzinin litresine yaklaşık 2,05 lira, motorine ise yaklaşık 2,02 lira zam gelmesi ve yılbaşındaki motorin indiriminin büyük ölçüde silinmesi bekleniyor.",
+      "neden_onemli": "Akaryakıt fiyatları ulaşım ve gıda başta olmak üzere geniş bir fiyat zincirini etkiliyor; İran kaynaklı petrol riski de buna ekleniyor.",
+      "kaynak": "Yeniçağ",
+      "url": "https://www.yenicaggazetesi.com/motorine-1-ocakta-indirim-4-ocakta-202-tl-zam-benzine-205-tl-zam-geliyor-1100337h.htm"
     },
     {
-      "baslik": "Yeni asgari ücret ve vergi düzenlemeleri yürürlükte",
-      "ozet": "Bugünden itibaren net asgari ücret 36.521 lira, brüt asgari ücret 42.966 lira olarak uygulanmaya başlarken dijital hizmet vergisi oranı da yüzde 5'ten yüzde 2,5'e indi.",
-      "neden_onemli": "Milyonlarca çalışanın geliri ve işverenlerin maliyetleri yeni yılın enflasyon seyrini etkileyecek.",
-      "kaynak": "Ekonomi Gazetesi",
-      "url": "https://www.ekonomigazetesi.com/ekonomi/2027-yilinda-86-milyonu-etkileyecek-duzenlemeler-95354"
+      "baslik": "2027 hedefleri: Yüzde 4,2 büyüme, 292 milyar dolar ihracat",
+      "ozet": "Türkiye ekonomisi yeni yıla yüksek faiz, maliyet baskısı ve sanayide rekabet kaybı tartışmalarıyla girerken, resmi hedeflerde yüzde 4,2 büyüme, 292 milyar dolar ihracat ve 397 milyar dolar ithalat öngörülüyor.",
+      "neden_onemli": "Dış ticaret açığının seyri, cari denge ve kur istikrarı açısından yılın temel göstergelerinden biri olacak.",
+      "kaynak": "Haber7",
+      "url": "https://ekonomi.haber7.com/ekonomi/haber/3689771-turkiyenin-yol-haritasi-2027de-uretim-yapan-kazanacak"
     },
     {
-      "baslik": "Mevduat güvencesi yükseldi, elektrikte tarife sınırı düştü",
-      "ozet": "TMSF kararıyla sigortalı mevduat ve katılım fonlarının güvence limiti 1,2 milyon liradan 1,6 milyon liraya çıkarken EPDK düzenlemesiyle konut aboneleri için yıllık düşük tarifeli tüketim sınırı 4 bin kilovatsaatten 3 bin kilovatsaate indirildi.",
-      "neden_onemli": "Tasarruf sahiplerinin korunmasını ve yüksek tüketimli hanelerin elektrik faturalarını doğrudan ilgilendiriyor.",
-      "kaynak": "Milli Gazete",
-      "url": "https://www.milligazete.com.tr/1-ocakta-her-sey-degisiyor-milyonlari-ilgilendiren-yeni-duzenlemeler-belli-oldu"
+      "baslik": "Akkuyu'da ilk elektrik ve faiz indirimi beklentisi",
+      "ozet": "2027 ekonomi ajandasında Türkiye'nin ilk nükleer santrali Akkuyu'da bu yıl ilk elektriğin üretilmesi hedeflenirken, piyasalarda faiz indirimlerinin mart sonrasında başlaması ve ertelenen harcamaların canlanması bekleniyor.",
+      "neden_onemli": "Enerjide dışa bağımlılık ile kredi ve mevduat faizlerinin yönü hem haneleri hem yatırımcıları yakından ilgilendiriyor.",
+      "kaynak": "Bigpara / Hürriyet",
+      "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/iste-2027nin-ekonomi-ajandasi-konuttan-otomotive-enerjiden-alisverise-yeni-yilin-beklentileri_ID102315542/"
     }
   ],
   "tarihte_bugun": [
     {
-      "yil": 1863,
-      "olay": "ABD Başkanı Abraham Lincoln'ün imzaladığı Özgürlük Bildirgesi yürürlüğe girdi; isyancı Konfedere eyaletlerdeki köleler özgür ilan edildi."
+      "yil": 1492,
+      "olay": "İber Yarımadası'ndaki son Müslüman devlet olan Gırnata (Granada) Emirliği, Emir XII. Muhammed'in (Boabdil) şehri Kastilya ve Aragon hükümdarlarına teslim etmesiyle sona erdi."
     },
     {
-      "yil": 1926,
-      "olay": "Türkiye'de Rumi ve Hicri takvimlerin yerine uluslararası Miladi takvim ile 24 saatlik uluslararası saat sistemi resmen kullanılmaya başlandı."
+      "yil": 1959,
+      "olay": "Sovyetler Birliği, Ay'ın yakınına ulaşan ve Güneş etrafında yörüngeye giren ilk insan yapımı araç olan Luna 1'i fırlattı."
     },
     {
-      "yil": 1999,
-      "olay": "Avro, 11 Avrupa Birliği ülkesinde ortak para birimi olarak bankacılık ve finans işlemlerinde kullanılmaya başladı; banknot ve madeni paralar ise 2002'de tedavüle girdi."
+      "yil": 2004,
+      "olay": "NASA'nın Stardust uzay aracı Wild 2 kuyruklu yıldızının yakınından geçerek toz örnekleri topladı; bu örnekler 2006'da Dünya'ya getirildi."
     }
   ],
   "gunun_deyimi": {
-    "dil": "Somalice (Somali, Afrika Boynuzu)",
-    "deyim": "Nin aan dhul marin dhaayo ma leh.",
-    "anlam": "Dünyayı dolaşmamış kişinin gözü yoktur; yeni yerler görmeyen, gerçekten görmeyi de öğrenemez.",
-    "kultur_notu": "Göçebe hayvancılığın ve uzun kervan yollarının şekillendirdiği Somali kültüründe yolculuk, bilgeliğin ve sağduyunun en önemli kaynağı sayılır.",
-    "ornek": "Bu yıl hiç gitmediğim bir şehre gitmeyi kendime söz verdim; Somalilerin dediği gibi, 'Nin aan dhul marin dhaayo ma leh.'"
+    "dil": "Lakotaca (Kuzey Amerika yerlileri, Büyük Ovalar)",
+    "deyim": "Mitákuye Oyás'iŋ",
+    "anlam": "Hepimiz akrabayız; insanlar, hayvanlar, toprak ve gökyüzü aynı büyük ailenin parçalarıdır.",
+    "kultur_notu": "Lakota dualarında ve törenlerinde sıkça söylenen bu söz, her canlının birbirine bağlı olduğu ve birbirinden sorumlu olduğu bir dünya görüşünü ifade eder.",
+    "ornek": "Parktaki ağaçlara su verirken içimden 'Mitákuye Oyás'iŋ' dedim; onlara iyi bakmak, aslında kendime de iyi bakmaktı."
   },
   "bilim_kesif": {
-    "baslik": "Antarktika'nın bir parçası bir zamanlar Teksas kıyısındaymış",
-    "ozet": "Texas Üniversitesi araştırmacıları, Batı Antarktika'daki Ellsworth Dağları'nın kayalarının yaş, kimya ve fosil içeriği bakımından Orta ve Batı Teksas'taki kayalarla birebir örtüştüğünü göstererek bu bölgenin yaklaşık 500 milyon yıl önce Kuzey Amerika'nın çekirdeğine bağlı olduğunu ortaya koydu. Geosphere dergisinde yayımlanan bulgular, Pangea'dan önce kısa ömürlü bir süper kıta olan Pannotia'nın varlığını destekliyor ve bu kıtanın dağılmasının Kambriyen patlamasına katkı sağlamış olabileceğini düşündürüyor.",
-    "kaynak": "University of Texas at Austin / SciTechDaily",
-    "url": "https://scitechdaily.com/scientists-discover-part-of-antarctica-was-once-attached-to-ancient-north-america/"
+    "baslik": "Webb, bir yıldızın patlamadan saatler önce geçirdiği dönüşümü yakaladı",
+    "ozet": "NASA'nın James Webb Uzay Teleskobu, Kraliçe A (Cassiopeia A) süpernova kalıntısındaki kimyasal izleri inceleyerek patlayan dev yıldızın iç yapısının, belki de patlamadan yalnızca saatler önce çarpıcı bir değişim geçirdiğine dair kanıtlar buldu. Daha önce keşfedilen ve 'Yeşil Canavar' olarak bilinen yapıda yüksek miktarda karmaşık magnezyum silikat bulunması, gökbilimcilerin yüzyıllar önce yaşanan bu son anları yeniden kurgulamasına yardım ediyor.",
+    "kaynak": "NASA Webb Mission Team / ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261215010430.htm"
   },
   "haftanin_kitabi": {
     "hafta": "2026-W53",
@@ -96,8 +103,8 @@
     "neden_okumali": "Bugünün Türkiye'sini ve çevresindeki coğrafyayı anlamak için sağlam bir tarih zemini sunuyor."
   },
   "gunun_notu": {
-    "tema": "Yumuşak başlangıç",
-    "metin": "Yeni bir yılın ilk sabahı, kusursuz bir plan değil, nazik bir başlangıç ister. Bugün kendinden büyük değişimler talep etmek yerine sadece bir pencere aç, bir bardak suyu yavaş iç, sevdiğin birine iyi ki varsın de. Bir yıl, çoğu zaman sessizce atılan bu ilk küçük adımların üzerine kurulur."
+    "tema": "Dinlenme",
+    "metin": "Dinlenmek, bir sonraki koşuya hazırlanmak için verilen bir mola değil; kendi başına değerli bir yaşama biçimi. Bugün hiçbir şeyi üretmek zorunda olmadığın birkaç saat ayır ve o boşluğun seni suçluluk yerine merakla doldurmasına izin ver. Bazen en iyi fikirler, onları aramayı bıraktığımızda yanımıza oturur."
   },
-  "aksam_sorusu": "Yeni yılın ilk gününde seni en çok ne gülümsetti ve bu yıl hayatında daha fazla yer açmak istediğin şey ne?"
+  "aksam_sorusu": "Bugün kendini en çok hangi anda gerçekten dinlenmiş ve hafiflemiş hissettin?"
 }
